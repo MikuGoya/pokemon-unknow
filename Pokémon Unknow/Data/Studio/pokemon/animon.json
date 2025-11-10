@@ -1,0 +1,106 @@
+{
+  "klass": "Specie",
+  "id": 1027,
+  "dbSymbol": "animon",
+  "forms": [
+    {
+      "form": 0,
+      "formTextId": {
+        "name": 1417,
+        "description": 0
+      },
+      "height": 0.3,
+      "weight": 4,
+      "type1": "normal",
+      "type2": "steel",
+      "baseHp": 78,
+      "baseAtk": 78,
+      "baseDfe": 78,
+      "baseSpd": 78,
+      "baseAts": 78,
+      "baseDfs": 78,
+      "evHp": 2,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [],
+      "experienceType": 1,
+      "baseExperience": 131,
+      "baseLoyalty": 50,
+      "catchRate": 35,
+      "femaleRate": -1,
+      "breedGroups": [
+        13,
+        13
+      ],
+      "hatchSteps": 2560,
+      "babyDbSymbol": "ditto",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "quick_powder",
+          "chance": 15
+        },
+        {
+          "dbSymbol": "metal_powder",
+          "chance": 5
+        }
+      ],
+      "abilities": [
+        "limber",
+        "limber",
+        "imposter"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "1027",
+        "frontShiny": "1027s",
+        "back": "1027",
+        "backShiny": "1027s",
+        "footprint": "0132",
+        "character": "",
+        "characterShiny": "",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "0132.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "transform",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "metal_sound",
+          "level": 15
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "iron_defense",
+          "level": 20
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "autotomize",
+          "level": 25
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "transform",
+          "level": 30
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "metal_burst",
+          "level": 45
+        }
+      ]
+    }
+  ]
+}

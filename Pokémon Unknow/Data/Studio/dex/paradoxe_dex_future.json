@@ -1,0 +1,11 @@
+{
+  "klass": "Dex",
+  "id": 13,
+  "dbSymbol": "paradoxe_dex_futur",
+  "startId": 1,
+  "csv": {
+    "csvFileId": 100063,
+    "csvTextIndex": 13
+  },
+  "creatures": []
+}

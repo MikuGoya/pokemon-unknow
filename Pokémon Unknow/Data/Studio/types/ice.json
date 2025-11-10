@@ -1,0 +1,49 @@
+{
+  "klass": "Type",
+  "id": 6,
+  "dbSymbol": "ice",
+  "textId": 14,
+  "damageTo": [
+    {
+      "defensiveType": "fire",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "water",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "grass",
+      "factor": 2
+    },
+    {
+      "defensiveType": "ice",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "ground",
+      "factor": 2
+    },
+    {
+      "defensiveType": "flying",
+      "factor": 2
+    },
+    {
+      "defensiveType": "dragon",
+      "factor": 2
+    },
+    {
+      "defensiveType": "steel",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "nucleaire",
+      "factor": 2
+    },
+    {
+      "defensiveType": "beast",
+      "factor": 2
+    }
+  ],
+  "color": "#51c4c8"
+}

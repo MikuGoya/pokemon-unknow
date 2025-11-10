@@ -1,0 +1,405 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "Maps/027 Environement 1.tmx",
+    "expandedProjectPaths": [
+        "Tilesets",
+        "Maps",
+        "."
+    ],
+    "fileStates": {
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 519.6969696969697,
+                "y": 927.2727272727273
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen2.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 831.8181818181816,
+                "y": 851.5151515151517
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen3.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 853.0303030303031,
+                "y": 1075.7575757575758
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI1.tmx": {
+            "scale": 0.22067708333333333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1533.9155062544255,
+                "y": 2505.9240028321924
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI10.tmx": {
+            "scale": 0.2891438802083333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1537.2969321699973,
+                "y": 1120.5493948775684
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI11.tmx": {
+            "scale": 0.2891438802083333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1537.2969321699973,
+                "y": 767.7838446383337
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI12.tmx": {
+            "scale": 0.42704326923076924,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1040.878131156769,
+                "y": 447.2614691809739
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI2.tmx": {
+            "scale": 0.24783761160714288,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1793.5130875316634,
+                "y": 1279.0633267661133
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI3.tmx": {
+            "scale": 0.2952958776595745,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1505.2699127497888,
+                "y": 768.7205178722207
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI4.tmx": {
+            "scale": 0.3783035714285714,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1040.169931555346,
+                "y": 1120.793013924947
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI5.tmx": {
+            "scale": 0.30842013888888886,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1441.2158739093725,
+                "y": 800.8556149732619
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI6.tmx": {
+            "scale": 0.34697265625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1281.0807768083307,
+                "y": 1121.1258091753448
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI8.tmx": {
+            "scale": 0.30842013888888886,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1441.2158739093725,
+                "y": 800.8556149732619
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimI9.tmx": {
+            "scale": 0.2942361111111111,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1439.320273778617,
+                "y": 1879.4430021241446
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimMetro.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 9,
+            "viewCenter": {
+                "x": 800,
+                "y": 1919
+            }
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/QG Galaxyv2.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/cuisine2.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/desert.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/dimcarré.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/dimcentre.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/dimension cristal.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/encoreuncentre.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/exterieur.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/grotte.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/interieur.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/interieure.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/japanese indoor.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/magiscarff.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/new tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/new_interieur.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/passages.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/portantot.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/resto.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/ruinesinnoh.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/ruinestest.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/sacredpenis.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/sandty.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/systemtags.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/types.tsx": {
+            "scaleInDock": 1
+        },
+        "Maps/003 Hub.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 16,
+            "viewCenter": {
+                "x": 1380.3030303030303,
+                "y": 1266.6666666666667
+            }
+        },
+        "Maps/005 River.tmx": {
+            "scale": 2,
+            "selectedLayer": 42,
+            "viewCenter": {
+                "x": 1016.25,
+                "y": 706
+            }
+        },
+        "Maps/017 BattleArena.tmx": {
+            "scale": 0.6458841463414634,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 592.2114703799857,
+                "y": 654.9162143025726
+            }
+        },
+        "Maps/018 Wifi.tmx": {
+            "scale": 0.7930803571428572,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 560.4728398536448,
+                "y": 511.9279482127779
+            }
+        },
+        "Maps/022 Hub.tmx": {
+            "expandedGroupLayers": [
+                2
+            ],
+            "scale": 0.5,
+            "selectedLayer": 13,
+            "viewCenter": {
+                "x": 1250,
+                "y": 1834
+            }
+        },
+        "Maps/023 Metro.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 8,
+            "viewCenter": {
+                "x": 1414,
+                "y": 1790
+            }
+        },
+        "Maps/024 Dortoir.tmx": {
+            "scale": 0.331015625,
+            "selectedLayer": 12,
+            "viewCenter": {
+                "x": 1279.3957989143264,
+                "y": 1280.9063016285108
+            }
+        },
+        "Maps/025 Laboratoire.tmx": {
+            "scale": 0.331015625,
+            "selectedLayer": 7,
+            "viewCenter": {
+                "x": 1279.3957989143264,
+                "y": 1280.9063016285108
+            }
+        },
+        "Maps/026 Salle Noddine-Hoya.tmx": {
+            "scale": 0.331015625,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1279.3957989143264,
+                "y": 1280.9063016285108
+            }
+        },
+        "Maps/027 Environement 1.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 38,
+            "viewCenter": {
+                "x": 2092,
+                "y": 2888.6666666666665
+            }
+        },
+        "Maps/X-CentrePokemon.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/TECH-Animations.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Assets.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/TECH-AssetsCustom.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "Tilesets/TECH-Battle.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-BattleCustom.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Buildings.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Casino.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-HQ.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Hub.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/TECH-HubCustom.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/TECH-Library.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Misc..tsx": {
+            "scaleInDock": 0.33
+        },
+        "Tilesets/TECH-Mounts.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Nature.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-Photo.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-SYS-Wifi.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-SYS-WifiCustom.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH-borders.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH_Basement.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/TECH_Lab.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/X-CentrePokemon.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/X-Exterieur.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        },
+        "Tilesets/X-Interieur.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/metro.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/passages.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/systemtags.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/terrain_tag.tsx": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "C:/Users/saint/Documents/Pokémon Tournament/Data/Tiled/Assets",
+    "openFiles": [
+        "Maps/022 Hub.tmx",
+        "Maps/027 Environement 1.tmx",
+        "Tilesets/X-Exterieur.tsx"
+    ],
+    "project": "Pokemon.tiled-project",
+    "recentFiles": [
+        "Maps/022 Hub.tmx",
+        "Tilesets/X-Exterieur.tsx",
+        "Maps/027 Environement 1.tmx",
+        "Maps/023 Metro.tmx",
+        "Tilesets/TECH_Lab.tsx",
+        "Tilesets/X-Interieur.tsx",
+        "Maps/X-CentrePokemon.tsx",
+        "Tilesets/X-CentrePokemon.tsx",
+        "Maps/005 River.tmx",
+        "Tilesets/TECH-AssetsCustom.tsx",
+        "Tilesets/TECH-Assets.tsx",
+        "Tilesets/TECH-Hub.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}

@@ -1,0 +1,48 @@
+{
+  "klass": "Dex",
+  "id": 19,
+  "dbSymbol": "betadex",
+  "startId": 1,
+  "csv": {
+    "csvFileId": 100063,
+    "csvTextIndex": 19
+  },
+  "creatures": [
+    {
+      "dbSymbol": "tepig",
+      "form": 1
+    },
+    {
+      "dbSymbol": "pignite",
+      "form": 1
+    },
+    {
+      "dbSymbol": "emboar",
+      "form": 1
+    },
+    {
+      "dbSymbol": "hoothoot",
+      "form": 1
+    },
+    {
+      "dbSymbol": "noctowl",
+      "form": 1
+    },
+    {
+      "dbSymbol": "pelipper",
+      "form": 1
+    },
+    {
+      "dbSymbol": "emolga",
+      "form": 1
+    },
+    {
+      "dbSymbol": "escavalier",
+      "form": 1
+    },
+    {
+      "dbSymbol": "rotom",
+      "form": 6
+    }
+  ]
+}
