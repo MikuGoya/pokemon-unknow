@@ -3,11 +3,11 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "Maps/027 Environement 1.tmx",
+    "activeFile": "Tilesets/TECH-Animations.tsx",
     "expandedProjectPaths": [
-        "Tilesets",
         "Maps",
-        "."
+        ".",
+        "Tilesets"
     ],
     "fileStates": {
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
@@ -213,10 +213,10 @@
         },
         "Maps/005 River.tmx": {
             "scale": 2,
-            "selectedLayer": 42,
+            "selectedLayer": 4,
             "viewCenter": {
-                "x": 1016.25,
-                "y": 706
+                "x": 1024,
+                "y": 1024.25
             }
         },
         "Maps/017 BattleArena.tmx": {
@@ -243,7 +243,7 @@
             "selectedLayer": 13,
             "viewCenter": {
                 "x": 1250,
-                "y": 1834
+                "y": 1833
             }
         },
         "Maps/023 Metro.tmx": {
@@ -279,11 +279,11 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 0.75,
-            "selectedLayer": 38,
+            "scale": 0.125,
+            "selectedLayer": 7,
             "viewCenter": {
-                "x": 2092,
-                "y": 2888.6666666666665
+                "x": 1368,
+                "y": 2288
             }
         },
         "Maps/X-CentrePokemon.tsx": {
@@ -291,7 +291,8 @@
             "scaleInEditor": 1
         },
         "Tilesets/TECH-Animations.tsx": {
-            "scaleInDock": 1
+            "scaleInDock": 1,
+            "scaleInEditor": 1
         },
         "Tilesets/TECH-Assets.tsx": {
             "scaleInDock": 1,
@@ -384,22 +385,24 @@
     "openFiles": [
         "Maps/022 Hub.tmx",
         "Maps/027 Environement 1.tmx",
-        "Tilesets/X-Exterieur.tsx"
+        "Tilesets/X-Exterieur.tsx",
+        "Maps/005 River.tmx",
+        "Tilesets/TECH-Animations.tsx"
     ],
     "project": "Pokemon.tiled-project",
     "recentFiles": [
         "Maps/022 Hub.tmx",
-        "Tilesets/X-Exterieur.tsx",
         "Maps/027 Environement 1.tmx",
+        "Tilesets/X-Exterieur.tsx",
+        "Maps/005 River.tmx",
+        "Tilesets/TECH-Animations.tsx",
         "Maps/023 Metro.tmx",
         "Tilesets/TECH_Lab.tsx",
         "Tilesets/X-Interieur.tsx",
         "Maps/X-CentrePokemon.tsx",
         "Tilesets/X-CentrePokemon.tsx",
-        "Maps/005 River.tmx",
         "Tilesets/TECH-AssetsCustom.tsx",
-        "Tilesets/TECH-Assets.tsx",
-        "Tilesets/TECH-Hub.tsx"
+        "Tilesets/TECH-Assets.tsx"
     ],
     "tileset.lastUsedFormat": "tsx"
 }

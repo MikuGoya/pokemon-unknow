@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.10.2" name="TECH-Animations" tilewidth="32" tileheight="32" tilecount="10682" columns="98">
+<tileset version="1.10" tiledversion="1.11.2" name="TECH-Animations" tilewidth="32" tileheight="32" tilecount="10682" columns="98">
  <image source="../Assets/TECH-Nature-animations.png" trans="f05ba1" width="3136" height="3488"/>
  <tile id="99">
   <animation>
