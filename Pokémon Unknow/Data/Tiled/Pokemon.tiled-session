@@ -3,11 +3,12 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "Tilesets/TECH-Animations.tsx",
+    "activeFile": "Maps/027 Environement 1.tmx",
+    "automapping.whileDrawing": true,
     "expandedProjectPaths": [
-        "Maps",
+        "Tilesets",
         ".",
-        "Tilesets"
+        "Maps"
     ],
     "fileStates": {
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
@@ -212,11 +213,11 @@
             }
         },
         "Maps/005 River.tmx": {
-            "scale": 2,
-            "selectedLayer": 4,
+            "scale": 0.75,
+            "selectedLayer": 60,
             "viewCenter": {
-                "x": 1024,
-                "y": 1024.25
+                "x": 1061.3333333333333,
+                "y": 1160
             }
         },
         "Maps/017 BattleArena.tmx": {
@@ -243,7 +244,7 @@
             "selectedLayer": 13,
             "viewCenter": {
                 "x": 1250,
-                "y": 1833
+                "y": 1834
             }
         },
         "Maps/023 Metro.tmx": {
@@ -279,16 +280,24 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 0.125,
-            "selectedLayer": 7,
+            "scale": 1,
+            "selectedLayer": 9,
             "viewCenter": {
-                "x": 1368,
-                "y": 2288
+                "x": 2237,
+                "y": 1168
             }
         },
         "Maps/X-CentrePokemon.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
+        },
+        "Maps/rules_TECH_trees.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 768,
+                "y": 512.3333333333333
+            }
         },
         "Tilesets/TECH-Animations.tsx": {
             "scaleInDock": 1,
@@ -364,6 +373,14 @@
             "scaleInDock": 1,
             "scaleInEditor": 2
         },
+        "Tilesets/X-Exterieur_1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/X-Exterieur_2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
         "Tilesets/X-Interieur.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
@@ -381,28 +398,27 @@
             "scaleInDock": 1
         }
     },
-    "last.imagePath": "C:/Users/saint/Documents/Pokémon Tournament/Data/Tiled/Assets",
+    "last.imagePath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Assets",
     "openFiles": [
-        "Maps/022 Hub.tmx",
         "Maps/027 Environement 1.tmx",
         "Tilesets/X-Exterieur.tsx",
-        "Maps/005 River.tmx",
-        "Tilesets/TECH-Animations.tsx"
+        "Maps/rules_TECH_trees.tmx",
+        "Tilesets/X-Exterieur_2.tsx"
     ],
     "project": "Pokemon.tiled-project",
     "recentFiles": [
-        "Maps/022 Hub.tmx",
-        "Maps/027 Environement 1.tmx",
+        "Tilesets/X-Exterieur_2.tsx",
+        "Maps/rules_TECH_trees.tmx",
         "Tilesets/X-Exterieur.tsx",
+        "Maps/027 Environement 1.tmx",
+        "Tilesets/X-Exterieur_1.tsx",
         "Maps/005 River.tmx",
         "Tilesets/TECH-Animations.tsx",
+        "Maps/022 Hub.tmx",
         "Maps/023 Metro.tmx",
         "Tilesets/TECH_Lab.tsx",
         "Tilesets/X-Interieur.tsx",
-        "Maps/X-CentrePokemon.tsx",
-        "Tilesets/X-CentrePokemon.tsx",
-        "Tilesets/TECH-AssetsCustom.tsx",
-        "Tilesets/TECH-Assets.tsx"
+        "Maps/X-CentrePokemon.tsx"
     ],
     "tileset.lastUsedFormat": "tsx"
 }
