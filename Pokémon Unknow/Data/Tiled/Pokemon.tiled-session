@@ -6,9 +6,9 @@
     "activeFile": "Maps/027 Environement 1.tmx",
     "automapping.whileDrawing": true,
     "expandedProjectPaths": [
+        "Maps",
         "Tilesets",
-        ".",
-        "Maps"
+        "."
     ],
     "fileStates": {
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
@@ -280,11 +280,11 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 1,
-            "selectedLayer": 9,
+            "scale": 0.0625,
+            "selectedLayer": 10,
             "viewCenter": {
-                "x": 2237,
-                "y": 1168
+                "x": 5664,
+                "y": 2640
             }
         },
         "Maps/X-CentrePokemon.tsx": {
@@ -293,10 +293,10 @@
         },
         "Maps/rules_TECH_trees.tmx": {
             "scale": 1.5,
-            "selectedLayer": 1,
+            "selectedLayer": 6,
             "viewCenter": {
-                "x": 768,
-                "y": 512.3333333333333
+                "x": 421.33333333333326,
+                "y": 598
             }
         },
         "Tilesets/TECH-Animations.tsx": {
@@ -365,6 +365,10 @@
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "Tilesets/X-Asset.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
         "Tilesets/X-CentrePokemon.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
@@ -400,25 +404,22 @@
     },
     "last.imagePath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Assets",
     "openFiles": [
-        "Maps/027 Environement 1.tmx",
-        "Tilesets/X-Exterieur.tsx",
-        "Maps/rules_TECH_trees.tmx",
-        "Tilesets/X-Exterieur_2.tsx"
+        "Maps/027 Environement 1.tmx"
     ],
     "project": "Pokemon.tiled-project",
     "recentFiles": [
-        "Tilesets/X-Exterieur_2.tsx",
-        "Maps/rules_TECH_trees.tmx",
-        "Tilesets/X-Exterieur.tsx",
         "Maps/027 Environement 1.tmx",
+        "Tilesets/X-Exterieur.tsx",
+        "Maps/rules_TECH_trees.tmx",
+        "Tilesets/X-Exterieur_2.tsx",
+        "Tilesets/X-Asset.tsx",
         "Tilesets/X-Exterieur_1.tsx",
         "Maps/005 River.tmx",
         "Tilesets/TECH-Animations.tsx",
         "Maps/022 Hub.tmx",
         "Maps/023 Metro.tmx",
         "Tilesets/TECH_Lab.tsx",
-        "Tilesets/X-Interieur.tsx",
-        "Maps/X-CentrePokemon.tsx"
+        "Tilesets/X-Interieur.tsx"
     ],
     "tileset.lastUsedFormat": "tsx"
 }
