@@ -6,9 +6,9 @@
     "activeFile": "Maps/027 Environement 1.tmx",
     "automapping.whileDrawing": true,
     "expandedProjectPaths": [
-        "Maps",
+        ".",
         "Tilesets",
-        "."
+        "Maps"
     ],
     "fileStates": {
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
@@ -280,11 +280,11 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 0.0625,
-            "selectedLayer": 10,
+            "scale": 0.5,
+            "selectedLayer": 21,
             "viewCenter": {
-                "x": 5664,
-                "y": 2640
+                "x": 3168,
+                "y": 2308
             }
         },
         "Maps/X-CentrePokemon.tsx": {
