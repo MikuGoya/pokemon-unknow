@@ -7,8 +7,8 @@
     "automapping.whileDrawing": true,
     "expandedProjectPaths": [
         ".",
-        "Tilesets",
-        "Maps"
+        "Maps",
+        "Tilesets"
     ],
     "fileStates": {
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
@@ -280,23 +280,31 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 0.5,
-            "selectedLayer": 21,
+            "scale": 0.33,
+            "selectedLayer": 19,
             "viewCenter": {
-                "x": 3168,
-                "y": 2308
+                "x": 2833.333333333333,
+                "y": 1906.0606060606062
             }
         },
         "Maps/X-CentrePokemon.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "Maps/rules_TECH_nature.tmx": {
+            "scale": 0.86650390625,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 512.4039220105941,
+                "y": 256.201961005297
+            }
+        },
         "Maps/rules_TECH_trees.tmx": {
             "scale": 1.5,
             "selectedLayer": 6,
             "viewCenter": {
-                "x": 421.33333333333326,
-                "y": 598
+                "x": 542.6666666666666,
+                "y": 426
             }
         },
         "Tilesets/TECH-Animations.tsx": {
@@ -404,13 +412,16 @@
     },
     "last.imagePath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Assets",
     "openFiles": [
-        "Maps/027 Environement 1.tmx"
+        "Maps/027 Environement 1.tmx",
+        "Maps/rules_TECH_nature.tmx",
+        "Maps/rules_TECH_trees.tmx"
     ],
     "project": "Pokemon.tiled-project",
     "recentFiles": [
+        "Maps/rules_TECH_trees.tmx",
+        "Maps/rules_TECH_nature.tmx",
         "Maps/027 Environement 1.tmx",
         "Tilesets/X-Exterieur.tsx",
-        "Maps/rules_TECH_trees.tmx",
         "Tilesets/X-Exterieur_2.tsx",
         "Tilesets/X-Asset.tsx",
         "Tilesets/X-Exterieur_1.tsx",
@@ -418,8 +429,7 @@
         "Tilesets/TECH-Animations.tsx",
         "Maps/022 Hub.tmx",
         "Maps/023 Metro.tmx",
-        "Tilesets/TECH_Lab.tsx",
-        "Tilesets/X-Interieur.tsx"
+        "Tilesets/TECH_Lab.tsx"
     ],
     "tileset.lastUsedFormat": "tsx"
 }
