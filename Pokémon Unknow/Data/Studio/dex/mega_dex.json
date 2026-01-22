@@ -169,6 +169,10 @@
       "form": 30
     },
     {
+      "dbSymbol": "chimecho",
+      "form": 30
+    },
+    {
       "dbSymbol": "glalie",
       "form": 30
     },
@@ -293,7 +297,15 @@
       "form": 30
     },
     {
+      "dbSymbol": "zeraora",
+      "form": 30
+    },
+    {
       "dbSymbol": "falinks",
+      "form": 30
+    },
+    {
+      "dbSymbol": "baxcalibur",
       "form": 30
     }
   ]

@@ -36,7 +36,7 @@
         7
       ],
       "hatchSteps": 2560,
-      "babyDbSymbol": "yuuuu",
+      "babyDbSymbol": "galbi",
       "babyForm": 0,
       "itemHeld": [
         {
@@ -54,6 +54,23 @@
         "solar_power"
       ],
       "frontOffsetY": 0,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "1047",
+        "frontF": "1048",
+        "frontShiny": "",
+        "back": "1047",
+        "backF": "1048",
+        "backShiny": "",
+        "footprint": "",
+        "character": "",
+        "characterShiny": "",
+        "egg": "",
+        "iconEgg": "",
+        "cry": "",
+        "hasFemale": true
+      },
       "moveSet": [
         {
           "klass": "BreedLearnableMove",
@@ -321,24 +338,7 @@
           "klass": "TechLearnableMove",
           "move": "dazzling_gleam"
         }
-      ],
-      "resources": {
-        "icon": "",
-        "iconShiny": "",
-        "front": "1047",
-        "frontShiny": "",
-        "back": "1047",
-        "backShiny": "",
-        "footprint": "",
-        "character": "",
-        "characterShiny": "",
-        "egg": "",
-        "iconEgg": "",
-        "cry": "",
-        "hasFemale": true,
-        "frontF": "1048",
-        "backF": "1048"
-      }
+      ]
     }
   ]
 }

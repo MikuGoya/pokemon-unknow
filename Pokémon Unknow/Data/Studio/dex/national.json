@@ -109,6 +109,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "pichu",
+      "form": 0
+    },
+    {
       "dbSymbol": "pikachu",
       "form": 0
     },
@@ -149,6 +153,14 @@
       "form": 0
     },
     {
+      "dbSymbol": "nidorin",
+      "form": 0
+    },
+    {
+      "dbSymbol": "cleffa",
+      "form": 0
+    },
+    {
       "dbSymbol": "clefairy",
       "form": 0
     },
@@ -157,11 +169,19 @@
       "form": 0
     },
     {
+      "dbSymbol": "vulpi",
+      "form": 0
+    },
+    {
       "dbSymbol": "vulpix",
       "form": 0
     },
     {
       "dbSymbol": "ninetales",
+      "form": 0
+    },
+    {
+      "dbSymbol": "igglybuff",
       "form": 0
     },
     {
@@ -181,6 +201,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "crobat",
+      "form": 0
+    },
+    {
       "dbSymbol": "oddish",
       "form": 0
     },
@@ -190,6 +214,14 @@
     },
     {
       "dbSymbol": "vileplume",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bellossom",
+      "form": 0
+    },
+    {
+      "dbSymbol": "para",
       "form": 0
     },
     {
@@ -217,6 +249,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "meow",
+      "form": 0
+    },
+    {
       "dbSymbol": "meowth",
       "form": 0
     },
@@ -241,6 +277,14 @@
       "form": 0
     },
     {
+      "dbSymbol": "annihilape",
+      "form": 0
+    },
+    {
+      "dbSymbol": "canin",
+      "form": 0
+    },
+    {
       "dbSymbol": "growlithe",
       "form": 0
     },
@@ -258,6 +302,10 @@
     },
     {
       "dbSymbol": "poliwrath",
+      "form": 0
+    },
+    {
+      "dbSymbol": "politoed",
       "form": 0
     },
     {
@@ -317,6 +365,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "pony",
+      "form": 0
+    },
+    {
       "dbSymbol": "ponyta",
       "form": 0
     },
@@ -333,6 +385,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "slowking",
+      "form": 0
+    },
+    {
       "dbSymbol": "magnemite",
       "form": 0
     },
@@ -341,7 +397,15 @@
       "form": 0
     },
     {
+      "dbSymbol": "magnezone",
+      "form": 0
+    },
+    {
       "dbSymbol": "farfetch_d",
+      "form": 0
+    },
+    {
+      "dbSymbol": "doduno",
       "form": 0
     },
     {
@@ -361,6 +425,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "morv",
+      "form": 0
+    },
+    {
       "dbSymbol": "grimer",
       "form": 0
     },
@@ -377,6 +445,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "shellside",
+      "form": 0
+    },
+    {
       "dbSymbol": "gastly",
       "form": 0
     },
@@ -390,6 +462,10 @@
     },
     {
       "dbSymbol": "onix",
+      "form": 0
+    },
+    {
+      "dbSymbol": "steelix",
       "form": 0
     },
     {
@@ -433,6 +509,14 @@
       "form": 0
     },
     {
+      "dbSymbol": "guardia",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tyrogue",
+      "form": 0
+    },
+    {
       "dbSymbol": "hitmonlee",
       "form": 0
     },
@@ -441,7 +525,15 @@
       "form": 0
     },
     {
+      "dbSymbol": "hitmontop",
+      "form": 0
+    },
+    {
       "dbSymbol": "lickitung",
+      "form": 0
+    },
+    {
+      "dbSymbol": "lickilicky",
       "form": 0
     },
     {
@@ -461,11 +553,35 @@
       "form": 0
     },
     {
+      "dbSymbol": "rhyperior",
+      "form": 0
+    },
+    {
+      "dbSymbol": "happiny",
+      "form": 0
+    },
+    {
       "dbSymbol": "chansey",
       "form": 0
     },
     {
+      "dbSymbol": "blissey",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tangel",
+      "form": 0
+    },
+    {
       "dbSymbol": "tangela",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tangrowth",
+      "form": 0
+    },
+    {
+      "dbSymbol": "gelanla",
       "form": 0
     },
     {
@@ -478,6 +594,18 @@
     },
     {
       "dbSymbol": "seadra",
+      "form": 0
+    },
+    {
+      "dbSymbol": "kingdra",
+      "form": 0
+    },
+    {
+      "dbSymbol": "queendra",
+      "form": 0
+    },
+    {
+      "dbSymbol": "poissy",
       "form": 0
     },
     {
@@ -497,6 +625,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "mime_jr",
+      "form": 0
+    },
+    {
       "dbSymbol": "mr_mime",
       "form": 0
     },
@@ -505,7 +637,23 @@
       "form": 0
     },
     {
+      "dbSymbol": "scizor",
+      "form": 0
+    },
+    {
+      "dbSymbol": "kleavor",
+      "form": 0
+    },
+    {
+      "dbSymbol": "smoochum",
+      "form": 0
+    },
+    {
       "dbSymbol": "jynx",
+      "form": 0
+    },
+    {
+      "dbSymbol": "elekid",
       "form": 0
     },
     {
@@ -513,7 +661,19 @@
       "form": 0
     },
     {
+      "dbSymbol": "electivire",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magby",
+      "form": 0
+    },
+    {
       "dbSymbol": "magmar",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magmortar",
       "form": 0
     },
     {
@@ -541,6 +701,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "animon",
+      "form": 0
+    },
+    {
       "dbSymbol": "eevee",
       "form": 0
     },
@@ -557,7 +721,39 @@
       "form": 0
     },
     {
+      "dbSymbol": "sylveon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "umbreon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "espeon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "leafeon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "glaceon",
+      "form": 0
+    },
+    {
       "dbSymbol": "porygon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "porygon2",
+      "form": 0
+    },
+    {
+      "dbSymbol": "porygon_beta",
+      "form": 0
+    },
+    {
+      "dbSymbol": "porygon_z",
       "form": 0
     },
     {
@@ -581,19 +777,11 @@
       "form": 0
     },
     {
+      "dbSymbol": "munchlax",
+      "form": 0
+    },
+    {
       "dbSymbol": "snorlax",
-      "form": 0
-    },
-    {
-      "dbSymbol": "articuno",
-      "form": 0
-    },
-    {
-      "dbSymbol": "zapdos",
-      "form": 0
-    },
-    {
-      "dbSymbol": "moltres",
       "form": 0
     },
     {
@@ -609,11 +797,35 @@
       "form": 0
     },
     {
-      "dbSymbol": "mewtwo",
+      "dbSymbol": "articuno",
+      "form": 0
+    },
+    {
+      "dbSymbol": "zapdos",
+      "form": 0
+    },
+    {
+      "dbSymbol": "moltres",
       "form": 0
     },
     {
       "dbSymbol": "mew",
+      "form": 0
+    },
+    {
+      "dbSymbol": "mewtwo",
+      "form": 0
+    },
+    {
+      "dbSymbol": "statchu",
+      "form": 0
+    },
+    {
+      "dbSymbol": "meltan",
+      "form": 0
+    },
+    {
+      "dbSymbol": "melmetal",
       "form": 0
     },
     {
@@ -685,7 +897,7 @@
       "form": 0
     },
     {
-      "dbSymbol": "crobat",
+      "dbSymbol": "blossomole",
       "form": 0
     },
     {
@@ -697,23 +909,15 @@
       "form": 0
     },
     {
-      "dbSymbol": "pichu",
-      "form": 0
-    },
-    {
-      "dbSymbol": "cleffa",
-      "form": 0
-    },
-    {
-      "dbSymbol": "igglybuff",
-      "form": 0
-    },
-    {
       "dbSymbol": "togepi",
       "form": 0
     },
     {
       "dbSymbol": "togetic",
+      "form": 0
+    },
+    {
+      "dbSymbol": "togekiss",
       "form": 0
     },
     {
@@ -737,7 +941,7 @@
       "form": 0
     },
     {
-      "dbSymbol": "bellossom",
+      "dbSymbol": "azurill",
       "form": 0
     },
     {
@@ -749,11 +953,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "sudowoodo",
+      "dbSymbol": "bonsly",
       "form": 0
     },
     {
-      "dbSymbol": "politoed",
+      "dbSymbol": "sudowoodo",
       "form": 0
     },
     {
@@ -773,6 +977,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "ambipom",
+      "form": 0
+    },
+    {
       "dbSymbol": "sunkern",
       "form": 0
     },
@@ -785,6 +993,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "yanmega",
+      "form": 0
+    },
+    {
       "dbSymbol": "wooper",
       "form": 0
     },
@@ -793,19 +1005,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "espeon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "umbreon",
-      "form": 0
-    },
-    {
       "dbSymbol": "murkrow",
       "form": 0
     },
     {
-      "dbSymbol": "slowking",
+      "dbSymbol": "honchkrow",
       "form": 0
     },
     {
@@ -813,7 +1017,15 @@
       "form": 0
     },
     {
+      "dbSymbol": "mismagius",
+      "form": 0
+    },
+    {
       "dbSymbol": "unown",
+      "form": 0
+    },
+    {
+      "dbSymbol": "wynaut",
       "form": 0
     },
     {
@@ -822,6 +1034,10 @@
     },
     {
       "dbSymbol": "girafarig",
+      "form": 0
+    },
+    {
+      "dbSymbol": "farigiraf",
       "form": 0
     },
     {
@@ -837,11 +1053,15 @@
       "form": 0
     },
     {
+      "dbSymbol": "dudunsparce",
+      "form": 0
+    },
+    {
       "dbSymbol": "gligar",
       "form": 0
     },
     {
-      "dbSymbol": "steelix",
+      "dbSymbol": "gliscor",
       "form": 0
     },
     {
@@ -857,7 +1077,15 @@
       "form": 0
     },
     {
-      "dbSymbol": "scizor",
+      "dbSymbol": "overqwil",
+      "form": 0
+    },
+    {
+      "dbSymbol": "qwilspark",
+      "form": 0
+    },
+    {
+      "dbSymbol": "qwilfight",
       "form": 0
     },
     {
@@ -873,11 +1101,23 @@
       "form": 0
     },
     {
+      "dbSymbol": "weavile",
+      "form": 0
+    },
+    {
+      "dbSymbol": "sneasler",
+      "form": 0
+    },
+    {
       "dbSymbol": "teddiursa",
       "form": 0
     },
     {
       "dbSymbol": "ursaring",
+      "form": 0
+    },
+    {
+      "dbSymbol": "ursaluna",
       "form": 0
     },
     {
@@ -897,6 +1137,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "mamoswine",
+      "form": 0
+    },
+    {
       "dbSymbol": "corsola",
       "form": 0
     },
@@ -909,7 +1153,15 @@
       "form": 0
     },
     {
+      "dbSymbol": "bomushikaa",
+      "form": 0
+    },
+    {
       "dbSymbol": "delibird",
+      "form": 0
+    },
+    {
+      "dbSymbol": "mantyke",
       "form": 0
     },
     {
@@ -929,10 +1181,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "kingdra",
-      "form": 0
-    },
-    {
       "dbSymbol": "phanpy",
       "form": 0
     },
@@ -941,11 +1189,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "porygon2",
+      "dbSymbol": "stantler",
       "form": 0
     },
     {
-      "dbSymbol": "stantler",
+      "dbSymbol": "wyrdeer",
       "form": 0
     },
     {
@@ -953,43 +1201,7 @@
       "form": 0
     },
     {
-      "dbSymbol": "tyrogue",
-      "form": 0
-    },
-    {
-      "dbSymbol": "hitmontop",
-      "form": 0
-    },
-    {
-      "dbSymbol": "smoochum",
-      "form": 0
-    },
-    {
-      "dbSymbol": "elekid",
-      "form": 0
-    },
-    {
-      "dbSymbol": "magby",
-      "form": 0
-    },
-    {
       "dbSymbol": "miltank",
-      "form": 0
-    },
-    {
-      "dbSymbol": "blissey",
-      "form": 0
-    },
-    {
-      "dbSymbol": "raikou",
-      "form": 0
-    },
-    {
-      "dbSymbol": "entei",
-      "form": 0
-    },
-    {
-      "dbSymbol": "suicune",
       "form": 0
     },
     {
@@ -1002,6 +1214,18 @@
     },
     {
       "dbSymbol": "tyranitar",
+      "form": 0
+    },
+    {
+      "dbSymbol": "raikou",
+      "form": 0
+    },
+    {
+      "dbSymbol": "entei",
+      "form": 0
+    },
+    {
+      "dbSymbol": "suicune",
       "form": 0
     },
     {
@@ -1077,11 +1301,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "beautifly",
+      "dbSymbol": "cascoon",
       "form": 0
     },
     {
-      "dbSymbol": "cascoon",
+      "dbSymbol": "beautifly",
       "form": 0
     },
     {
@@ -1141,6 +1365,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "gallade",
+      "form": 0
+    },
+    {
       "dbSymbol": "surskit",
       "form": 0
     },
@@ -1154,6 +1382,14 @@
     },
     {
       "dbSymbol": "breloom",
+      "form": 0
+    },
+    {
+      "dbSymbol": "galbi",
+      "form": 0
+    },
+    {
+      "dbSymbol": "yuuuu",
       "form": 0
     },
     {
@@ -1201,11 +1437,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "azurill",
+      "dbSymbol": "nosepass",
       "form": 0
     },
     {
-      "dbSymbol": "nosepass",
+      "dbSymbol": "probopass",
       "form": 0
     },
     {
@@ -1269,7 +1505,15 @@
       "form": 0
     },
     {
+      "dbSymbol": "budew",
+      "form": 0
+    },
+    {
       "dbSymbol": "roselia",
+      "form": 0
+    },
+    {
+      "dbSymbol": "roserade",
       "form": 0
     },
     {
@@ -1314,6 +1558,10 @@
     },
     {
       "dbSymbol": "grumpig",
+      "form": 0
+    },
+    {
+      "dbSymbol": "lilibra",
       "form": 0
     },
     {
@@ -1437,6 +1685,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "dusknoir",
+      "form": 0
+    },
+    {
       "dbSymbol": "tropius",
       "form": 0
     },
@@ -1449,15 +1701,15 @@
       "form": 0
     },
     {
-      "dbSymbol": "wynaut",
-      "form": 0
-    },
-    {
       "dbSymbol": "snorunt",
       "form": 0
     },
     {
       "dbSymbol": "glalie",
+      "form": 0
+    },
+    {
+      "dbSymbol": "froslass",
       "form": 0
     },
     {
@@ -1526,6 +1778,18 @@
     },
     {
       "dbSymbol": "registeel",
+      "form": 0
+    },
+    {
+      "dbSymbol": "regidrago",
+      "form": 0
+    },
+    {
+      "dbSymbol": "regieleki",
+      "form": 0
+    },
+    {
+      "dbSymbol": "regigigas",
       "form": 0
     },
     {
@@ -1633,14 +1897,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "budew",
-      "form": 0
-    },
-    {
-      "dbSymbol": "roserade",
-      "form": 0
-    },
-    {
       "dbSymbol": "cranidos",
       "form": 0
     },
@@ -1705,10 +1961,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "ambipom",
-      "form": 0
-    },
-    {
       "dbSymbol": "drifloon",
       "form": 0
     },
@@ -1722,14 +1974,6 @@
     },
     {
       "dbSymbol": "lopunny",
-      "form": 0
-    },
-    {
-      "dbSymbol": "mismagius",
-      "form": 0
-    },
-    {
-      "dbSymbol": "honchkrow",
       "form": 0
     },
     {
@@ -1761,18 +2005,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "bonsly",
-      "form": 0
-    },
-    {
-      "dbSymbol": "mime_jr",
-      "form": 0
-    },
-    {
-      "dbSymbol": "happiny",
-      "form": 0
-    },
-    {
       "dbSymbol": "chatot",
       "form": 0
     },
@@ -1790,10 +2022,6 @@
     },
     {
       "dbSymbol": "garchomp",
-      "form": 0
-    },
-    {
-      "dbSymbol": "munchlax",
       "form": 0
     },
     {
@@ -1841,87 +2069,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "mantyke",
-      "form": 0
-    },
-    {
       "dbSymbol": "snover",
       "form": 0
     },
     {
       "dbSymbol": "abomasnow",
-      "form": 0
-    },
-    {
-      "dbSymbol": "weavile",
-      "form": 0
-    },
-    {
-      "dbSymbol": "magnezone",
-      "form": 0
-    },
-    {
-      "dbSymbol": "lickilicky",
-      "form": 0
-    },
-    {
-      "dbSymbol": "rhyperior",
-      "form": 0
-    },
-    {
-      "dbSymbol": "tangrowth",
-      "form": 0
-    },
-    {
-      "dbSymbol": "electivire",
-      "form": 0
-    },
-    {
-      "dbSymbol": "magmortar",
-      "form": 0
-    },
-    {
-      "dbSymbol": "togekiss",
-      "form": 0
-    },
-    {
-      "dbSymbol": "yanmega",
-      "form": 0
-    },
-    {
-      "dbSymbol": "leafeon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "glaceon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "gliscor",
-      "form": 0
-    },
-    {
-      "dbSymbol": "mamoswine",
-      "form": 0
-    },
-    {
-      "dbSymbol": "porygon_z",
-      "form": 0
-    },
-    {
-      "dbSymbol": "gallade",
-      "form": 0
-    },
-    {
-      "dbSymbol": "probopass",
-      "form": 0
-    },
-    {
-      "dbSymbol": "dusknoir",
-      "form": 0
-    },
-    {
-      "dbSymbol": "froslass",
       "form": 0
     },
     {
@@ -1949,27 +2101,19 @@
       "form": 0
     },
     {
-      "dbSymbol": "heatran",
-      "form": 0
-    },
-    {
-      "dbSymbol": "regigigas",
-      "form": 0
-    },
-    {
       "dbSymbol": "giratina",
       "form": 0
     },
     {
+      "dbSymbol": "arceus",
+      "form": 0
+    },
+    {
+      "dbSymbol": "heatran",
+      "form": 0
+    },
+    {
       "dbSymbol": "cresselia",
-      "form": 0
-    },
-    {
-      "dbSymbol": "phione",
-      "form": 0
-    },
-    {
-      "dbSymbol": "manaphy",
       "form": 0
     },
     {
@@ -1981,11 +2125,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "arceus",
+      "dbSymbol": "phione",
       "form": 0
     },
     {
-      "dbSymbol": "victini",
+      "dbSymbol": "manaphy",
       "form": 0
     },
     {
@@ -2213,6 +2357,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "basculegion",
+      "form": 0
+    },
+    {
       "dbSymbol": "sandile",
       "form": 0
     },
@@ -2369,6 +2517,18 @@
       "form": 0
     },
     {
+      "dbSymbol": "escahelmet",
+      "form": 0
+    },
+    {
+      "dbSymbol": "shelmet",
+      "form": 0
+    },
+    {
+      "dbSymbol": "accelgor",
+      "form": 0
+    },
+    {
       "dbSymbol": "foongus",
       "form": 0
     },
@@ -2473,14 +2633,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "shelmet",
-      "form": 0
-    },
-    {
-      "dbSymbol": "accelgor",
-      "form": 0
-    },
-    {
       "dbSymbol": "stunfisk",
       "form": 0
     },
@@ -2510,6 +2662,10 @@
     },
     {
       "dbSymbol": "bisharp",
+      "form": 0
+    },
+    {
+      "dbSymbol": "kingambit",
       "form": 0
     },
     {
@@ -2573,11 +2729,23 @@
       "form": 0
     },
     {
+      "dbSymbol": "keldeo",
+      "form": 0
+    },
+    {
       "dbSymbol": "tornadus",
       "form": 0
     },
     {
       "dbSymbol": "thundurus",
+      "form": 0
+    },
+    {
+      "dbSymbol": "landorus",
+      "form": 0
+    },
+    {
+      "dbSymbol": "enamorus",
       "form": 0
     },
     {
@@ -2589,15 +2757,7 @@
       "form": 0
     },
     {
-      "dbSymbol": "landorus",
-      "form": 0
-    },
-    {
       "dbSymbol": "kyurem",
-      "form": 0
-    },
-    {
-      "dbSymbol": "keldeo",
       "form": 0
     },
     {
@@ -2606,6 +2766,10 @@
     },
     {
       "dbSymbol": "genesect",
+      "form": 0
+    },
+    {
+      "dbSymbol": "victini",
       "form": 0
     },
     {
@@ -2674,7 +2838,7 @@
     },
     {
       "dbSymbol": "vivillon",
-      "form": 0
+      "form": 8
     },
     {
       "dbSymbol": "litleo",
@@ -2809,10 +2973,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "sylveon",
-      "form": 0
-    },
-    {
       "dbSymbol": "hawlucha",
       "form": 0
     },
@@ -2850,7 +3010,7 @@
     },
     {
       "dbSymbol": "pumpkaboo",
-      "form": 0
+      "form": 1
     },
     {
       "dbSymbol": "gourgeist",
@@ -2894,6 +3054,10 @@
     },
     {
       "dbSymbol": "volcanion",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magearna",
       "form": 0
     },
     {
@@ -3181,39 +3345,7 @@
       "form": 0
     },
     {
-      "dbSymbol": "nihilego",
-      "form": 0
-    },
-    {
-      "dbSymbol": "buzzwole",
-      "form": 0
-    },
-    {
-      "dbSymbol": "pheromosa",
-      "form": 0
-    },
-    {
-      "dbSymbol": "xurkitree",
-      "form": 0
-    },
-    {
-      "dbSymbol": "celesteela",
-      "form": 0
-    },
-    {
-      "dbSymbol": "kartana",
-      "form": 0
-    },
-    {
-      "dbSymbol": "guzzlord",
-      "form": 0
-    },
-    {
       "dbSymbol": "necrozma",
-      "form": 0
-    },
-    {
-      "dbSymbol": "magearna",
       "form": 0
     },
     {
@@ -3221,31 +3353,7 @@
       "form": 0
     },
     {
-      "dbSymbol": "poipole",
-      "form": 0
-    },
-    {
-      "dbSymbol": "naganadel",
-      "form": 0
-    },
-    {
-      "dbSymbol": "stakataka",
-      "form": 0
-    },
-    {
-      "dbSymbol": "blacephalon",
-      "form": 0
-    },
-    {
       "dbSymbol": "zeraora",
-      "form": 0
-    },
-    {
-      "dbSymbol": "meltan",
-      "form": 0
-    },
-    {
-      "dbSymbol": "melmetal",
       "form": 0
     },
     {
@@ -3381,6 +3489,14 @@
       "form": 0
     },
     {
+      "dbSymbol": "dipplin",
+      "form": 0
+    },
+    {
+      "dbSymbol": "hydrapple",
+      "form": 0
+    },
+    {
       "dbSymbol": "silicobra",
       "form": 0
     },
@@ -3474,7 +3590,7 @@
     },
     {
       "dbSymbol": "mr_rime",
-      "form": 0
+      "form": 1
     },
     {
       "dbSymbol": "runerigus",
@@ -3549,6 +3665,10 @@
       "form": 0
     },
     {
+      "dbSymbol": "archaludon",
+      "form": 0
+    },
+    {
       "dbSymbol": "dreepy",
       "form": 0
     },
@@ -3585,14 +3705,6 @@
       "form": 0
     },
     {
-      "dbSymbol": "regieleki",
-      "form": 0
-    },
-    {
-      "dbSymbol": "regidrago",
-      "form": 0
-    },
-    {
       "dbSymbol": "glastrier",
       "form": 0
     },
@@ -3602,34 +3714,6 @@
     },
     {
       "dbSymbol": "calyrex",
-      "form": 0
-    },
-    {
-      "dbSymbol": "wyrdeer",
-      "form": 0
-    },
-    {
-      "dbSymbol": "kleavor",
-      "form": 0
-    },
-    {
-      "dbSymbol": "ursaluna",
-      "form": 0
-    },
-    {
-      "dbSymbol": "basculegion",
-      "form": 0
-    },
-    {
-      "dbSymbol": "sneasler",
-      "form": 0
-    },
-    {
-      "dbSymbol": "overqwil",
-      "form": 0
-    },
-    {
-      "dbSymbol": "enamorus",
       "form": 0
     },
     {
@@ -3925,71 +4009,15 @@
       "form": 0
     },
     {
-      "dbSymbol": "annihilape",
-      "form": 0
-    },
-    {
       "dbSymbol": "clodsire",
       "form": 0
     },
     {
-      "dbSymbol": "farigiraf",
+      "dbSymbol": "poltchageist",
       "form": 0
     },
     {
-      "dbSymbol": "dudunsparce",
-      "form": 0
-    },
-    {
-      "dbSymbol": "kingambit",
-      "form": 0
-    },
-    {
-      "dbSymbol": "great_tusk",
-      "form": 0
-    },
-    {
-      "dbSymbol": "scream_tail",
-      "form": 0
-    },
-    {
-      "dbSymbol": "brute_bonnet",
-      "form": 0
-    },
-    {
-      "dbSymbol": "flutter_mane",
-      "form": 0
-    },
-    {
-      "dbSymbol": "slither_wing",
-      "form": 0
-    },
-    {
-      "dbSymbol": "sandy_shocks",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_treads",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_bundle",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_hands",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_jugulis",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_moth",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_thorns",
+      "dbSymbol": "sinistcha",
       "form": 0
     },
     {
@@ -4029,39 +4057,11 @@
       "form": 0
     },
     {
-      "dbSymbol": "roaring_moon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_valiant",
-      "form": 0
-    },
-    {
       "dbSymbol": "koraidon",
       "form": 0
     },
     {
       "dbSymbol": "miraidon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "walking_wake",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_leaves",
-      "form": 0
-    },
-    {
-      "dbSymbol": "dipplin",
-      "form": 0
-    },
-    {
-      "dbSymbol": "poltchageist",
-      "form": 0
-    },
-    {
-      "dbSymbol": "sinistcha",
       "form": 0
     },
     {
@@ -4077,31 +4077,11 @@
       "form": 0
     },
     {
+      "dbSymbol": "pecharunt",
+      "form": 0
+    },
+    {
       "dbSymbol": "ogerpon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "archaludon",
-      "form": 0
-    },
-    {
-      "dbSymbol": "hydrapple",
-      "form": 0
-    },
-    {
-      "dbSymbol": "gouging_fire",
-      "form": 0
-    },
-    {
-      "dbSymbol": "raging_bolt",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_boulder",
-      "form": 0
-    },
-    {
-      "dbSymbol": "iron_crown",
       "form": 0
     },
     {
@@ -4109,107 +4089,127 @@
       "form": 0
     },
     {
-      "dbSymbol": "pecharunt",
+      "dbSymbol": "nihilego",
       "form": 0
     },
     {
-      "dbSymbol": "animon",
+      "dbSymbol": "buzzwole",
       "form": 0
     },
     {
-      "dbSymbol": "bomushikaa",
+      "dbSymbol": "pheromosa",
       "form": 0
     },
     {
-      "dbSymbol": "meow",
+      "dbSymbol": "xurkitree",
       "form": 0
     },
     {
-      "dbSymbol": "para",
+      "dbSymbol": "celesteela",
       "form": 0
     },
     {
-      "dbSymbol": "tangel",
+      "dbSymbol": "kartana",
       "form": 0
     },
     {
-      "dbSymbol": "gelanla",
+      "dbSymbol": "guzzlord",
       "form": 0
     },
     {
-      "dbSymbol": "qwilspark",
+      "dbSymbol": "poipole",
       "form": 0
     },
     {
-      "dbSymbol": "qwilfight",
+      "dbSymbol": "naganadel",
       "form": 0
     },
     {
-      "dbSymbol": "guardia",
+      "dbSymbol": "stakataka",
       "form": 0
     },
     {
-      "dbSymbol": "blossomole",
+      "dbSymbol": "blacephalon",
       "form": 0
     },
     {
-      "dbSymbol": "shellside",
+      "dbSymbol": "scream_tail",
       "form": 0
     },
     {
-      "dbSymbol": "porygon_beta",
+      "dbSymbol": "sandy_shocks",
       "form": 0
     },
     {
-      "dbSymbol": "canin",
+      "dbSymbol": "flutter_mane",
       "form": 0
     },
     {
-      "dbSymbol": "vulpi",
+      "dbSymbol": "great_tusk",
       "form": 0
     },
     {
-      "dbSymbol": "poissy",
+      "dbSymbol": "raging_bolt",
       "form": 0
     },
     {
-      "dbSymbol": "doduno",
+      "dbSymbol": "gouging_fire",
       "form": 0
     },
     {
-      "dbSymbol": "pony",
+      "dbSymbol": "walking_wake",
       "form": 0
     },
     {
-      "dbSymbol": "morv",
+      "dbSymbol": "roaring_moon",
       "form": 0
     },
     {
-      "dbSymbol": "escahelmet",
+      "dbSymbol": "brute_bonnet",
       "form": 0
     },
     {
-      "dbSymbol": "lilibra",
+      "dbSymbol": "slither_wing",
       "form": 0
     },
     {
-      "dbSymbol": "galbi",
+      "dbSymbol": "iron_bundle",
       "form": 0
     },
     {
-      "dbSymbol": "yuuuu",
+      "dbSymbol": "iron_treads",
       "form": 0
     },
     {
-      "dbSymbol": "statchu",
+      "dbSymbol": "iron_thorns",
       "form": 0
     },
     {
-      "dbSymbol": "queendra",
+      "dbSymbol": "iron_hands",
       "form": 0
     },
     {
-      "dbSymbol": "nidorin",
+      "dbSymbol": "iron_valiant",
+      "form": 0
+    },
+    {
+      "dbSymbol": "iron_jugulis",
+      "form": 0
+    },
+    {
+      "dbSymbol": "iron_moth",
+      "form": 0
+    },
+    {
+      "dbSymbol": "iron_crown",
+      "form": 0
+    },
+    {
+      "dbSymbol": "iron_boulder",
+      "form": 0
+    },
+    {
+      "dbSymbol": "iron_leaves",
       "form": 0
     }
   ]

@@ -5,6 +5,10 @@
   "forms": [
     {
       "form": 0,
+      "formTextId": {
+        "name": 29,
+        "description": 0
+      },
       "height": 1.2,
       "weight": 38,
       "type1": "normal",
@@ -60,246 +64,540 @@
         "footprint": "0022",
         "character": "0022",
         "characterShiny": "0022s",
-        "cry": "0022.ogg",
-        "hasFemale": false,
         "egg": "egg",
-        "iconEgg": "egg"
+        "iconEgg": "egg",
+        "cry": "0022.ogg",
+        "hasFemale": false
       },
       "moveSet": [
         {
-          "move": "leer",
           "klass": "LevelLearnableMove",
+          "move": "leer",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "growl",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "peck",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "pursuit",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "pluck",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "drill_run",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
-          "move": "leer",
           "klass": "LevelLearnableMove",
+          "move": "leer",
           "level": 4
         },
         {
-          "move": "pursuit",
           "klass": "LevelLearnableMove",
+          "move": "pursuit",
           "level": 8
         },
         {
-          "move": "fury_attack",
           "klass": "LevelLearnableMove",
+          "move": "fury_attack",
           "level": 11
         },
         {
-          "move": "aerial_ace",
           "klass": "LevelLearnableMove",
+          "move": "aerial_ace",
           "level": 15
         },
         {
-          "move": "mirror_move",
           "klass": "LevelLearnableMove",
+          "move": "mirror_move",
           "level": 18
         },
         {
-          "move": "assurance",
           "klass": "LevelLearnableMove",
+          "move": "assurance",
           "level": 23
         },
         {
-          "move": "agility",
           "klass": "LevelLearnableMove",
+          "move": "agility",
           "level": 27
         },
         {
-          "move": "focus_energy",
           "klass": "LevelLearnableMove",
+          "move": "focus_energy",
           "level": 32
         },
         {
-          "move": "roost",
           "klass": "LevelLearnableMove",
+          "move": "roost",
           "level": 36
         },
         {
-          "move": "drill_peck",
           "klass": "LevelLearnableMove",
+          "move": "drill_peck",
           "level": 41
         },
         {
-          "move": "drill_run",
           "klass": "LevelLearnableMove",
+          "move": "drill_run",
           "level": 45
         },
         {
-          "move": "fly",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fly"
         },
         {
-          "move": "hyper_beam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
         },
         {
-          "move": "toxic",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "toxic"
         },
         {
-          "move": "double_team",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "double_team"
         },
         {
-          "move": "sky_attack",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "sky_attack"
         },
         {
-          "move": "rest",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rest"
         },
         {
-          "move": "substitute",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "substitute"
         },
         {
-          "move": "thief",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thief"
         },
         {
-          "move": "snore",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "snore"
         },
         {
-          "move": "protect",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "protect"
         },
         {
-          "move": "false_swipe",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "false_swipe"
         },
         {
-          "move": "swagger",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "swagger"
         },
         {
-          "move": "steel_wing",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "steel_wing"
         },
         {
-          "move": "attract",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "attract"
         },
         {
-          "move": "sleep_talk",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
         },
         {
-          "move": "return",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "return"
         },
         {
-          "move": "frustration",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "frustration"
         },
         {
-          "move": "hidden_power",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hidden_power"
         },
         {
-          "move": "rain_dance",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
         },
         {
-          "move": "sunny_day",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
         },
         {
-          "move": "uproar",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "uproar"
         },
         {
-          "move": "heat_wave",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "heat_wave"
         },
         {
-          "move": "facade",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "facade"
         },
         {
-          "move": "aerial_ace",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "aerial_ace"
         },
         {
-          "move": "roost",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "roost"
         },
         {
-          "move": "tailwind",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "tailwind"
         },
         {
-          "move": "u_turn",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "u_turn"
         },
         {
-          "move": "giga_impact",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
         },
         {
-          "move": "defog",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "defog"
         },
         {
-          "move": "round",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "round"
         },
         {
-          "move": "echoed_voice",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "echoed_voice"
         },
         {
-          "move": "work_up",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "work_up"
         },
         {
-          "move": "drill_run",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "drill_run"
         },
         {
-          "move": "confide",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "confide"
         },
         {
-          "move": "laser_focus",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "laser_focus"
         },
         {
-          "move": "throat_chop",
-          "klass": "TutorLearnableMove"
+          "klass": "TutorLearnableMove",
+          "move": "throat_chop"
+        }
+      ]
+    },
+    {
+      "form": 1,
+      "formTextId": {
+        "name": 1623,
+        "description": 574
+      },
+      "height": 1.2,
+      "weight": 38,
+      "type1": "dark",
+      "type2": "flying",
+      "baseHp": 65,
+      "baseAtk": 61,
+      "baseDfe": 61,
+      "baseSpd": 100,
+      "baseAts": 90,
+      "baseDfs": 65,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 2,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [],
+      "experienceType": 1,
+      "baseExperience": 155,
+      "baseLoyalty": 50,
+      "catchRate": 90,
+      "femaleRate": 50,
+      "breedGroups": [
+        4,
+        4
+      ],
+      "hatchSteps": 1920,
+      "babyDbSymbol": "spearow",
+      "babyForm": 1,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
         }
       ],
-      "formTextId": {
-        "name": 29,
-        "description": 0
-      }
+      "abilities": [
+        "keen_eye",
+        "keen_eye",
+        "sniper"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "",
+        "frontShiny": "",
+        "back": "",
+        "backShiny": "",
+        "footprint": "0022",
+        "character": "",
+        "characterShiny": "",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "0022.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "leer",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "growl",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "peck",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "pursuit",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "pluck",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "drill_run",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "leer",
+          "level": 4
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "pursuit",
+          "level": 8
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "fury_attack",
+          "level": 11
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "aerial_ace",
+          "level": 15
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "mirror_move",
+          "level": 18
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "assurance",
+          "level": 23
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "agility",
+          "level": 27
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "focus_energy",
+          "level": 32
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "roost",
+          "level": 36
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "drill_peck",
+          "level": 41
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "drill_run",
+          "level": 45
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fly"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "toxic"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "double_team"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "sky_attack"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "thief"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "snore"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "false_swipe"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "swagger"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "steel_wing"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "attract"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "return"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "frustration"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hidden_power"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "uproar"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "heat_wave"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "aerial_ace"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "roost"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "tailwind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "u_turn"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "defog"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "round"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "echoed_voice"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "work_up"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "drill_run"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "confide"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "laser_focus"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "throat_chop"
+        }
+      ]
     }
   ]
 }

@@ -6,11 +6,188 @@
     "activeFile": "Maps/027 Environement 1.tmx",
     "automapping.whileDrawing": true,
     "expandedProjectPaths": [
-        ".",
         "Maps",
+        ".",
         "Tilesets"
     ],
     "fileStates": {
+        "C:/Users/saint/Documents/GitHub/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/new_interieur.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Maps/rm_22_des___map_monde.tmx": {
+            "scale": 0.17772651006711407,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1665.480292659901,
+                "y": 2385.6879867831017
+            }
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Maps/rm_22_kan___route_1___bourg_palette__2_4_.tmx": {
+            "scale": 0.22067708333333333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1277.8852962001417,
+                "y": 1921.359452442766
+            }
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/Kanto_1.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-Animations.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-Assets.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-AssetsCustom.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-Buildings.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-HubCustom.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-Misc..tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-Mounts.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-Nature.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/TECH-borders.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/X-Asset.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/X-Exterieur.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/X-Exterieur_1.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/X-Exterieur_2.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/des_mapmonde.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/kan_kanto.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/passages.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/systemtags.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/PSDK Base/Data/Tiled/Tilesets/terrain_tag.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_1_kan___for__t_de_jade__5_8_.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 1920,
+                "y": 1281
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_1_kan___route_2___jadielle__3_6_.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1459,
+                "y": 130
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_2_kan___route_3__3_6_.tmx": {
+            "scale": 0.36404296875,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1278.6952089704382,
+                "y": 640.034336606041
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_2_kan___route_4___argenta__6_9_.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1352,
+                "y": 1526
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_3_kan___acad__mie_indigo.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 2858,
+                "y": 688
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_3_kan___route_5__7_10_.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 1803.030303030303,
+                "y": -24.24242424242425
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_4_kan___mont_s__l__nite__9_12_.tmx": {
+            "scale": 0.27584635416666664,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1344.9516167099364,
+                "y": 1116.56360632523
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_5_kan___route_6__10_13_.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 501.33333333333326,
+                "y": 430.6666666666667
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_6_kan___route_7___azuria__11_14_.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 642,
+                "y": 1770
+            }
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/kan_acad_mieindigo.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/kan_foretdejade.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/kan_kanto.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/kan_kanto2.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/kan_monts_l_nite.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/passages.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/systemtags.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/terrain_tag.tsx": {
+            "scaleInDock": 1
+        },
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Maps/DimCen.tmx": {
             "scale": 0.33,
             "selectedLayer": 0,
@@ -128,7 +305,7 @@
             "selectedLayer": 9,
             "viewCenter": {
                 "x": 800,
-                "y": 1919
+                "y": 1920
             }
         },
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/QG Galaxyv2.tsx": {
@@ -204,6 +381,22 @@
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/types.tsx": {
             "scaleInDock": 1
         },
+        "Maps/000 Bourg Palette.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 23,
+            "viewCenter": {
+                "x": 2384,
+                "y": 401.33333333333337
+            }
+        },
+        "Maps/001 PalletTown.tmx": {
+            "scale": 0.22067708333333333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1277.8852962001417,
+                "y": 1921.359452442766
+            }
+        },
         "Maps/003 Hub.tmx": {
             "scale": 0.33,
             "selectedLayer": 16,
@@ -212,12 +405,20 @@
                 "y": 1266.6666666666667
             }
         },
+        "Maps/004 Elevator 1.tmx": {
+            "scale": 0.9807870370370371,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 399.67901817323576,
+                "y": 431.79608213358506
+            }
+        },
         "Maps/005 River.tmx": {
             "scale": 0.75,
-            "selectedLayer": 60,
+            "selectedLayer": 67,
             "viewCenter": {
-                "x": 1061.3333333333333,
-                "y": 1160
+                "x": 1024,
+                "y": 1024.6666666666665
             }
         },
         "Maps/017 BattleArena.tmx": {
@@ -240,19 +441,19 @@
             "expandedGroupLayers": [
                 2
             ],
-            "scale": 0.5,
-            "selectedLayer": 13,
+            "scale": 1,
+            "selectedLayer": 12,
             "viewCenter": {
-                "x": 1250,
-                "y": 1834
+                "x": 1280,
+                "y": 1280.5
             }
         },
         "Maps/023 Metro.tmx": {
-            "scale": 0.5,
-            "selectedLayer": 8,
+            "scale": 0.33,
+            "selectedLayer": 2,
             "viewCenter": {
-                "x": 1414,
-                "y": 1790
+                "x": 1624.242424242424,
+                "y": 1848.4848484848483
             }
         },
         "Maps/024 Dortoir.tmx": {
@@ -280,32 +481,155 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 0.33,
-            "selectedLayer": 19,
+            "scale": 0.25,
+            "selectedLayer": 21,
             "viewCenter": {
-                "x": 2833.333333333333,
-                "y": 1906.0606060606062
+                "x": 3052,
+                "y": 2196
+            }
+        },
+        "Maps/K001 PalletTown.tmx": {
+            "expandedGroupLayers": [
+                4,
+                3
+            ],
+            "scale": 0.125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1280,
+                "y": 1916
+            }
+        },
+        "Maps/K002 ViridianCity.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1280,
+                "y": 1281
+            }
+        },
+        "Maps/K003 Route3.tmx": {
+            "scale": 1,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1751,
+                "y": 510
+            }
+        },
+        "Maps/K004 Academie Indigo.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 9,
+            "viewCenter": {
+                "x": 1984,
+                "y": 686
+            }
+        },
+        "Maps/K005 Foretdejade.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1920,
+                "y": 1282
+            }
+        },
+        "Maps/K006 Argenta.tmx": {
+            "scale": 1,
+            "selectedLayer": 15,
+            "viewCenter": {
+                "x": 1280,
+                "y": 2560.5
+            }
+        },
+        "Maps/K007 Route5.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 11,
+            "viewCenter": {
+                "x": 1920,
+                "y": 1282
+            }
+        },
+        "Maps/K008 Mont Selenite.tmx": {
+            "scale": 0.125,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1224,
+                "y": 3748
+            }
+        },
+        "Maps/K009 Route6.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 14,
+            "viewCenter": {
+                "x": 3657.333333333333,
+                "y": 418.6666666666667
+            }
+        },
+        "Maps/K010 Azuria.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1708,
+                "y": 2356
             }
         },
         "Maps/X-CentrePokemon.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
-        "Maps/rules_TECH_nature.tmx": {
-            "scale": 0.86650390625,
-            "selectedLayer": 1,
+        "Maps/X000 WorldMap.tmx": {
+            "expandedGroupLayers": [
+                21
+            ],
+            "scale": 0.5,
+            "selectedLayer": 7,
             "viewCenter": {
-                "x": 512.4039220105941,
-                "y": 256.201961005297
+                "x": 704,
+                "y": 660
+            }
+        },
+        "Maps/rules_TECH_assets.tmx": {
+            "scale": 0.8961914062499999,
+            "selectedLayer": 12,
+            "viewCenter": {
+                "x": 781.0831426392069,
+                "y": 255.52577094911194
+            }
+        },
+        "Maps/rules_TECH_nature.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 512,
+                "y": 256.3333333333333
             }
         },
         "Maps/rules_TECH_trees.tmx": {
-            "scale": 1.5,
-            "selectedLayer": 6,
+            "scale": 1,
+            "selectedLayer": 2,
             "viewCenter": {
-                "x": 542.6666666666666,
-                "y": 426
+                "x": 256,
+                "y": 255.5
             }
+        },
+        "Tilesets/Kanto_1.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/Kanto_2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/Kanto_Cave_1.tsx": {
+            "scaleInDock": 1
+        },
+        "Tilesets/Kanto_Foret.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tilesets/Kanto_Int_1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
         },
         "Tilesets/TECH-Animations.tsx": {
             "scaleInDock": 1,
@@ -331,6 +655,9 @@
         "Tilesets/TECH-Casino.tsx": {
             "scaleInDock": 1
         },
+        "Tilesets/TECH-Elevator.tsx": {
+            "scaleInDock": 1
+        },
         "Tilesets/TECH-HQ.tsx": {
             "scaleInDock": 1
         },
@@ -352,7 +679,8 @@
             "scaleInDock": 1
         },
         "Tilesets/TECH-Nature.tsx": {
-            "scaleInDock": 1
+            "scaleInDock": 1,
+            "scaleInEditor": 1
         },
         "Tilesets/TECH-Photo.tsx": {
             "scaleInDock": 1
@@ -397,8 +725,21 @@
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "Tilesets/X-MapMonde.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 0.75
+        },
+        "Tilesets/kan_monts_l_nite.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
         "Tilesets/metro.tsx": {
             "scaleInDock": 1
+        },
+        "Tilesets/new_interieur.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
         },
         "Tilesets/passages.tsx": {
             "scaleInDock": 1
@@ -410,26 +751,33 @@
             "scaleInDock": 1
         }
     },
+    "last.externalTilesetPath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Tilesets",
     "last.imagePath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Assets",
     "openFiles": [
-        "Maps/027 Environement 1.tmx",
+        "Maps/K008 Mont Selenite.tmx",
         "Maps/rules_TECH_nature.tmx",
+        "Maps/K002 ViridianCity.tmx",
+        "Maps/K007 Route5.tmx",
+        "Maps/K001 PalletTown.tmx",
+        "Maps/K005 Foretdejade.tmx",
+        "Maps/K006 Argenta.tmx",
+        "Maps/027 Environement 1.tmx",
         "Maps/rules_TECH_trees.tmx"
     ],
     "project": "Pokemon.tiled-project",
     "recentFiles": [
-        "Maps/rules_TECH_trees.tmx",
+        "Maps/K008 Mont Selenite.tmx",
         "Maps/rules_TECH_nature.tmx",
+        "Maps/K002 ViridianCity.tmx",
+        "Maps/K007 Route5.tmx",
+        "Maps/K001 PalletTown.tmx",
+        "Maps/K005 Foretdejade.tmx",
+        "Maps/K006 Argenta.tmx",
+        "Maps/rules_TECH_trees.tmx",
         "Maps/027 Environement 1.tmx",
-        "Tilesets/X-Exterieur.tsx",
-        "Tilesets/X-Exterieur_2.tsx",
-        "Tilesets/X-Asset.tsx",
-        "Tilesets/X-Exterieur_1.tsx",
-        "Maps/005 River.tmx",
-        "Tilesets/TECH-Animations.tsx",
-        "Maps/022 Hub.tmx",
-        "Maps/023 Metro.tmx",
-        "Tilesets/TECH_Lab.tsx"
+        "Maps/000 Bourg Palette.tmx",
+        "Maps/K009 Route6.tmx",
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_5_kan___route_6__10_13_.tmx"
     ],
     "tileset.lastUsedFormat": "tsx"
 }

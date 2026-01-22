@@ -1,0 +1,23 @@
+{
+  "recent_projects": [
+    {
+      "path": "C:\\Users\\saint\\Documents\\GitHub\\pokemon-unknow\\Pok\u00e9mon Unknow\\project.studio",
+      "title": "Pok\u00e9mon Awakening"
+    }
+  ],
+  "theme": {
+    "mode": "dark",
+    "custom_colors": {
+      "primary": "#6366f1",
+      "secondary": "#8b5cf6",
+      "success": "#22c55e",
+      "warning": "#eab308",
+      "error": "#ef4444"
+    }
+  },
+  "window": {
+    "width": 1000,
+    "height": 700
+  },
+  "language": "en"
+}

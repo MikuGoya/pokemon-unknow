@@ -1,0 +1,256 @@
+{
+  "klass": "Dex",
+  "id": 21,
+  "dbSymbol": "henkadex",
+  "startId": 1,
+  "csv": {
+    "csvFileId": 100063,
+    "csvTextIndex": 21
+  },
+  "creatures": [
+    {
+      "dbSymbol": "spearow",
+      "form": 1
+    },
+    {
+      "dbSymbol": "fearow",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sandshrew",
+      "form": 2
+    },
+    {
+      "dbSymbol": "sandslash",
+      "form": 2
+    },
+    {
+      "dbSymbol": "cleffa",
+      "form": 2
+    },
+    {
+      "dbSymbol": "clefairy",
+      "form": 1
+    },
+    {
+      "dbSymbol": "clefable",
+      "form": 1
+    },
+    {
+      "dbSymbol": "igglybuff",
+      "form": 2
+    },
+    {
+      "dbSymbol": "jigglypuff",
+      "form": 1
+    },
+    {
+      "dbSymbol": "wigglytuff",
+      "form": 1
+    },
+    {
+      "dbSymbol": "paras",
+      "form": 1
+    },
+    {
+      "dbSymbol": "parasect",
+      "form": 1
+    },
+    {
+      "dbSymbol": "mankey",
+      "form": 1
+    },
+    {
+      "dbSymbol": "primeape",
+      "form": 1
+    },
+    {
+      "dbSymbol": "poliwag",
+      "form": 1
+    },
+    {
+      "dbSymbol": "poliwhirl",
+      "form": 1
+    },
+    {
+      "dbSymbol": "poliwrath",
+      "form": 1
+    },
+    {
+      "dbSymbol": "politoed",
+      "form": 2
+    },
+    {
+      "dbSymbol": "machop",
+      "form": 1
+    },
+    {
+      "dbSymbol": "machoke",
+      "form": 1
+    },
+    {
+      "dbSymbol": "machamp",
+      "form": 1
+    },
+    {
+      "dbSymbol": "magnemite",
+      "form": 3
+    },
+    {
+      "dbSymbol": "magneton",
+      "form": 3
+    },
+    {
+      "dbSymbol": "magnezone",
+      "form": 3
+    },
+    {
+      "dbSymbol": "onix",
+      "form": 1
+    },
+    {
+      "dbSymbol": "steelix",
+      "form": 1
+    },
+    {
+      "dbSymbol": "shellder",
+      "form": 1
+    },
+    {
+      "dbSymbol": "cloyster",
+      "form": 1
+    },
+    {
+      "dbSymbol": "gastly",
+      "form": 1
+    },
+    {
+      "dbSymbol": "haunter",
+      "form": 1
+    },
+    {
+      "dbSymbol": "gengar",
+      "form": 1
+    },
+    {
+      "dbSymbol": "voltorb",
+      "form": 2
+    },
+    {
+      "dbSymbol": "electrode",
+      "form": 2
+    },
+    {
+      "dbSymbol": "jynx",
+      "form": 2
+    },
+    {
+      "dbSymbol": "mew",
+      "form": 1
+    },
+    {
+      "dbSymbol": "chinchou",
+      "form": 2
+    },
+    {
+      "dbSymbol": "sunkern",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sunflora",
+      "form": 1
+    },
+    {
+      "dbSymbol": "bonsly",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sudowoodo",
+      "form": 1
+    },
+    {
+      "dbSymbol": "gliscor",
+      "form": 1
+    },
+    {
+      "dbSymbol": "treecko",
+      "form": 1
+    },
+    {
+      "dbSymbol": "grovyle",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sceptile",
+      "form": 1
+    },
+    {
+      "dbSymbol": "torchic",
+      "form": 1
+    },
+    {
+      "dbSymbol": "combusken",
+      "form": 1
+    },
+    {
+      "dbSymbol": "blaziken",
+      "form": 2
+    },
+    {
+      "dbSymbol": "mudkip",
+      "form": 1
+    },
+    {
+      "dbSymbol": "marshtomp",
+      "form": 1
+    },
+    {
+      "dbSymbol": "swampert",
+      "form": 1
+    },
+    {
+      "dbSymbol": "wingull",
+      "form": 1
+    },
+    {
+      "dbSymbol": "pelipper",
+      "form": 2
+    },
+    {
+      "dbSymbol": "ralts",
+      "form": 1
+    },
+    {
+      "dbSymbol": "kirlia",
+      "form": 1
+    },
+    {
+      "dbSymbol": "gardevoir",
+      "form": 1
+    },
+    {
+      "dbSymbol": "patrat",
+      "form": 1
+    },
+    {
+      "dbSymbol": "watchog",
+      "form": 1
+    },
+    {
+      "dbSymbol": "foongus",
+      "form": 1
+    },
+    {
+      "dbSymbol": "amoonguss",
+      "form": 1
+    },
+    {
+      "dbSymbol": "golett",
+      "form": 1
+    },
+    {
+      "dbSymbol": "golurk",
+      "form": 1
+    }
+  ]
+}

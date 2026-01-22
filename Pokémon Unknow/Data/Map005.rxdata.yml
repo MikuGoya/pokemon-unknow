@@ -1,19 +1,15 @@
---- !ruby/object:RPG::Map
-tileset_id: 5
-width: 64
-height: 64
+---
+!ruby/object:RPG::Map
 autoplay_bgm: true
+autoplay_bgs: false
 bgm: !ruby/object:RPG::AudioFile
   name: Route 30
-  volume: 100
   pitch: 100
-autoplay_bgs: false
+  volume: 100
 bgs: !ruby/object:RPG::AudioFile
-  name: ''
-  volume: 100
+  name: ""
   pitch: 100
-encounter_list: []
-encounter_step: 30
+  volume: 100
 data: !ruby/object:Table
   data: |
     init 64 64 3
@@ -212,1780 +208,1785 @@ data: !ruby/object:Table
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+encounter_list: []
+encounter_step: 30
 events:
   1: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 44
-        indent: 0
-        code: 117
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Activating this self switch will play the descending
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - animation on the destination map.
-        indent: 0
-        code: 408
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - set_self_switch(true,"A",15,map_id = 3)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 103
-        - 103
-        - 0
-        - 0
-        - 1
-        indent: 0
-        code: 122
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 221
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 0
-        - 3
-        - 28
-        - 43
-        - 6
-        - 1
-        indent: 0
-        code: 201
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - ''
-        indent: 0
-        code: 222
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 3
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 45
-          parameters:
-          - animate_from_charset([0,1,2,3],80,reverse:false,repeat:true)
-        - !ruby/object:RPG::MoveCommand
-          code: 15
-          parameters:
-          - 960
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 2
-      step_anime: false
-      move_frequency: 6
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: fx_Warp-01
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: false
-      move_speed: 6
-      through: true
+    id: 1
     name: !binary |-
       wqcgd2FycA==
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: fx_Warp-01
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 117
+            indent: 0
+            parameters:
+              - 44
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - Activating this self switch will play the descending
+          - !ruby/object:RPG::EventCommand
+            code: 408
+            indent: 0
+            parameters:
+              - animation on the destination map.
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - set_self_switch(true,"A",15,map_id = 3)
+          - !ruby/object:RPG::EventCommand
+            code: 122
+            indent: 0
+            parameters:
+              - 103
+              - 103
+              - 0
+              - 0
+              - 1
+          - !ruby/object:RPG::EventCommand
+            code: 221
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 201
+            indent: 0
+            parameters:
+              - 0
+              - 3
+              - 28
+              - 43
+              - 6
+              - 1
+          - !ruby/object:RPG::EventCommand
+            code: 222
+            indent: 0
+            parameters:
+              - ""
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 6
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 45
+              parameters:
+                - animate_from_charset([0,1,2,3],80,reverse:false,repeat:true)
+            - !ruby/object:RPG::MoveCommand
+              code: 15
+              parameters:
+                - 960
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 6
+        move_type: 3
+        step_anime: false
+        through: true
+        trigger: 2
+        walk_anime: false
+    x: 29
     y: 18
-    x: 29
-    id: 1
   10: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 0 I study the diversity of the wildlife in each floor.
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 1 By the way, this patch of grass is particular as the Pokémon in it
-          always attack in groups of two!
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 2 Apparently it's due to a \c[5]specific setup of the encounter group\c[0].
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 3
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 24
-          parameters: []
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 1
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: npc_Scientist-F
-        pattern: 0
-        tile_id: 0
-        direction: 6
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: Scientist
-    y: 40
-    x: 33
     id: 10
+    name: Scientist
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: npc_Scientist-F
+          direction: 6
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 0 I study the diversity of the wildlife in each floor.
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 1 By the way, this patch of grass is particular as the Pokémon in it
+                always attack in groups of two!
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 2 Apparently it's due to a \c[5]specific setup of the encounter group\c[0].
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 24
+              parameters: []
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 3
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 33
+    y: 40
   11: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 3 I don't know if you already know, but it's possible to fish from a
-          bridge!
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 2
-        - A
-        - 1
-        indent: 0
-        code: 111
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 18 I see you don't have any fishing rod! Here, take these!
-        indent: 1
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - give_item(:old_rod)
-        indent: 1
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - give_item(:good_rod)
-        indent: 1
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - give_item(:super_rod)
-        indent: 1
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - A
-        - 0
-        indent: 1
-        code: 123
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 412
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 4 Moreover, as I'm considered on the bridge, you'll be able to pass under
-          me.
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 5 And if you try to talk to me while surfing, I won't answer you!
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: npc_Fisherman
-        pattern: 0
-        tile_id: 0
-        direction: 6
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: Fisherman
-    y: 39
-    x: 29
     id: 11
+    name: Fisherman
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: npc_Fisherman
+          direction: 6
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 3 I don't know if you already know, but it's possible to fish from a
+                bridge!
+          - !ruby/object:RPG::EventCommand
+            code: 111
+            indent: 0
+            parameters:
+              - 2
+              - A
+              - 1
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 1
+            parameters:
+              - 5, 18 I see you don't have any fishing rod! Here, take these!
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 1
+            parameters:
+              - give_item(:old_rod)
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 1
+            parameters:
+              - give_item(:good_rod)
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 1
+            parameters:
+              - give_item(:super_rod)
+          - !ruby/object:RPG::EventCommand
+            code: 123
+            indent: 1
+            parameters:
+              - A
+              - 0
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 1
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 412
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 4 Moreover, as I'm considered on the bridge, you'll be able to pass under
+                me.
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 5 And if you try to talk to me while surfing, I won't answer you!
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 29
+    y: 39
   12: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - cry_pokemon(:chansey)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 30
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 6 Chan-chansey!
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 0
-        - !ruby/object:RPG::MoveRoute
-          repeat: false
-          skippable: false
-          list:
-          - &1 !ruby/object:RPG::MoveCommand
-            code: 20
-            parameters: []
-          - &2 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &3 !ruby/object:RPG::MoveCommand
-            code: 20
-            parameters: []
-          - &4 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &5 !ruby/object:RPG::MoveCommand
-            code: 20
-            parameters: []
-          - &6 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &7 !ruby/object:RPG::MoveCommand
-            code: 20
-            parameters: []
-          - &8 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &9 !ruby/object:RPG::MoveCommand
-            code: 21
-            parameters: []
-          - &10 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &11 !ruby/object:RPG::MoveCommand
-            code: 21
-            parameters: []
-          - &12 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &13 !ruby/object:RPG::MoveCommand
-            code: 21
-            parameters: []
-          - &14 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &15 !ruby/object:RPG::MoveCommand
-            code: 21
-            parameters: []
-          - &16 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &17 !ruby/object:RPG::MoveCommand
-            code: 14
-            parameters:
-            - 0
-            - 0
-          - &18 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - &19 !ruby/object:RPG::MoveCommand
-            code: 14
-            parameters:
-            - 0
-            - 0
-          - &20 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 5
-          - !ruby/object:RPG::MoveCommand
-            code: 0
-            parameters: []
-        indent: 0
-        code: 209
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *1
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *2
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *3
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *4
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *5
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *6
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *7
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *8
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *9
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *10
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *11
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *12
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *13
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *14
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *15
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *16
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *17
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *18
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *19
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *20
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 210
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !ruby/object:RPG::AudioFile
-          name: rosa_healpokemon
-          volume: 100
-          pitch: 100
-        indent: 0
-        code: 249
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 7 Chansey heals your team.[WAIT 90]
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - PFM.game_state.heal_party
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 'emotion(:music, 0, 0, oy_offset: 10)'
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - cry_pokemon(:chansey)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 20
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - cry_pokemon(:chansey)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: true
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: '113_0'
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: Chansey
-    y: 16
-    x: 31
     id: 12
-  2: !ruby/object:RPG::Event
+    name: Chansey
     pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !binary |-
-          RGlzYWJsaW5nIHRoZSBmb2xsb3dlciBQb2vDqW1vbiBpZiB0aGlzIG9wdGlvbiB3YXMgYWN0aXZhdGVk
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Yuki::FollowMe.smart_disable
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - gp.leave_cycling_state
-        indent: 0
-        code: 655
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !ruby/object:RPG::AudioFile
-          name: se_door_slide
-          volume: 80
-          pitch: 100
-        indent: 0
-        code: 250
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Animation of the door above
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - animate_from_charset([0,1],20)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 22
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 1
-        indent: 0
-        code: 242
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - -1
-        - !ruby/object:RPG::MoveRoute
-          repeat: false
-          skippable: false
-          list:
-          - &21 !ruby/object:RPG::MoveCommand
-            code: 37
-            parameters: []
-          - &22 !ruby/object:RPG::MoveCommand
-            code: 29
-            parameters:
-            - 2
-          - &23 !ruby/object:RPG::MoveCommand
-            code: 4
-            parameters: []
-          - &24 !ruby/object:RPG::MoveCommand
-            code: 29
-            parameters:
-            - 3
-          - &25 !ruby/object:RPG::MoveCommand
-            code: 38
-            parameters: []
-          - !ruby/object:RPG::MoveCommand
-            code: 0
-            parameters: []
-        indent: 0
-        code: 209
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *21
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *22
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *23
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *24
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *25
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 210
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 221
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !ruby/object:Tone
-          red: -255
-          green: -255
-          blue: -255
-          gray: 0
-        - 10
-        indent: 0
-        code: 223
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 10
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - This variable tells the game from which floor the playe came inside the
-          elevator.
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 103
-        - 103
-        - 0
-        - 0
-        - 2
-        indent: 0
-        code: 122
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 0
-        - 4
-        - 12
-        - 16
-        - 0
-        - 1
-        indent: 0
-        code: 201
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !ruby/object:Tone
-          red: 0
-          green: 0
-          blue: 0
-          gray: 0
-        - 10
-        indent: 0
-        code: 223
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !binary |-
-          UmVlbmFibGluZyB0aGUgZm9sbG93ZXIgUG9rw6ltb24gaWYgdGhpcyBvcHRpb24gd2FzIGFjdGl2YXRlZA==
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Yuki::FollowMe.smart_enable
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: "0113"
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
         list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 2
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: door_elevator
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !ruby/object:Tone
-          red: 0
-          green: 0
-          blue: 0
-          gray: 0
-        - 10
-        indent: 0
-        code: 223
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !ruby/object:RPG::AudioFile
-          name: se_door_slide
-          volume: 80
-          pitch: 100
-        indent: 0
-        code: 250
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Opening animation of this door
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - animate_from_charset([0,1],20)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 22
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - -1
-        - !ruby/object:RPG::MoveRoute
-          repeat: false
-          skippable: false
-          list:
-          - &26 !ruby/object:RPG::MoveCommand
-            code: 42
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
             parameters:
-            - 255
-          - &27 !ruby/object:RPG::MoveCommand
-            code: 29
+              - cry_pokemon(:chansey)
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
             parameters:
-            - 2
-          - &28 !ruby/object:RPG::MoveCommand
-            code: 1
+              - 30
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 6 Chan-chansey!
+          - !ruby/object:RPG::EventCommand
+            code: 209
+            indent: 0
+            parameters:
+              - 0
+              - !ruby/object:RPG::MoveRoute
+                list:
+                  - !ruby/object:RPG::MoveCommand &1
+                    code: 20
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &2
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &3
+                    code: 20
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &4
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &5
+                    code: 20
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &6
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &7
+                    code: 20
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &8
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &9
+                    code: 21
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &10
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &11
+                    code: 21
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &12
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &13
+                    code: 21
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &14
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &15
+                    code: 21
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &16
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &17
+                    code: 14
+                    parameters:
+                      - 0
+                      - 0
+                  - !ruby/object:RPG::MoveCommand &18
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand &19
+                    code: 14
+                    parameters:
+                      - 0
+                      - 0
+                  - !ruby/object:RPG::MoveCommand &20
+                    code: 15
+                    parameters:
+                      - 5
+                  - !ruby/object:RPG::MoveCommand
+                    code: 0
+                    parameters: []
+                repeat: false
+                skippable: false
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *1
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *2
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *3
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *4
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *5
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *6
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *7
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *8
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *9
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *10
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *11
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *12
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *13
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *14
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *15
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *16
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *17
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *18
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *19
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *20
+          - !ruby/object:RPG::EventCommand
+            code: 210
+            indent: 0
             parameters: []
-          - &29 !ruby/object:RPG::MoveCommand
-            code: 29
+          - !ruby/object:RPG::EventCommand
+            code: 249
+            indent: 0
             parameters:
-            - 3
-          - &30 !ruby/object:RPG::MoveCommand
-            code: 38
-            parameters: []
-          - !ruby/object:RPG::MoveCommand
+              - !ruby/object:RPG::AudioFile
+                name: rosa_healpokemon
+                pitch: 100
+                volume: 100
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 7 Chansey heals your team.[WAIT 90]
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - PFM.game_state.heal_party
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - "emotion(:music, 0, 0, oy_offset: 10)"
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - cry_pokemon(:chansey)
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 20
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - cry_pokemon(:chansey)
+          - !ruby/object:RPG::EventCommand
             code: 0
+            indent: 0
             parameters: []
-        indent: 0
-        code: 209
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *26
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *27
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *28
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *29
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *30
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 210
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Closing animation of this door. The animation will play in reverse.
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - animate_from_charset([0,1],20,reverse:true)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 22
-        indent: 0
-        code: 106
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - !binary |-
-          UmVlbmFibGluZyB0aGUgZm9sbG93ZXIgUG9rw6ltb24gaWYgdGhpcyBvcHRpb24gd2FzIGFjdGl2YXRlZA==
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - Yuki::FollowMe.smart_enable
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - A
-        - 1
-        indent: 0
-        code: 123
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: true
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 3
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: door_elevator
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: true
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 31
+    y: 16
+  2: !ruby/object:RPG::Event
+    id: 2
     name: !binary |-
       wqcgZWxldmF0b3IgZG9vcg==
-    y: 15
-    x: 33
-    id: 2
-  3: !ruby/object:RPG::Event
     pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 0
-        - !ruby/object:RPG::MoveRoute
-          repeat: false
-          skippable: false
-          list:
-          - &31 !ruby/object:RPG::MoveCommand
-            code: 44
-            parameters:
-            - !ruby/object:RPG::AudioFile
-              name: computer_on
-              volume: 80
-              pitch: 100
-          - &32 !ruby/object:RPG::MoveCommand
-            code: 41
-            parameters:
-            - fx_Computer-screen
-            - 0
-            - 4
-            - 3
-          - &33 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 8
-          - &34 !ruby/object:RPG::MoveCommand
-            code: 45
-            parameters:
-            - animate_from_charset([1],12,reverse:true)
-          - &35 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 12
-          - &36 !ruby/object:RPG::MoveCommand
-            code: 45
-            parameters:
-            - animate_from_charset([1],12)
-          - &37 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 12
-          - !ruby/object:RPG::MoveCommand
-            code: 0
-            parameters: []
-        indent: 0
-        code: 209
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *31
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *32
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *33
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *34
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *35
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *36
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *37
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 210
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - start_pc
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 0
-        - !ruby/object:RPG::MoveRoute
-          repeat: false
-          skippable: false
-          list:
-          - &38 !ruby/object:RPG::MoveCommand
-            code: 44
-            parameters:
-            - !ruby/object:RPG::AudioFile
-              name: computer_off
-              volume: 80
-              pitch: 100
-          - &39 !ruby/object:RPG::MoveCommand
-            code: 45
-            parameters:
-            - animate_from_charset([1],12,reverse:true)
-          - &40 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 12
-          - &41 !ruby/object:RPG::MoveCommand
-            code: 45
-            parameters:
-            - animate_from_charset([1],12)
-          - &42 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 12
-          - &43 !ruby/object:RPG::MoveCommand
-            code: 41
-            parameters:
-            - fx_Computer-screen
-            - 0
-            - 4
-            - 0
-          - &44 !ruby/object:RPG::MoveCommand
-            code: 15
-            parameters:
-            - 4
-          - !ruby/object:RPG::MoveCommand
-            code: 0
-            parameters: []
-        indent: 0
-        code: 209
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *38
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *39
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *40
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *41
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *42
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *43
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - *44
-        indent: 0
-        code: 509
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 210
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: true
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: door_elevator
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
         list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: fx_Computer-screen
-        pattern: 0
-        tile_id: 0
-        direction: 4
-        blend_type: 0
-        character_hue: 0
-      walk_anime: false
-      move_speed: 3
-      through: false
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - !binary |-
+                RGlzYWJsaW5nIHRoZSBmb2xsb3dlciBQb2vDqW1vbiBpZiB0aGlzIG9wdGlvbiB3YXMgYWN0aXZhdGVk
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - Yuki::FollowMe.smart_disable
+          - !ruby/object:RPG::EventCommand
+            code: 655
+            indent: 0
+            parameters:
+              - gp.leave_cycling_state
+          - !ruby/object:RPG::EventCommand
+            code: 250
+            indent: 0
+            parameters:
+              - !ruby/object:RPG::AudioFile
+                name: se_door_slide
+                pitch: 100
+                volume: 80
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - Animation of the door above
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - animate_from_charset([0,1],20)
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 22
+          - !ruby/object:RPG::EventCommand
+            code: 242
+            indent: 0
+            parameters:
+              - 1
+          - !ruby/object:RPG::EventCommand
+            code: 209
+            indent: 0
+            parameters:
+              - -1
+              - !ruby/object:RPG::MoveRoute
+                list:
+                  - !ruby/object:RPG::MoveCommand &21
+                    code: 37
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &22
+                    code: 29
+                    parameters:
+                      - 2
+                  - !ruby/object:RPG::MoveCommand &23
+                    code: 4
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &24
+                    code: 29
+                    parameters:
+                      - 3
+                  - !ruby/object:RPG::MoveCommand &25
+                    code: 38
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand
+                    code: 0
+                    parameters: []
+                repeat: false
+                skippable: false
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *21
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *22
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *23
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *24
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *25
+          - !ruby/object:RPG::EventCommand
+            code: 210
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 221
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 223
+            indent: 0
+            parameters:
+              - !ruby/object:Tone
+                red: -255
+                green: -255
+                blue: -255
+                gray: 0
+              - 10
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 10
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - This variable tells the game from which floor the playe came inside the
+                elevator.
+          - !ruby/object:RPG::EventCommand
+            code: 122
+            indent: 0
+            parameters:
+              - 103
+              - 103
+              - 0
+              - 0
+              - 2
+          - !ruby/object:RPG::EventCommand
+            code: 201
+            indent: 0
+            parameters:
+              - 0
+              - 4
+              - 12
+              - 16
+              - 0
+              - 1
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 5
+          - !ruby/object:RPG::EventCommand
+            code: 223
+            indent: 0
+            parameters:
+              - !ruby/object:Tone
+                red: 0
+                green: 0
+                blue: 0
+                gray: 0
+              - 10
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - !binary |-
+                UmVlbmFibGluZyB0aGUgZm9sbG93ZXIgUG9rw6ltb24gaWYgdGhpcyBvcHRpb24gd2FzIGFjdGl2YXRlZA==
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - Yuki::FollowMe.smart_enable
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 5
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 2
+        walk_anime: true
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: true
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: door_elevator
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 223
+            indent: 0
+            parameters:
+              - !ruby/object:Tone
+                red: 0
+                green: 0
+                blue: 0
+                gray: 0
+              - 10
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 5
+          - !ruby/object:RPG::EventCommand
+            code: 250
+            indent: 0
+            parameters:
+              - !ruby/object:RPG::AudioFile
+                name: se_door_slide
+                pitch: 100
+                volume: 80
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - Opening animation of this door
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - animate_from_charset([0,1],20)
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 22
+          - !ruby/object:RPG::EventCommand
+            code: 209
+            indent: 0
+            parameters:
+              - -1
+              - !ruby/object:RPG::MoveRoute
+                list:
+                  - !ruby/object:RPG::MoveCommand &26
+                    code: 42
+                    parameters:
+                      - 255
+                  - !ruby/object:RPG::MoveCommand &27
+                    code: 29
+                    parameters:
+                      - 2
+                  - !ruby/object:RPG::MoveCommand &28
+                    code: 1
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand &29
+                    code: 29
+                    parameters:
+                      - 3
+                  - !ruby/object:RPG::MoveCommand &30
+                    code: 38
+                    parameters: []
+                  - !ruby/object:RPG::MoveCommand
+                    code: 0
+                    parameters: []
+                repeat: false
+                skippable: false
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *26
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *27
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *28
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *29
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *30
+          - !ruby/object:RPG::EventCommand
+            code: 210
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 5
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - Closing animation of this door. The animation will play in reverse.
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - animate_from_charset([0,1],20,reverse:true)
+          - !ruby/object:RPG::EventCommand
+            code: 106
+            indent: 0
+            parameters:
+              - 22
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - !binary |-
+                UmVlbmFibGluZyB0aGUgZm9sbG93ZXIgUG9rw6ltb24gaWYgdGhpcyBvcHRpb24gd2FzIGFjdGl2YXRlZA==
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - Yuki::FollowMe.smart_enable
+          - !ruby/object:RPG::EventCommand
+            code: 123
+            indent: 0
+            parameters:
+              - A
+              - 1
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 3
+        walk_anime: true
+    x: 33
+    y: 15
+  3: !ruby/object:RPG::Event
+    id: 3
     name: !binary |-
       wqcgQ29tcHV0ZXI=
-    y: 16
-    x: 30
-    id: 3
-  4: !ruby/object:RPG::Event
     pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 21
-        indent: 0
-        code: 117
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: true
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: true
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: fx_Computer-screen
+          direction: 4
+          opacity: 255
+          pattern: 0
+          tile_id: 0
         list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: fx-cut-tree
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
+          - !ruby/object:RPG::EventCommand
+            code: 209
+            indent: 0
+            parameters:
+              - 0
+              - !ruby/object:RPG::MoveRoute
+                list:
+                  - !ruby/object:RPG::MoveCommand &31
+                    code: 44
+                    parameters:
+                      - !ruby/object:RPG::AudioFile
+                        name: computer_on
+                        pitch: 100
+                        volume: 80
+                  - !ruby/object:RPG::MoveCommand &32
+                    code: 41
+                    parameters:
+                      - fx_Computer-screen
+                      - 0
+                      - 4
+                      - 3
+                  - !ruby/object:RPG::MoveCommand &33
+                    code: 15
+                    parameters:
+                      - 8
+                  - !ruby/object:RPG::MoveCommand &34
+                    code: 45
+                    parameters:
+                      - animate_from_charset([1],12,reverse:true)
+                  - !ruby/object:RPG::MoveCommand &35
+                    code: 15
+                    parameters:
+                      - 12
+                  - !ruby/object:RPG::MoveCommand &36
+                    code: 45
+                    parameters:
+                      - animate_from_charset([1],12)
+                  - !ruby/object:RPG::MoveCommand &37
+                    code: 15
+                    parameters:
+                      - 12
+                  - !ruby/object:RPG::MoveCommand
+                    code: 0
+                    parameters: []
+                repeat: false
+                skippable: false
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *31
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *32
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *33
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *34
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *35
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *36
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *37
+          - !ruby/object:RPG::EventCommand
+            code: 210
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - start_pc
+          - !ruby/object:RPG::EventCommand
+            code: 209
+            indent: 0
+            parameters:
+              - 0
+              - !ruby/object:RPG::MoveRoute
+                list:
+                  - !ruby/object:RPG::MoveCommand &38
+                    code: 44
+                    parameters:
+                      - !ruby/object:RPG::AudioFile
+                        name: computer_off
+                        pitch: 100
+                        volume: 80
+                  - !ruby/object:RPG::MoveCommand &39
+                    code: 45
+                    parameters:
+                      - animate_from_charset([1],12,reverse:true)
+                  - !ruby/object:RPG::MoveCommand &40
+                    code: 15
+                    parameters:
+                      - 12
+                  - !ruby/object:RPG::MoveCommand &41
+                    code: 45
+                    parameters:
+                      - animate_from_charset([1],12)
+                  - !ruby/object:RPG::MoveCommand &42
+                    code: 15
+                    parameters:
+                      - 12
+                  - !ruby/object:RPG::MoveCommand &43
+                    code: 41
+                    parameters:
+                      - fx_Computer-screen
+                      - 0
+                      - 4
+                      - 0
+                  - !ruby/object:RPG::MoveCommand &44
+                    code: 15
+                    parameters:
+                      - 4
+                  - !ruby/object:RPG::MoveCommand
+                    code: 0
+                    parameters: []
+                repeat: false
+                skippable: false
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *38
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *39
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *40
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *41
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *42
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *43
+          - !ruby/object:RPG::EventCommand
+            code: 509
+            indent: 0
+            parameters:
+              - *44
+          - !ruby/object:RPG::EventCommand
+            code: 210
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: false
+    x: 30
+    y: 16
+  4: !ruby/object:RPG::Event
+    id: 4
     name: !binary |-
       wqdbb2Zmc2V0X3k9MzJdQ3V0IFRyZWU=
-    y: 44
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: true
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: fx-cut-tree
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 117
+            indent: 0
+            parameters:
+              - 21
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
     x: 32
-    id: 4
+    y: 44
   5: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - This event gives the HM Surf then gets deleted forever
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - thanks to the pick_item method
-        indent: 0
-        code: 408
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - pick_item(:hm03)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: true
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: fx-Pokeball
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: EV005
-    y: 46
-    x: 33
     id: 5
+    name: EV005
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: true
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: fx-Pokeball
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - This event gives the HM Surf then gets deleted forever
+          - !ruby/object:RPG::EventCommand
+            code: 408
+            indent: 0
+            parameters:
+              - thanks to the pick_item method
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - pick_item(:hm03)
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 33
+    y: 46
   6: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: ''
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - pick_item(:intriguing_stone)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: true
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: fx-Pokeball
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: EV006
-    y: 22
-    x: 19
     id: 6
+    name: EV006
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: ""
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: true
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: fx-Pokeball
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - pick_item(:intriguing_stone)
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 19
+    y: 22
   7: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 8 A legend says that the one who succeed in ascending the waterfall will
-          be granted a stone of inestimable value.
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 9 For that, Waterfall is needed.
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 10 I think I saw a dropped HM Surf at the other side of the bridge, but
-          to reach it, you need the HM Cut... which I'll generously give you!
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - We give the HM Cut.
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - give_item(:hm01)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 11 Can you believe if it's actually real?
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - B
-        - 0
-        indent: 0
-        code: 123
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: npc_Collector
-        pattern: 0
-        tile_id: 0
-        direction: 6
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 12 Can you believe if it's actually real?
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: B
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: true
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: ''
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 13 So the legend was true...
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: C
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: true
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: ''
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: "$The Legend Guy"
-    y: 24
-    x: 31
     id: 7
+    name: "$The Legend Guy"
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: npc_Collector
+          direction: 6
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 8 A legend says that the one who succeed in ascending the waterfall will
+                be granted a stone of inestimable value.
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 9 For that, Waterfall is needed.
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 10 I think I saw a dropped HM Surf at the other side of the bridge, but
+                to reach it, you need the HM Cut... which I'll generously give you!
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - We give the HM Cut.
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - give_item(:hm01)
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 11 Can you believe if it's actually real?
+          - !ruby/object:RPG::EventCommand
+            code: 123
+            indent: 0
+            parameters:
+              - B
+              - 0
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: B
+          self_switch_valid: true
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: ""
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 12 Can you believe if it's actually real?
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: C
+          self_switch_valid: true
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: ""
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 13 So the legend was true...
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 31
+    y: 24
   8: !ruby/object:RPG::Event
-    pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 14 I definitely prefer to swim in this water than in the floor just above...
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 15 To add to that, there's the waterfall here!
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 16 Talking about that, are you interested in the HM Waterfall?
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - We give the HM Waterfall.
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - give_item(:hm05)
-        indent: 0
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - A
-        - 0
-        indent: 0
-        code: 123
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: npc_Swimmer-F-01
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 5, 17 So? How is it to climb a waterfall?
-        indent: 0
-        code: 101
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: true
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
-        list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 0
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: ''
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: "$surf_swimmer"
-    y: 39
-    x: 23
     id: 8
-  9: !ruby/object:RPG::Event
+    name: "$surf_swimmer"
     pages:
-    - !ruby/object:RPG::Event::Page
-      list:
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - We constantly check if the player passes the four tiles
-        indent: 0
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - of the waterfall and is facing north (direction == 8).
-        indent: 0
-        code: 408
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - 12
-        - detect_player(4, :right) && gp.direction == 8
-        indent: 0
-        code: 111
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - We're switching a few self switches then delete the event
-        indent: 1
-        code: 108
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - forever so that it works only one time.
-        indent: 1
-        code: 408
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - set_self_switch(true, "A", 6)
-        indent: 1
-        code: 355
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - set_self_switch(true, "C", 7)
-        indent: 1
-        code: 655
-      - !ruby/object:RPG::EventCommand
-        parameters:
-        - delete_this_event_forever
-        indent: 1
-        code: 655
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 412
-      - !ruby/object:RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 0
-      move_type: 0
-      direction_fix: false
-      condition: !ruby/object:RPG::Event::Page::Condition
-        switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 1
-        switch1_valid: false
-        variable_value: 0
-        self_switch_valid: false
-        variable_id: 1
-        variable_valid: false
-        switch2_id: 1
-      move_route: !ruby/object:RPG::MoveRoute
-        repeat: true
-        skippable: false
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: npc_Swimmer-F-01
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
         list:
-        - !ruby/object:RPG::MoveCommand
-          code: 0
-          parameters: []
-      trigger: 4
-      step_anime: false
-      move_frequency: 3
-      always_on_top: false
-      graphic: !ruby/object:RPG::Event::Page::Graphic
-        opacity: 255
-        character_name: ''
-        pattern: 0
-        tile_id: 0
-        direction: 2
-        blend_type: 0
-        character_hue: 0
-      walk_anime: true
-      move_speed: 3
-      through: false
-    name: EV009
-    y: 30
-    x: 20
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 14 I definitely prefer to swim in this water than in the floor just above...
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 15 To add to that, there's the waterfall here!
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 16 Talking about that, are you interested in the HM Waterfall?
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - We give the HM Waterfall.
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 0
+            parameters:
+              - give_item(:hm05)
+          - !ruby/object:RPG::EventCommand
+            code: 123
+            indent: 0
+            parameters:
+              - A
+              - 0
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: true
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: ""
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 101
+            indent: 0
+            parameters:
+              - 5, 17 So? How is it to climb a waterfall?
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 0
+        walk_anime: true
+    x: 23
+    y: 39
+  9: !ruby/object:RPG::Event
     id: 9
+    name: EV009
+    pages:
+      - !ruby/object:RPG::Event::Page
+        always_on_top: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          self_switch_ch: A
+          self_switch_valid: false
+          switch1_id: 1
+          switch1_valid: false
+          switch2_id: 1
+          switch2_valid: false
+          variable_id: 1
+          variable_valid: false
+          variable_value: 0
+        direction_fix: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          blend_type: 0
+          character_hue: 0
+          character_name: ""
+          direction: 2
+          opacity: 255
+          pattern: 0
+          tile_id: 0
+        list:
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 0
+            parameters:
+              - We constantly check if the player passes the four tiles
+          - !ruby/object:RPG::EventCommand
+            code: 408
+            indent: 0
+            parameters:
+              - of the waterfall and is facing north (direction == 8).
+          - !ruby/object:RPG::EventCommand
+            code: 111
+            indent: 0
+            parameters:
+              - 12
+              - detect_player(4, :right) && gp.direction == 8
+          - !ruby/object:RPG::EventCommand
+            code: 108
+            indent: 1
+            parameters:
+              - We're switching a few self switches then delete the event
+          - !ruby/object:RPG::EventCommand
+            code: 408
+            indent: 1
+            parameters:
+              - forever so that it works only one time.
+          - !ruby/object:RPG::EventCommand
+            code: 355
+            indent: 1
+            parameters:
+              - set_self_switch(true, "A", 6)
+          - !ruby/object:RPG::EventCommand
+            code: 655
+            indent: 1
+            parameters:
+              - set_self_switch(true, "C", 7)
+          - !ruby/object:RPG::EventCommand
+            code: 655
+            indent: 1
+            parameters:
+              - delete_this_event_forever
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 1
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 412
+            indent: 0
+            parameters: []
+          - !ruby/object:RPG::EventCommand
+            code: 0
+            indent: 0
+            parameters: []
+        move_frequency: 3
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+            - !ruby/object:RPG::MoveCommand
+              code: 0
+              parameters: []
+          repeat: true
+          skippable: false
+        move_speed: 3
+        move_type: 0
+        step_anime: false
+        through: false
+        trigger: 4
+        walk_anime: true
+    x: 20
+    y: 30
+height: 64
+tileset_id: 5
+width: 64

@@ -1,0 +1,521 @@
+key,en,fr,es
+app_title,A.B.R.A.,A.B.R.A.,A.B.R.A.
+recent_projects,Recent Projects,Projets Récents,Proyectos Recientes
+open_project,Open Project...,Ouvrir un Projet...,Abrir Proyecto...
+no_recent,No recent projects\n\nOpen a .studio file to get started,Aucun projet récent\n\nOuvrez un fichier .studio pour commencer,Sin proyectos recientes\n\nAbra un archivo .studio para comenzar
+language,Language,Langue,Idioma
+back,Back,Retour,Atrás
+next,Next,Suivant,Siguiente
+cancel,Cancel,Annuler,Cancelar
+continue,Continue,Continuer,Continuar
+return_editor,Return to Editor,Retour à l'Éditeur,Volver al Editor
+finish,Finish,Terminer,Finalizar
+save,Save,Enregistrer,Guardar
+ability_name,Ability Name,Nom de l'Ability,Nombre de la Habilidad
+ability_desc,Ability Description,Description de l'Ability,Descripción de la Habilidad
+enter_name,Enter ability name...,Entrez le nom de l'ability...,Ingrese el nombre de la habilidad...
+enter_desc,Enter description...,Entrez la description...,Ingrese la descripción...
+create_ability,Create New Ability,Créer une Ability,Crear Nueva Habilidad
+add_translation,Add Translation,Ajouter une Traduction,Añadir Traducción
+continue_triggers,Continue to Triggers,Continuer vers les Déclencheurs,Continuar a los Disparadores
+select_triggers,Select Triggers,Sélectionner les Déclencheurs,Seleccionar Disparadores
+code_editor,Code Editor,Éditeur de Code,Editor de Código
+quick_actions,Quick Actions,Actions Rapides,Acciones Rápidas
+insert_return,Insert Return,Insérer Return,Insertar Return
+change_hp,Change HP,Modifier les PV,Cambiar PS
+stat_change,Stat Change,Changement de Stats,Cambio de Estadísticas
+show_ability,Show Ability,Afficher l'Ability,Mostrar Habilidad
+display_message,Display Message,Afficher un Message,Mostrar Mensaje
+add_trigger,Add Trigger,Ajouter un Déclencheur,Añadir Disparador
+finish_ability,Finish Ability,Terminer l'Ability,Finalizar Habilidad
+preview,Preview,Aperçu,Vista Previa
+insert_code,Insert Code,Insérer le Code,Insertar Código
+return_value,Return Value,Valeur de Retour,Valor de Retorno
+no_value,No Value (just 'return'),Sans Valeur (juste 'return'),Sin Valor (solo 'return')
+condition_mode,Condition Mode,Mode de Condition,Modo de Condición
+conditions,Conditions,Conditions,Condiciones
+add_condition,Add Condition,Ajouter une Condition,Añadir Condición
+pick_condition,Pick Condition,Choisir une Condition,Elegir Condición
+search_conditions,Search conditions...,Rechercher des conditions...,Buscar condiciones...
+select_condition,Select a condition...,Sélectionnez une condition...,Seleccione una condición...
+target,Target,Cible,Objetivo
+launcher,Attacker,Lanceur,Lanzador
+skill,Skill,Compétence,Habilidad
+handler,Handler,Gestionnaire,Manejador
+message_type,Message Type,Type de Message,Tipo de Mensaje
+csv_selection,CSV Selection,Sélection CSV,Selección CSV
+pokemon_message,Pokemon Message,Message Pokémon,Mensaje Pokémon
+custom_text,Custom Text,Texte Personnalisé,Texto Personalizado
+csv_file_id,CSV File ID,ID du Fichier CSV,ID del Archivo CSV
+text_index,Text Index,Index du Texte,Índice del Texto
+target_pokemon,Target Pokemon,Pokémon Cible,Pokémon Objetivo
+final_preview,Full Ruby Code Preview,Aperçu du Code Ruby Complet,Vista Previa del Código Ruby Completo
+close,Close,Fermer,Cerrar
+create_another,Create Another,Créer un Autre,Crear Otro
+done,Done,Terminé,Listo
+success,Success,Succès,Éxito
+error,Error,Erreur,Error
+save_ability,Save Ability,Enregistrer l'Ability,Guardar Habilidad
+review_before_save,Review the generated files before saving,Vérifier les fichiers générés avant d'enregistrer,Revisar los archivos generados antes de guardar
+ability_created,'{name}' created successfully!,'{name}' créé avec succès!,'{name}' creado con éxito!
+ability_updated,'{name}' updated successfully!,'{name}' mis à jour avec succès!,'{name}' actualizado con éxito!
+files_created,Files Created,Fichiers Créés,Archivos Creados
+files_updated,Files Updated,Fichiers Mis à Jour,Archivos Actualizados
+project_not_found,Project file not found,Fichier de projet introuvable,Archivo de proyecto no encontrado
+invalid_project,Invalid project structure,Structure de projet invalide,Estructura de proyecto inválida
+cat_switch,Switch Events,Événements de Switch,Eventos de Cambio
+cat_turn,Turn Events,Événements de Tour,Eventos de Turno
+cat_damage,Damage Events,Événements de Dégâts,Eventos de Daño
+cat_stat,Stat Events,Événements de Stats,Eventos de Estadísticas
+cat_status,Status Events,Événements de Statut,Eventos de Estado
+cat_move,Move Modifiers,Modificateurs de Capacité,Modificadores de Movimiento
+trig_on_switch_name,On Switch In,À l'Entrée en Combat,Al Entrar en Combate
+trig_on_switch_desc,Function called when a Pokemon has actually switched with another one,Fonction appelée lorsqu'un Pokémon a été échangé avec un autre,Función llamada cuando un Pokémon ha cambiado con otro
+trig_switch_pass_name,Switch Passthrough,Passage de Switch,Paso de Cambio
+trig_switch_pass_desc,Function called when testing if pokemon can switch regardless of the prevention.,Fonction appelée lors du test de switch ignorant les préventions,Función llamada al probar si un Pokémon puede cambiar ignorando prevención
+trig_switch_prevent_name,Prevent Switching,Empêcher le Switch,Prevenir Cambio
+trig_switch_prevent_desc,Function called when testing if pokemon can switch (when he couldn't passthrough),Fonction appelée lors du test de switch (si le passthrough a échoué),Función llamada al probar si un Pokémon puede cambiar (si falló passthrough)
+trig_end_turn_name,End of Turn,Fin de Tour,Fin del Turno
+trig_end_turn_desc,Function called at the end of a turn,Fonction appelée à la fin d'un tour,Función llamada al final de un turno
+trig_post_action_name,After Action,Après une Action,Después de una Acción
+trig_post_action_desc,Function called at the end of an action,Fonction appelée à la fin d'une action,Función llamada al final de una acción
+trig_damage_prevent_name,Prevent/Modify Damage,Empêcher/Modifier les Dégâts,Prevenir/Modificar Daño
+trig_damage_prevent_desc,Function called when a damage_prevention is checked,Fonction appelée lorsqu'une prévention de dégâts est vérifiée,Función llamada cuando se comprueba una prevención de daño
+trig_post_damage_name,After Taking Damage,Après Réception de Dégâts,Después de Recibir Daño
+trig_post_damage_desc,Function called after damages were applied (post_damage, when target is still alive),Fonction appelée après l'application des dégâts (cible toujours en vie),Función llamada después de aplicar daños (objetivo sigue vivo)
+trig_faint_name,On Fainting,À l'Évanouissement,Al Debilitarse
+trig_faint_desc,Function called after damages were applied and when target died (post_damage_death),Fonction appelée après l'application des dégâts (si la cible est K.O.),Función llamada después de aplicar daños y el objetivo debilitado
+trig_stat_dec_prevent_name,Prevent Stat Decrease,Empêcher Baisse de Stats,Prevenir Reducción de Estadísticas
+trig_stat_dec_prevent_desc,Function called when a stat_decrease_prevention is checked,Fonction appelée lorsqu'une prévention de baisse de stat est vérifiée,Función llamada cuando se comprueba una prevención de bajada de estadística
+trig_stat_inc_prevent_name,Prevent Stat Increase,Empêcher Hausse de Stats,Prevenir Aumento de Estadísticas
+trig_stat_inc_prevent_desc,Function called when a stat_increase_prevention is checked,Fonction appelée lorsqu'une prévention de hausse de stat est vérifiée,Función llamada cuando se comprueba una prevención de subida de estadística
+trig_stat_change_name,On Stat Change,Au Changement de Stats,Al Cambiar Estadísticas
+trig_stat_change_desc,Function called when a stat_change is about to be applied,Fonction appelée lorsqu'un changement de stat est sur le point d'être appliqué,Función llamada cuando un cambio de estadística está por aplicarse
+trig_status_prevent_name,Prevent Status,Empêcher le Statut,Prevenir Estado
+trig_status_prevent_desc,Function called when a status_prevention is checked,Fonction appelée lorsqu'une prévention de statut est vérifiée,Función llamada cuando se comprueba una prevención de estado
+trig_post_status_name,After Status Applied,Après Application du Statut,Después de Aplicar Estado
+trig_post_status_desc,Function called when a post_status_change is performed,Fonction appelée lorsqu'un changement de statut est effectué,Función llamada cuando se realiza un cambio de estado
+trig_base_power_name,Modify Move Power,Modifier la Puissance,Modificar Potencia
+trig_base_power_desc,Give the move base power mutiplier,Donne le multiplicateur de puissance de base de la capacité,Da el multiplicador de potencia base del movimiento
+trig_mod1_name,Damage Multiplier,Multiplicateur de Dégâts,Multiplicador de Daño
+trig_mod1_desc,Give the move mod1 mutiplier (before the +2 in the formula),Donne le multiplicateur mod1 de la capacité (avant le +2 de la formule),Da el multiplicador mod1 del movimiento (antes del +2 en la fórmula)
+ruby_implementation,Ruby Implementation,Implémentation Ruby,Implementación Ruby
+qa_return_condition,Insert Return,Insérer un Return,Insertar Return
+qa_change_hp,Change HP,Modifier les PV,Cambiar PS
+qa_stat_change,Stat Change,Modifier les Stats,Cambiar Estadísticas
+qa_show_ability,Show Ability,Afficher l'Aptitude,Mostrar Habilidad
+qa_display_message,Display Message,Afficher un Message,Mostrar Mensaje
+preview_code,Preview Code,Aperçu du Code,Vista Previa del Código
+code_preview_title,Full Ruby Code Preview,Aperçu Complet du Code Ruby,Vista Previa Completa del Código Ruby
+select_condition_prompt,Select a condition...,Choisissez une condition...,Selecciona una condición...
+none,None,Aucun,Ninguno
+pick,Pick,Choisir,Elegir
+code,Code,Code,Código
+insert_code,Insert Code,Insérer le Code,Insertar Código
+insert_return,Insert Return,Insérer un Return,Insertar Return
+no_value_return,No Value (just 'return'),Sans Valeur (juste 'return'),Sin Valor (solo 'return')
+amount,Amount,Quantité,Cantidad
+stages,Stages (-6 to +6),Niveaux (-6 à +6),Niveles (-6 a +6)
+csv_selection,CSV Selection,Sélection CSV,Selección CSV
+pokemon_message,Pokemon Message,Message Pokémon,Mensaje Pokémon
+custom_text,Custom Text,Texte Personnalisé,Texto Personalizado
+custom_message,Custom Message,Message Personnalisé,Mensaje Personalizado
+cat_cond_identity,Battler Identity,Identité du Combattant,Identidad del Combatiente
+cat_cond_state,Battler State,État du Combattant,Estado del Combatiente
+cat_cond_target_types,Target Types,Types de la Cible,Tipos del Objetivo
+cat_cond_launcher_types,Attacker Types,Types du Lanceur,Tipos del Lanzador
+cat_cond_team,Team & Allies,Équipe & Alliés,Equipo y Aliados
+cat_cond_skill_cat,Skill Category,Catégorie de la Capacité,Categoría del Movimiento
+cat_cond_skill_prop,Skill Properties,Propriétés de la Capacité,Propiedades del Movimiento
+cat_cond_skill_types,Skill Types,Types de la Capacité,Tipos del Movimiento
+cat_cond_status,Status & Effects,Statuts & Effets,Estados y Efectos
+cat_cond_misc,Miscellaneous,Divers,Miscelánea
+cat_cond_prob,Probability,Probabilité,Probabilidad
+cond_target_not_owner,Target isn't ability owner,La cible n'est pas le possesseur,El objetivo no es el poseedor
+cond_launcher_not_owner,Attacker isn't ability owner,Le lanceur n'est pas le possesseur,El atacante no es el poseedor
+cond_user_target_self,Attacker is targeting itself,Le lanceur se cible lui-même,El atacante se apunta a sí mismo
+cond_launcher_is_owner,Attacker is ability owner,Le lanceur est le possesseur,El atacante es el poseedor
+cond_target_is_owner,Target is ability owner,La cible est le possesseur,El objetivo es el poseedor
+cond_who_is_owner,Who is ability owner,L'entrant/sortant est le possesseur,Quién entra/sale es el poseedor
+cond_with_is_owner,With is ability owner,Le remplaçant est le possesseur,Con quién cambia es el poseedor
+cond_pokemon_is_owner,Pokemon is ability owner,Le Pokémon est le possesseur,El Pokémon es el poseedor
+cond_user_is_owner,User is ability owner,L'utilisateur est le possesseur,El usuario es el poseedor
+cond_target_dead,Target is dead,La cible est K.O.,El objetivo está debilitado
+cond_launcher_dead,Attacker is dead,Le lanceur est K.O.,El atacante está debilitado
+cond_target_alive,Target is alive,La cible est en vie,El objetivo está vivo
+cond_launcher_alive,Attacker is alive,Le lanceur est en vie,El atacante está vivo
+cond_owner_dead,Ability owner is dead,Le possesseur est K.O.,El poseedor está debilitado
+cond_target_full_hp,Target has full HP,La cible a tous ses PV,El objetivo tiene PS al máximo
+cond_launcher_full_hp,Attacker has full HP,Le lanceur a tous ses PV,El atacante tiene PS al máximo
+cond_target_hp_50,Target HP <= 50%,PV cible <= 50%,PS objetivo <= 50%
+cond_launcher_hp_50,Attacker HP <= 50%,PV lanceur <= 50%,PS atacante <= 50%
+cond_target_grounded,Target is grounded,La cible est au sol,El objetivo está en el suelo
+cond_launcher_grounded,Attacker is grounded,Le lanceur est au sol,El atacante está en el suelo
+cond_target_confused,Target is confused,La cible est confuse,El objetivo está confundido
+cond_launcher_confused,Attacker is confused,Le lanceur est confus,El atacante está confundido
+cond_target_type_normal,Target is Normal-type,La cible est de type Normal,El objetivo es de tipo Normal
+cond_target_type_fire,Target is Fire-type,La cible est de type Feu,El objetivo es de tipo Fuego
+cond_target_type_water,Target is Water-type,La cible est de type Eau,El objetivo es de tipo Agua
+cond_target_type_grass,Target is Grass-type,La cible est de type Plante,El objetivo es de tipo Planta
+cond_target_type_electric,Target is Electric-type,La cible est de type Électrik,El objetivo es de tipo Eléctrico
+cond_target_type_ice,Target is Ice-type,La cible est de type Glace,El objetivo es de tipo Hielo
+cond_target_type_fighting,Target is Fighting-type,La cible est de type Combat,El objetivo es de tipo Lucha
+cond_target_type_poison,Target is Poison-type,La cible est de type Poison,El objetivo es de tipo Veneno
+cond_target_type_ground,Target is Ground-type,La cible est de type Sol,El objetivo es de tipo Tierra
+cond_target_type_flying,Target is Flying-type,La cible est de type Vol,El objetivo es de tipo Volador
+cond_target_type_psychic,Target is Psychic-type,La cible est de type Psy,El objetivo es de tipo Psíquico
+cond_target_type_bug,Target is Bug-type,La cible est de type Insecte,El objetivo es de tipo Bicho
+cond_target_type_rock,Target is Rock-type,La cible est de type Roche,El objetivo es de tipo Roca
+cond_target_type_ghost,Target is Ghost-type,La cible est de type Spectre,El objetivo es de tipo Fantasma
+cond_target_type_dragon,Target is Dragon-type,La cible est de type Dragon,El objetivo es de tipo Dragón
+cond_target_type_dark,Target is Dark-type,La cible est de type Ténèbres,El objetivo es de tipo Siniestro
+cond_target_type_steel,Target is Steel-type,La cible est de type Acier,El objetivo es de tipo Acero
+cond_target_type_fairy,Target is Fairy-type,La cible est de type Fée,El objetivo es de tipo Hada
+cond_launcher_type_normal,Attacker is Normal-type,Le lanceur est de type Normal,El atacante es de tipo Normal
+cond_launcher_type_fire,Attacker is Fire-type,Le lanceur est de type Feu,El atacante es de tipo Fuego
+cond_launcher_type_water,Attacker is Water-type,Le lanceur est de type Eau,El atacante es de tipo Agua
+cond_launcher_type_grass,Attacker is Grass-type,Le lanceur est de type Plante,El atacante es de tipo Planta
+cond_launcher_type_electric,Attacker is Electric-type,Le lanceur est de type Électrik,El atacante es de tipo Eléctrico
+cond_launcher_type_ice,Attacker is Ice-type,Le lanceur est de type Glace,El atacante es de tipo Hielo
+cond_launcher_type_fighting,Attacker is Fighting-type,Le lanceur est de type Combat,El atacante es de tipo Lucha
+cond_launcher_type_poison,Attacker is Poison-type,Le lanceur est de type Poison,El atacante es de tipo Veneno
+cond_launcher_type_ground,Attacker is Ground-type,Le lanceur est de type Sol,El atacante es de tipo Tierra
+cond_launcher_type_flying,Attacker is Flying-type,Le lanceur est de type Vol,El atacante es de tipo Volador
+cond_launcher_type_psychic,Attacker is Psychic-type,Le lanceur est de type Psy,El atacante es de tipo Psíquico
+cond_launcher_type_bug,Attacker is Bug-type,Le lanceur est de type Insecte,El atacante es de tipo Bicho
+cond_launcher_type_rock,Attacker is Rock-type,Le lanceur est de type Roche,El atacante es de tipo Roca
+cond_launcher_type_ghost,Attacker is Ghost-type,Le lanceur est de type Spectre,El atacante es de tipo Fantasma
+cond_launcher_type_dragon,Attacker is Dragon-type,Le lanceur est de type Dragon,El atacante es de tipo Dragón
+cond_launcher_type_dark,Attacker is Dark-type,Le lanceur est de type Ténèbres,El atacante es de tipo Siniestro
+cond_launcher_type_steel,Attacker is Steel-type,Le lanceur est de type Acier,El atacante es de tipo Acero
+cond_launcher_type_fairy,Attacker is Fairy-type,Le lanceur est de type Fée,El atacante es de tipo Hada
+cond_launcher_is_ally,Attacker is an ally,Le lanceur est un allié,El atacante es un aliado
+cond_launcher_is_enemy,Attacker is an enemy,Le lanceur est un ennemi,El atacante es un enemigo
+cond_battlers_include_owner,Battlers includes ability owner,Le possesseur est sur le terrain,El poseedor está en el campo
+cat_cond_battlers,Battlers (End of Turn),Combattants (Fin de Tour),Combatientes (Fin de Turno)
+cond_battlers_include_owner2,Ability owner is on field,Le possesseur est sur le terrain,El poseedor está en el campo
+cond_battlers_any_asleep,Any battler is asleep,Un combattant est endormi,Algún combatiente está dormido
+cond_battlers_any_poisoned,Any battler is poisoned,Un combattant est empoisonné,Algún combatiente está envenenado
+cond_battlers_any_burned,Any battler is burned,Un combattant est brûlé,Algún combatiente está quemado
+cond_battlers_any_paralyzed,Any battler is paralyzed,Un combattant est paralysé,Algún combatiente está paralizado
+cond_battlers_any_frozen,Any battler is frozen,Un combattant est gelé,Algún combatiente está congelado
+cond_battlers_foes_asleep,Any foe is asleep,Un ennemi est endormi,Algún enemigo está dormido
+cond_battlers_foes_any,Has any foes,A des ennemis,Tiene enemigos
+cond_battlers_allies_any,Has any allies,A des alliés,Tiene aliados
+cond_battlers_adjacent_allies,Has adjacent allies,A des alliés adjacents,Tiene aliados adyacentes
+cat_cond_owner,Owner State (End of Turn),État du Possesseur (Fin de Tour),Estado del Poseedor (Fin de Turno)
+cond_owner_alive,Owner is alive,Le possesseur est en vie,El poseedor está vivo
+cond_owner_dead2,Owner is dead,Le possesseur est K.O.,El poseedor está debilitado
+cond_owner_has_status,Owner has a status,Le possesseur a un statut,El poseedor tiene un estado
+cond_owner_no_status,Owner has no status,Le possesseur n'a pas de statut,El poseedor no tiene estado
+cond_owner_full_hp,Owner is at full HP,Le possesseur a tous ses PV,El poseedor tiene PS al máximo
+cond_owner_not_full_hp,Owner is not at full HP,Le possesseur n'a pas tous ses PV,El poseedor no tiene PS al máximo
+cond_owner_hp_50,Owner HP <= 50%,PV du possesseur <= 50%,PS del poseedor <= 50%
+cond_owner_hp_25,Owner HP <= 25%,PV du possesseur <= 25%,PS del poseedor <= 25%
+cond_owner_switching,Owner is switching,Le possesseur fait un switch,El poseedor está cambiando
+cond_owner_asleep,Owner is asleep,Le possesseur est endormi,El poseedor está dormido
+cond_owner_poisoned,Owner is poisoned,Le possesseur est empoisonné,El poseedor está envenenado
+cond_owner_burned,Owner is burned,Le possesseur est brûlé,El poseedor está quemado
+cond_owner_paralyzed,Owner is paralyzed,Le possesseur est paralysé,El poseedor está paralizado
+cond_owner_frozen,Owner is frozen,Le possesseur est gelé,El poseedor está congelado
+cond_owner_confused,Owner is confused,Le possesseur est confus,El poseedor está confundido
+cond_owner_magic_guard,Owner has Magic Guard,Le possesseur a Garde Magik,El poseedor tiene Muro Mágico
+cond_owner_poison_heal,Owner has Poison Heal,Le possesseur a Soin Poison,El poseedor tiene Antídoto
+cond_owner_type_poison,Owner is Poison-type,Le possesseur est de type Poison,El poseedor es de tipo Veneno
+cond_owner_type_fire,Owner is Fire-type,Le possesseur est de type Feu,El poseedor es de tipo Fuego
+cond_owner_type_water,Owner is Water-type,Le possesseur est de type Eau,El poseedor es de tipo Agua
+cond_owner_type_grass,Owner is Grass-type,Le possesseur est de type Plante,El poseedor es de tipo Planta
+cond_owner_type_ground,Owner is Ground-type,Le possesseur est de type Sol,El poseedor es de tipo Tierra
+cond_owner_type_rock,Owner is Rock-type,Le possesseur est de type Roche,El poseedor es de tipo Roca
+cond_owner_type_steel,Owner is Steel-type,Le possesseur est de type Acier,El poseedor es de tipo Acero
+cond_owner_type_ice,Owner is Ice-type,Le possesseur est de type Glace,El poseedor es de tipo Hielo
+cond_owner_grounded,Owner is grounded,Le possesseur est au sol,El poseedor está en el suelo
+cat_cond_logic_handler,Handler Checks,Vérifications de Gestionnaires,Verificaciones de Manejadores
+cond_logic_can_heal,Owner can be healed,Le possesseur peut être soigné,El poseedor puede ser curado
+cond_logic_status_burn_ok,Burn can be applied,La brûlure peut être appliquée,La quemadura se puede aplicar
+cond_logic_status_poison_ok,Poison can be applied,Le poison peut être appliqué,El veneno se puede aplicar
+cond_logic_status_toxic_ok,Toxic can be applied,Le poison grave peut être appliqué,El envenenamiento grave se puede aplicar
+cond_logic_status_freeze_ok,Freeze can be applied,Le gel peut être appliqué,La congelación se puede aplicar
+cond_logic_status_paralysis_ok,Paralysis can be applied,La paralysie peut être appliquée,La parálisis se puede aplicar
+cond_logic_status_sleep_ok,Sleep can be applied,Le sommeil peut être appliqué,El sueño se puede aplicar
+cond_logic_can_continue,Battle can continue,Le combat peut continuer,La batalla puede continuar
+cat_cond_stat_check,Stat Checks,Vérifications de Stats,Verificaciones de Stats
+cond_stat_atk_up,Attack can be raised,L'Attaque peut être augmentée,El Ataque se puede subir
+cond_stat_def_up,Defense can be raised,La Défense peut être augmentée,La Defensa se puede subir
+cond_stat_spd_up,Speed can be raised,La Vitesse peut être augmentée,La Velocidad se puede subir
+cond_stat_spa_up,Sp. Attack can be raised,L'Attaque Spé peut être augmentée,El Ataque Esp. se puede subir
+cond_stat_spd_down,Speed can be lowered,La Vitesse peut être baissée,La Velocidad se puede bajar
+cond_stat_any_up,Any stat can be raised,Une stat peut être augmentée,Alguna stat se puede subir
+cat_cond_logic,Logic (End of Turn),Logique (Fin de Tour),Lógica (Fin de Turno)
+cond_logic_terrain_electric,Terrain is Electric,Le terrain est Électrique,El campo es Eléctrico
+cond_logic_terrain_grassy,Terrain is Grassy,Le terrain est Herbeux,El campo es de Hierba
+cond_logic_terrain_misty,Terrain is Misty,Le terrain est Brumeux,El campo es de Niebla
+cond_logic_terrain_psychic,Terrain is Psychic,Le terrain est Psychique,El campo es Psíquico
+cond_logic_weather_rain,Weather is Rain,La météo est la Pluie,El clima es Lluvia
+cond_logic_weather_rain_any,Weather is Rain (any),La météo est la Pluie (toute),El clima es Lluvia (cualquiera)
+cond_logic_weather_rain_global,Weather is Global Rain,La météo est Pluie Globale,El clima es Lluvia Global
+cond_logic_weather_sunny,Weather is Sunny,La météo est le Soleil,El clima es Soleado
+cond_logic_weather_sunny_any,Weather is Sunny (any),La météo est le Soleil (tout),El clima es Soleado (cualquiera)
+cond_logic_weather_sunny_global,Weather is Global Sun,La météo est Soleil Global,El clima es Sol Global
+cond_logic_weather_hail,Weather is Hail,La météo est la Grêle,El clima es Granizo
+cond_logic_weather_sandstorm,Weather is Sandstorm,La météo est la Tempête de Sable,El clima es Tormenta de Arena
+cond_logic_prob_10,10% chance,10% de chance,10% de probabilidad
+cond_logic_prob_30,30% chance,30% de chance,30% de probabilidad
+cond_logic_prob_50,50% chance,50% de chance,50% de probabilidad
+cond_skill_physical,Skill is physical,La capacité est physique,El movimiento es físico
+cond_skill_special,Skill is special,La capacité est spéciale,El movimiento es especial
+cond_skill_status,Skill is status,La capacité est de statut,El movimiento es de estado
+cond_skill_nil,Skill is nil,Aucune capacité,No hay movimiento
+cond_skill_direct,Skill made contact,La capacité fait contact,El movimiento hace contacto
+cond_skill_ohko,Skill is OHKO,La capacité est OHKO,El movimiento es fulminante
+cond_skill_damage,Skill dealt damage,La capacité a infligé des dégâts,El movimiento infligió daño
+cond_skill_critical,Skill is critical hit,La capacité est un coup critique,El movimiento es un golpe crítico
+cond_skill_type_normal,Skill is Normal-type,La capacité est de type Normal,El movimiento es de tipo Normal
+cond_skill_type_fire,Skill is Fire-type,La capacité est de type Feu,El movimiento es de tipo Fuego
+cond_skill_type_water,Skill is Water-type,La capacité est de type Eau,El movimiento es de tipo Agua
+cond_skill_type_grass,Skill is Grass-type,La capacité est de type Plante,El movimiento es de tipo Planta
+cond_skill_type_electric,Skill is Electric-type,La capacité est de type Électrik,El movimiento es de tipo Eléctrico
+cond_skill_type_ice,Skill is Ice-type,La capacité est de type Glace,El movimiento es de tipo Hielo
+cond_skill_type_fighting,Skill is Fighting-type,La capacité est de type Combat,El movimiento es de tipo Lucha
+cond_skill_type_poison,Skill is Poison-type,La capacité est de type Poison,El movimiento es de tipo Veneno
+cond_skill_type_ground,Skill is Ground-type,La capacité est de type Sol,El movimiento es de tipo Tierra
+cond_skill_type_flying,Skill is Flying-type,La capacité est de type Vol,El movimiento es de tipo Volador
+cond_skill_type_psychic,Skill is Psychic-type,La capacité est de type Psy,El movimiento es de tipo Psíquico
+cond_skill_type_bug,Skill is Bug-type,La capacité est de type Insecte,El movimiento es de tipo Bicho
+cond_skill_type_rock,Skill is Rock-type,La capacité est de type Roche,El movimiento es de tipo Roca
+cond_skill_type_ghost,Skill is Ghost-type,La capacité est de type Spectre,El movimiento es de tipo Fantasma
+cond_skill_type_dragon,Skill is Dragon-type,La capacité est de type Dragon,El movimiento es de tipo Dragón
+cond_skill_type_dark,Skill is Dark-type,La capacité est de type Ténèbres,El movimiento es de tipo Siniestro
+cond_skill_type_steel,Skill is Steel-type,La capacité est de type Acier,El movimiento es de tipo Acero
+cond_skill_type_fairy,Skill is Fairy-type,La capacité est de type Fée,El movimiento es de tipo Hada
+cond_skill_super_effective,Skill is super effective,La capacité est très efficace,El movimiento es muy eficaz
+cond_skill_not_very_effective,Skill is not very effective,La capacité n'est pas très efficace,El movimiento no es muy eficaz
+cond_skill_immune,Skill is immune,La cible est immunisée,El objetivo es inmune
+cond_target_can_burn,Target can be burned,La cible peut être brûlée,El objetivo se puede quemar
+cond_target_can_poison,Target can be poisoned,La cible peut être empoisonnée,El objetivo se puede envenenar
+cond_target_can_paralyze,Target can be paralyzed,La cible peut être paralysée,El objetivo se puede paralizar
+cond_target_can_freeze,Target can be frozen,La cible peut être gelée,El objetivo se puede congelar
+cond_target_can_sleep,Target can be put to sleep,La cible peut être endormie,El objetivo se puede dormir
+cond_launcher_can_burn,Attacker can be burned,Le lanceur peut être brûlé,El atacante se puede quemar
+cond_launcher_can_poison,Attacker can be poisoned,Le lanceur peut être empoisonné,El atacante se puede envenenar
+cond_launcher_can_paralyze,Attacker can be paralyzed,Le lanceur peut être paralysé,El atacante se puede paralizar
+cond_launcher_can_freeze,Attacker can be frozen,Le lanceur peut être gelé,El atacante se puede congelar
+cond_launcher_can_sleep,Attacker can be put to sleep,Le lanceur peut être endormi,El atacante se puede dormir
+cond_apply_status_any,Can apply current status to target,Peut appliquer le statut à la cible,Puede aplicar el estado al objetivo
+cond_apply_poison_launcher,Can poison the attacker,Peut empoisonner le lanceur,Puede envenenar al atacante
+cond_apply_burn_launcher,Can burn the attacker,Peut brûler le lanceur,Puede quemar al atacante
+cond_launcher_nil,Attacker is nil,Le lanceur est inexistant,El atacante no existe
+cond_target_nil,Target is nil,La cible est inexistante,El objetivo no existe
+cond_launcher_mold_breaker,Attacker ignores abilities,Le lanceur ignore les aptitudes,El atacante ignora habilidades
+cond_weather_rain,Weather is Rain,La météo est la Pluie,El clima es Lluvia
+cond_weather_sunny,Weather is Sunny,La météo est le Soleil,El clima es Soleado
+cond_weather_hail,Weather is Hail,La météo est la Grêle,El clima es Granizo
+cond_weather_sandstorm,Weather is Sandstorm,La météo est la Tempête de Sable,El clima es Tormenta de Arena
+cond_terrain_electric,Terrain is Electric,Le terrain est Électrique,El campo es Eléctrico
+cond_terrain_grassy,Terrain is Grassy,Le terrain est Herbeux,El campo es de Hierba
+cond_terrain_misty,Terrain is Misty,Le terrain est Brumeux,El campo es de Niebla
+cond_terrain_psychic,Terrain is Psychic,Le terrain est Psychique,El campo es Psíquico
+cond_prob_10,10% chance,10% de chance,10% de probabilidad
+cond_prob_30,30% chance,30% de chance,30% de probabilidad
+cond_prob_50,50% chance,50% de chance,50% de probabilidad
+err_no_name_title,No ability name,Nom manquant,Nombre faltante
+err_no_name_msg,Please enter at least one ability name,Veuillez entrer au moins un nom d'ability,Por favor ingrese al menos un nombre de habilidad
+err_exists_title,Ability Exists,L'Ability existe déjà,La habilidad ya existe
+err_exists_msg,An ability with db_symbol '{db_symbol}' already exists.\nPlease use a different name.,Une ability avec le db_symbol '{db_symbol}' existe déjà.\nVeuillez utiliser un autre nom.,Ya existe una habilidad con el db_symbol '{db_symbol}'.\nPor favor use un nombre diferente.
+hp_damage,Damage,Dégâts,Daño
+hp_heal,Heal,Soin,Curar
+hp_set,Set HP,Définir PV,Establecer PS
+qa_apply_status,Apply Status,Appliquer Statut,Aplicar Estado
+qa_insert_if,Insert If Condition,Insérer Condition If,Insertar Condición If
+status,Status,Statut,Estado
+status_poison,Poison,Poison,Veneno
+status_burn,Burn,Brûlure,Quemadura
+status_freeze,Freeze,Gel,Congelación
+status_confusion,Confusion,Confusion,Confusión
+status_cure,Cure (All),Guérir (Tout),Curar (Todo)
+status_sleep,Sleep,Sommeil,Sueño
+status_paralysis,Paralysis,Paralysie,Parálisis
+status_flinch,Flinch,Peur,Retroceso
+qa_change_weather,Change Weather,Changer Météo,Cambiar Clima
+qa_change_terrain,Change Terrain,Changer Terrain,Cambiar Terreno
+qa_modify_item,Modify Item,Modifier l'Objet,Modificar Objeto
+weather,Weather,Météo,Clima
+weather_none,None,Aucune,Ninguno
+weather_rain,Rain,Pluie,Lluvia
+weather_sunny,Sun,Soleil,Sol
+weather_sandstorm,Sandstorm,Tempête de Sable,Tormenta de Arena
+weather_hail,Hail,Grêle,Granizo
+weather_fog,Fog,Brouillard,Niebla
+duration,Duration (Turns),Durée (Tours),Duración (Turnos)
+terrain,Terrain,Terrain,Terreno
+terrain_none,None,Aucun,Ninguno
+terrain_electric,Electric,Électrique,Eléctrico
+terrain_grassy,Grassy,Herbu,De Hierba
+terrain_misty,Misty,Brumeux,De Niebla
+terrain_psychic,Psychic,Psychique,Psíquico
+item_action,Action,Action,Acción
+item_give,Give/Overwrite,Donner/Écraser,Dar/Sobrescribir
+item_remove,Remove,Retirer,Quitar
+stat_reset,Reset All Stats,Réinitialiser Stats,Reiniciar Estadísticas
+overwrite,Overwrite?,Écraser?,¿Sobrescribir?
+inline_condition,In-line (simple),En ligne (simple),En línea (simple)
+page,Page,Page,Página
+qa_change_form,Change Form,Changer Forme,Cambiar Forma
+qa_change_type,Change Type,Changer Type,Cambiar Tipo
+qa_set_hazard,Set Entry Hazard,Placer Entry Hazard,Poner Entry Hazard
+form_id,Form ID/Symbol,ID/Symbole Forme,ID/Símbolo de Forma
+type1,Type 1,Type 1,Tipo 1
+type2,Type 2,Type 2,Tipo 2
+type3,Type 3,Type 3,Tipo 3
+hazard,Hazard,Entrée,Entrada
+side,Side,Côté,Lado
+hazard_stealth_rock,Stealth Rock,Piège de Roc,Trampa Rocas
+hazard_spikes,Spikes,Picots,Púas
+hazard_toxic_spikes,Toxic Spikes,Pics Toxik,Púas Tóxicas
+hazard_sticky_web,Sticky Web,Toile Gluante,Red Viscosa
+side_opponent,Opponent,Adversaire,Oponente
+side_mine,Mine,Équipe,Mío
+qa_format_code,Format Code,Formater Code,Formatear Código
+qa_update_ability,Update Ability,Mettre à Jour,Actualizar Habilidad
+qa_move_priority,Move Priority,Priorité du Mouvement,Prioridad de Movimiento
+qa_force_switch,Force Switch,Forcer l'Échange,Forzar Cambio
+qa_set_effect,Set Effect,Définir Effet,Establecer Efecto
+qa_remove_effect,Remove Effect,Retirer Effet,Quitar Efecto
+priority_modifier,Priority Modifier,Modificateur de Priorité,Modificador de Prioridad
+switch_target,Switch Target,Cible de l'Échange,Objetivo del Cambio
+effect_name,Effect Name,Nom de l'Effet,Nombre del Efecto
+effect_counter,Counter Value,Valeur du Compteur,Valor del Contador
+common_effects,Common Effects,Effets Courants,Efectos Comunes
+effect_substitute,Substitute,Clône,Sustituto
+effect_confusion,Confusion,Confusion,Confusión
+effect_flinch,Flinch,Peur,Retroceso
+effect_encore,Encore,Bis,Otra Vez
+effect_taunt,Taunt,Provoc,Mofa
+effect_torment,Torment,Tourment,Tormento
+effect_disable,Disable,Entrave,Anulación
+effect_custom,Custom Effect,Effet Personnalisé,Efecto Personalizado
+confirm_delete,Confirm Delete,Confirmer la Suppression,Confirmar Eliminación
+delete_ability_confirm,Delete ability '{name}'?\nThis cannot be undone.,Supprimer l'ability '{name}' ?\nCette action est irréversible.,¿Eliminar la habilidad '{name}'?\nEsta acción no se puede deshacer.
+manage_abilities,Manage Abilities,Gérer les Abilities,Gestionar Habilidades
+delete,Delete,Supprimer,Eliminar
+what_would_you_like_to_do,What would you like to do?,Que souhaitez-vous faire ?,¿Qué le gustaría hacer?
+create_new_ability,Create New Ability,Créer une Nouvelle Ability,Crear Nueva Habilidad
+create_new_ability_desc,Design a new ability from scratch using the visual builder,Concevez une nouvelle ability à partir de zéro,Diseña una nueva habilidad desde cero
+manage_abilities_desc,View and edit abilities you've created with ABRA,Voir et modifier les abilities créées avec ABRA,Ver y editar habilidades creadas con ABRA
+no_abilities_found,No abilities found yet,Aucune ability trouvée pour le moment,No se encontraron habilidades aún
+create,Create,Créer,Crear
+manage,Manage,Gérer,Gestionar
+edit,Edit,Modifier,Editar
+abilities_found,ability(s) found,ability(s) trouvée(s),habilidad(es) encontrada(s)
+sum_and,and,et,y
+sum_or,or,ou,o
+sum_if,If {condition}:,Si {condition} :,Si {condition}:
+sum_else,Else:,Sinon :,Sino:
+sum_stat_up,Increases {target}'s {stat} by {amount} stage(s),Augmente {stat} de {target} de {amount} niveau(x),Aumenta {stat} de {target} en {amount} nivel(es)
+sum_stat_down,Decreases {target}'s {stat} by {amount} stage(s),Diminue {stat} de {target} de {amount} niveau(x),Disminuye {stat} de {target} en {amount} nivel(es)
+sum_stat_reset,Resets {target}'s stat stages,Réinitialise les niveaux de stats de {target},Reinicia los niveles de stats de {target}
+sum_damage,Deals {amount} damage to {target},Inflige {amount} dégâts à {target},Inflije {amount} daño a {target}
+sum_heal,Heals {target} by {amount} HP,Soigne {target} de {amount} PV,Cura {target} en {amount} PS
+sum_status_apply,Applies {status} to {target},Applique {status} à {target},Aplica {status} a {target}
+sum_status_cure,Cures {target},Soigne {target},Cura a {target}
+sum_status_flinch,Flinches {target},Fait peur à {target},Hace retroceder a {target}
+sum_weather_change,Changes weather to {weather} for {duration} turns,Change la météo en {weather} pour {duration} tours,Cambia el clima a {weather} por {duration} turnos
+sum_terrain_change,Changes terrain to {terrain} for {duration} turns,Change le terrain en {terrain} pour {duration} tours,Cambia el campo a {terrain} por {duration} turnos
+sum_item_give,Gives {item} to {target},Donne {item} à {target},Da {item} a {target}
+sum_item_remove,Removes {item} from {target},Retire {item} de {target},Quita {item} de {target}
+sum_form_change,Changes {target}'s form to {form},Change la forme de {target} en {form},Cambia la forma de {target} a {form}
+sum_type_change,Changes {target}'s types to {type1}, {type2}, {type3},Change les types de {target} en {type1}, {type2}, {type3},Cambia los tipos de {target} a {type1}, {type2}, {type3}
+sum_force_switch,Forces {target} to switch ({reason}),Force {target} à switcher ({reason}),Fuerza a {target} a cambiar ({reason})
+sum_effect_add,Adds {effect} effect to {target},Ajoute l'effet {effect} à {target},Añade el efecto {effect} a {target}
+sum_effect_add_val,Adds {effect} effect to {target} ({value}),Ajoute l'effet {effect} à {target} ({value}),Añade el efecto {effect} a {target} ({value})
+sum_effect_remove,Removes {effect} effect from {target},Retire l'effet {effect} de {target},Quita el efecto {effect} de {target}
+sum_hazard_add,Adds {hazard} hazard to the bank,Place {hazard} sur le terrain,Pone {hazard} en el campo
+sum_msg_text,Displays message: "{text}",Affiche le message : "{text}",Muestra el mensaje: "{text}"
+sum_msg_csv,Displays message (CSV {file}, Index {index}),Affiche le message (CSV {file}, Index {index}),Muestra el mensaje (CSV {file}, Índice {index})
+sum_msg_csv_val,Displays message (CSV {file}, Index {index}) with {value},Affiche le message (CSV {file}, Index {index}) avec {value},Muestra le mensaje (CSV {file}, Índice {index}) con {value}
+sum_show_ability,Shows ability activation for {target},Affiche l'activation de l'aptitude pour {target},Muestra la activación de habilidad para {target}
+sum_show_transform,Shows transformation animation for {target},Affiche l'animation de transformation pour {target},Muestra la animación de transformación pour {target}
+sum_wait,Waits for animation to finish,Attend la fin de l'animation,Espera a que termine la animación
+sum_prevent_effect,Prevents the effect/damage,Empêche l'effet/dégâts,Previene el efecto/daño
+sum_allow_effect,Allows the effect/damage,Autorise l'effet/dégâts,Permite el efecto/daño
+sum_move_priority,Adjusts move priority by {op}{amount},Ajuste la priorité de la capacité de {op}{amount},Ajusta la prioridad del movimiento en {op}{amount}
+sum_return_val,Returns {value},Renvoie {value},Devuelve {value}
+sum_chance,Chance ({chance}%) to:,Chance ({chance}%) de :,Probabilidad ({chance}%) de:
+sum_trigger_header,**Trigger: {name}**,**Déclencheur : {name}**,**Disparador: {name}**
+sum_no_actions,(No actions defined),(Aucune action définie),(Sin acciones definidas)
+sum_no_effects,No effects defined yet. Use the Quick Actions or Add Trigger buttons to get started!,Aucun effet défini. Utilisez les Actions Rapides ou Ajouter Déclencheur !,¡No hay efectos definidos aún! Use Acciones Rápidas o Añadir Disparador.
+nat_ability_owner,ability owner,possesseur,poseedor
+nat_attacker,attacker,lanceur,atacante
+nat_move,move,capacité,movimiento
+nat_switching_pokemon,switching Pokémon,Pokémon sortant,Pokémon que cambia
+nat_incoming_pokemon,incoming Pokémon,Pokémon entrant,Pokémon entrante
+nat_move_user,move user,utilisateur,usuario
+nat_pokemon,Pokémon,Pokémon,Pokémon
+nat_battler,battler,combattant,combatiente
+nat_is_dead,is dead,est K.O.,está debilitado
+nat_is_alive,is alive,est en vie,está vivo
+nat_hp_rate,HP percentage,% de PV,porcentaje de PS
+nat_max_hp,Max HP,PV Max,PS Máx
+nat_hp,HP,PV,PS
+nat_is,is,est,es
+nat_is_not,is not,n'est pas,no es
+nat_less_equal,is less than or equal to,est inférieur ou égal à,es menor o igual a
+nat_greater_equal,is greater than or equal to,est supérieur ou égal à,es mayor o igual a
+nat_less,is less than,est inférieur à,es menor a
+nat_greater,is greater than,est supérieur à,es mayor a
+nat_divide,divided by,divisé par,dividido por
+nat_multiply,multiplied by,multiplié par,multiplicado por
+nat_damage_taken,damage taken,dégâts reçus,daño recibido
+nat_status_poison,poison,poison,veneno
+nat_status_burn,burn,brûlure,quemadura
+nat_status_paralysis,paralysis,paralysie,parálisis
+nat_status_sleep,sleep,sommeil,sueño
+nat_status_freeze,freeze,gel,congelación
+nat_status_confusion,confusion,confusion,confusión
+nat_status_flinch,flinch,peur,retroceso
+nat_status_forced,forced,forcé,forzado
+nat_weather_sunny,sunlight,soleil,luz solar
+nat_weather_rain,rain,pluie,lluvia
+nat_weather_sandstorm,sandstorm,tempête de sable,tormenta de arena
+nat_weather_hail,hail,grêle,granizo
+nat_weather_fog,fog,brouillard,niebla
+nat_terrain_electric,electric terrain,terrain électrique,campo eléctrico
+nat_terrain_grassy,grassy terrain,terrain herbeux,campo de hierba
+nat_terrain_misty,misty terrain,terrain brumeux,campo de niebla
+nat_terrain_psychic,psychic terrain,terrain psychique,campo psíquico
+nat_none,none,aucun,ninguno
+sum_stop_if,Stop this ability if {condition},Arrêter cette aptitude si {condition},Detener esta habilidad si {condition}
+sum_stop_unless,Stop this ability unless {condition},Arrêter cette aptitude à moins que {condition},Detener esta habilidad a menos que {condition}
+sum_unless,Unless {condition}:,À moins que {condition}:,A menos que {condition}:
+trig_on_switch_event_name,When a Pokémon switches in,Quand un Pokémon arrive en jeu,Cuando un Pokémon entra en juego
+trig_on_switch_passthrough_name,When switching (Passthrough),Lorsqu'un changement passe (Passthrough),Cuando un cambio pasa (Passthrough)
+trig_on_switch_prevention_name,When switching is prevented,Quand un changement est empêché,Cuando un cambio es prevenido
+trig_on_end_turn_event_name,At the end of each turn,À la fin de chaque tour,Al final de cada turno
+trig_on_post_action_event_name,After an action is performed,Après qu'une action soit effectuée,Después de que se realice una acción
+trig_on_damage_prevention_name,When damage is about to be dealt,Quand des dégâts vont être infligés,Cuando el daño está por ser infligido
+trig_on_post_damage_name,After damage is dealt,Après que des dégâts soient infligés,Después de que el daño sea infligido
+trig_on_post_damage_death_name,When a Pokémon faints from damage,Quand un Pokémon tombe K.O. par dégâts,Cuando un Pokémon se debilita por daño
+trig_on_stat_decrease_prevention_name,When a stat decrease is prevented,Quand une baisse de stat est empêchée,Cuando una bajada de estadística es prevenida
+trig_on_stat_increase_prevention_name,When a stat increase is prevented,Quand une hausse de stat est empêchée,Cuando una subida de estadística es prevenida
+trig_on_stat_change_name,When a stat changes,Quand une stat change,Cuando una estadística cambia
+trig_on_status_prevention_name,When a status application is prevented,Quand l'application d'un statut est empêchée,Cuando la aplicación de un estado es prevenida
+trig_on_post_status_change_name,After a status changes,Après qu'un statut change,Después de que un estado cambie
+trig_base_power_multiplier_name,When calculating move power,Pendant le calcul de la puissance,Cuando se calcula la potencia del movimiento
+trig_mod1_multiplier_name,When calculating damage (Modifier 1),Pendant le calcul des dégâts (Modificateur 1),Cuando se calcula el daño (Modificador 1)
+param_desc_at_target,The Pokémon that has this ability (the ability owner),Le Pokémon qui possède cette aptitude (le propriétaire),El Pokémon que tiene esta habilidad (el poseedor)
+param_desc_target,The Pokémon currently targeted by the move or effect,Le Pokémon ciblé par la capacité ou l'effet,El Pokémon objetivo del movimiento o efecto
+param_desc_launcher,The Pokémon that used the move or triggered the effect,Le Pokémon qui a lancé la capacité ou l'effet,El Pokémon que lanzó el movimiento o efecto
+param_desc_user,The Pokémon using a move or ability,Le Pokémon qui utilise une capacité ou aptitude,El Pokémon que usa un movimiento o habilidad
+param_desc_who,The Pokémon switching in/out,Le Pokémon qui entre ou sort du combat,El Pokémon que entra o sale del combate
+param_desc_with,The Pokémon being switched with,Le Pokémon avec lequel l'échange est fait,El Pokémon con el que se realiza el cambio
+param_desc_pokemon,The Pokémon involved in the current battle event,Le Pokémon impliqué dans l'événement actuel,El Pokémon involucrado en el evento actual
+param_desc_skill,The move currently being used,La capacité en cours d'utilisation,El movimiento que se está usando
+param_desc_handler,The battle logic handler (controls the battle flow),Le gestionnaire de combat (contrôle le flux),El controlador de combate (controla el flujo)
+param_desc_logic,The main battle logic object,L'objet principal de la logique de combat,El objeto principal de la lógica de combate
+param_desc_scene,The battle GUI scene (controls visuals/messages),La scène de combat (contrôle les visuels),La escena de combate (controla los visuales)
+param_desc_hp,The current HP of the Pokémon,Les PV actuels du Pokémon,Los PS actuales del Pokémon
+param_desc_stat,The battle statistic being modified (e.g. :atk :dfe),La statistique de combat modifiée (ex: :atk :dfe),La estadística de combate modificada (ej: :atk :dfe)
+param_desc_status,The status condition being applied (e.g. :poison :burn),Le statut appliqué (ex: :poison :burn),El estado aplicado (ej: :poison :burn)
+param_desc_power,The base power of the move being modified,La puissance de base de la capacité modifiée,La potencia base del movimiento modificado
+param_desc_reason,The reason why an effect or switch is happening,La raison de l'effet ou de l'échange,La razón del efecto o del cambio
+param_desc_priority,The priority level of the move (-7 to +6),Le niveau de priorité de la capacité (-7 à +6),El nivel de prioridad del movimiento (-7 a +6)
