@@ -64,418 +64,418 @@
         "footprint": "0199",
         "character": "0199",
         "characterShiny": "0199s",
-        "cry": "0199.ogg",
-        "hasFemale": false,
         "egg": "egg",
-        "iconEgg": "egg"
+        "iconEgg": "egg",
+        "cry": "0199.ogg",
+        "hasFemale": false
       },
       "moveSet": [
         {
+          "klass": "LevelLearnableMove",
           "move": "tackle",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "growl",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "water_gun",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "curse",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "swagger",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "power_gem",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "nasty_plot",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
-          "move": "yawn",
           "klass": "LevelLearnableMove",
+          "move": "yawn",
           "level": 9
         },
         {
-          "move": "confusion",
           "klass": "LevelLearnableMove",
+          "move": "confusion",
           "level": 12
         },
         {
-          "move": "disable",
           "klass": "LevelLearnableMove",
+          "move": "disable",
           "level": 15
         },
         {
-          "move": "water_pulse",
           "klass": "LevelLearnableMove",
+          "move": "water_pulse",
           "level": 18
         },
         {
-          "move": "headbutt",
           "klass": "LevelLearnableMove",
+          "move": "headbutt",
           "level": 21
         },
         {
-          "move": "amnesia",
           "klass": "LevelLearnableMove",
+          "move": "amnesia",
           "level": 27
         },
         {
-          "move": "surf",
           "klass": "LevelLearnableMove",
+          "move": "surf",
           "level": 30
         },
         {
-          "move": "slack_off",
           "klass": "LevelLearnableMove",
+          "move": "slack_off",
           "level": 33
         },
         {
-          "move": "psychic",
           "klass": "LevelLearnableMove",
+          "move": "psychic",
           "level": 36
         },
         {
-          "move": "psych_up",
           "klass": "LevelLearnableMove",
+          "move": "psych_up",
           "level": 39
         },
         {
-          "move": "rain_dance",
           "klass": "LevelLearnableMove",
+          "move": "rain_dance",
           "level": 42
         },
         {
-          "move": "heal_pulse",
           "klass": "LevelLearnableMove",
+          "move": "heal_pulse",
           "level": 45
         },
         {
-          "move": "fire_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fire_punch"
         },
         {
-          "move": "ice_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_punch"
         },
         {
-          "move": "thunder_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_punch"
         },
         {
-          "move": "body_slam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "body_slam"
         },
         {
-          "move": "take_down",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "take_down"
         },
         {
-          "move": "flamethrower",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "flamethrower"
         },
         {
-          "move": "hydro_pump",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hydro_pump"
         },
         {
-          "move": "surf",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "surf"
         },
         {
-          "move": "ice_beam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_beam"
         },
         {
-          "move": "blizzard",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "blizzard"
         },
         {
-          "move": "psybeam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psybeam"
         },
         {
-          "move": "hyper_beam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
         },
         {
-          "move": "thunder_wave",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_wave"
         },
         {
-          "move": "earthquake",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "earthquake"
         },
         {
-          "move": "dig",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dig"
         },
         {
-          "move": "psychic",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psychic"
         },
         {
-          "move": "light_screen",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "light_screen"
         },
         {
-          "move": "reflect",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "reflect"
         },
         {
-          "move": "metronome",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "metronome"
         },
         {
-          "move": "fire_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fire_blast"
         },
         {
-          "move": "waterfall",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "waterfall"
         },
         {
-          "move": "swift",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "swift"
         },
         {
-          "move": "amnesia",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "amnesia"
         },
         {
-          "move": "rest",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rest"
         },
         {
-          "move": "rock_slide",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rock_slide"
         },
         {
-          "move": "substitute",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "substitute"
         },
         {
-          "move": "curse",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "curse"
         },
         {
-          "move": "protect",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "protect"
         },
         {
-          "move": "icy_wind",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "icy_wind"
         },
         {
-          "move": "endure",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "endure"
         },
         {
-          "move": "sleep_talk",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
         },
         {
-          "move": "rain_dance",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
         },
         {
-          "move": "sunny_day",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
         },
         {
-          "move": "psych_up",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psych_up"
         },
         {
-          "move": "shadow_ball",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
         },
         {
-          "move": "future_sight",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "future_sight"
         },
         {
-          "move": "future_sight",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "future_sight"
         },
         {
-          "move": "whirlpool",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "whirlpool"
         },
         {
-          "move": "facade",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "facade"
         },
         {
-          "move": "focus_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "focus_punch"
         },
         {
-          "move": "trick",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "trick"
         },
         {
-          "move": "brick_break",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "brick_break"
         },
         {
-          "move": "skill_swap",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "skill_swap"
         },
         {
-          "move": "imprison",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "imprison"
         },
         {
-          "move": "weather_ball",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "weather_ball"
         },
         {
-          "move": "rock_tomb",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rock_tomb"
         },
         {
-          "move": "muddy_water",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "muddy_water"
         },
         {
-          "move": "iron_defense",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "iron_defense"
         },
         {
-          "move": "mud_shot",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "mud_shot"
         },
         {
-          "move": "calm_mind",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "calm_mind"
         },
         {
-          "move": "water_pulse",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "water_pulse"
         },
         {
-          "move": "fling",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fling"
         },
         {
-          "move": "power_gem",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "power_gem"
         },
         {
-          "move": "drain_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "drain_punch"
         },
         {
-          "move": "focus_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "focus_blast"
         },
         {
-          "move": "giga_impact",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
         },
         {
-          "move": "nasty_plot",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "nasty_plot"
         },
         {
-          "move": "avalanche",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "avalanche"
         },
         {
-          "move": "zen_headbutt",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "zen_headbutt"
         },
         {
-          "move": "trick_room",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "trick_room"
         },
         {
-          "move": "grass_knot",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "grass_knot"
         },
         {
-          "move": "psyshock",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psyshock"
         },
         {
-          "move": "foul_play",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "foul_play"
         },
         {
-          "move": "stored_power",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "stored_power"
         },
         {
-          "move": "scald",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "scald"
         },
         {
-          "move": "bulldoze",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "bulldoze"
         },
         {
-          "move": "psychic_terrain",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psychic_terrain"
         },
         {
-          "move": "liquidation",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "liquidation"
         },
         {
-          "move": "expanding_force",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "expanding_force"
         },
         {
-          "move": "tera_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
         },
         {
-          "move": "chilly_reception",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "chilly_reception"
         },
         {
-          "move": "snowscape",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "snowscape"
         },
         {
-          "move": "chilling_water",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "chilling_water"
         },
         {
-          "move": "psychic_noise",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psychic_noise"
         },
         {
-          "move": "rock_smash",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rock_smash"
         },
         {
-          "move": "strength",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "strength"
         },
         {
-          "move": "dive",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dive"
         },
         {
-          "move": "flash",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "flash"
         }
       ]
     },
@@ -540,459 +540,935 @@
         "footprint": "0199",
         "character": "0199_01",
         "characterShiny": "0199s_01",
-        "cry": "0199.ogg",
-        "hasFemale": false,
         "egg": "egg",
-        "iconEgg": "egg"
+        "iconEgg": "egg",
+        "cry": "0199.ogg",
+        "hasFemale": false
       },
       "moveSet": [
         {
+          "klass": "LevelLearnableMove",
           "move": "tackle",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "growl",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "acid",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "curse",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "swagger",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "power_gem",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "nasty_plot",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
-          "move": "yawn",
           "klass": "LevelLearnableMove",
+          "move": "yawn",
           "level": 9
         },
         {
-          "move": "confusion",
           "klass": "LevelLearnableMove",
+          "move": "confusion",
           "level": 12
         },
         {
-          "move": "disable",
           "klass": "LevelLearnableMove",
+          "move": "disable",
           "level": 15
         },
         {
-          "move": "water_pulse",
           "klass": "LevelLearnableMove",
+          "move": "water_pulse",
           "level": 18
         },
         {
-          "move": "headbutt",
           "klass": "LevelLearnableMove",
+          "move": "headbutt",
           "level": 21
         },
         {
-          "move": "zen_headbutt",
           "klass": "LevelLearnableMove",
+          "move": "zen_headbutt",
           "level": 24
         },
         {
-          "move": "amnesia",
           "klass": "LevelLearnableMove",
+          "move": "amnesia",
           "level": 27
         },
         {
-          "move": "surf",
           "klass": "LevelLearnableMove",
+          "move": "surf",
           "level": 30
         },
         {
-          "move": "slack_off",
           "klass": "LevelLearnableMove",
+          "move": "slack_off",
           "level": 33
         },
         {
-          "move": "psychic",
           "klass": "LevelLearnableMove",
+          "move": "psychic",
           "level": 36
         },
         {
-          "move": "psych_up",
           "klass": "LevelLearnableMove",
+          "move": "psych_up",
           "level": 39
         },
         {
-          "move": "rain_dance",
           "klass": "LevelLearnableMove",
+          "move": "rain_dance",
           "level": 42
         },
         {
-          "move": "heal_pulse",
           "klass": "LevelLearnableMove",
+          "move": "heal_pulse",
           "level": 45
         },
         {
-          "move": "fire_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fire_punch"
         },
         {
-          "move": "thunder_punch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_punch"
         },
         {
-          "move": "body_slam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "body_slam"
         },
         {
-          "move": "take_down",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "take_down"
         },
         {
-          "move": "flamethrower",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "flamethrower"
         },
         {
-          "move": "hydro_pump",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hydro_pump"
         },
         {
-          "move": "surf",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "surf"
         },
         {
-          "move": "ice_beam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_beam"
         },
         {
-          "move": "blizzard",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "blizzard"
         },
         {
-          "move": "psybeam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psybeam"
         },
         {
-          "move": "hyper_beam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
         },
         {
-          "move": "thunder_wave",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_wave"
         },
         {
-          "move": "earthquake",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "earthquake"
         },
         {
-          "move": "dig",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dig"
         },
         {
-          "move": "toxic",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "toxic"
         },
         {
-          "move": "toxic",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "toxic"
         },
         {
-          "move": "psychic",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psychic"
         },
         {
-          "move": "light_screen",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "light_screen"
         },
         {
-          "move": "metronome",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "metronome"
         },
         {
-          "move": "fire_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fire_blast"
         },
         {
-          "move": "waterfall",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "waterfall"
         },
         {
-          "move": "swift",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "swift"
         },
         {
-          "move": "amnesia",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "amnesia"
         },
         {
-          "move": "rest",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rest"
         },
         {
-          "move": "substitute",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "substitute"
         },
         {
+          "klass": "TechLearnableMove",
+          "move": "curse"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "scary_face"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sludge_bomb"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "icy_wind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psych_up"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "future_sight"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "future_sight"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "whirlpool"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "taunt"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "trick"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "brick_break"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "skill_swap"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "imprison"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "weather_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "muddy_water"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "iron_defense"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "mud_shot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "calm_mind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "water_pulse"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fling"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "toxic_spikes"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "poison_jab"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "power_gem"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "drain_punch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "focus_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "nasty_plot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "avalanche"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "zen_headbutt"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "trick_room"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "gunk_shot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "grass_knot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psyshock"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "venoshock"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sludge_wave"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "low_sweep"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "acid_spray"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "foul_play"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "stored_power"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hex"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "bulldoze"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "snarl"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic_terrain"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "stomping_tantrum"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "liquidation"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "expanding_force"
+        },
+        {
+          "klass": "EvolutionLearnableMove",
+          "move": "eerie_spell"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "chilly_reception"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "chilling_water"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic_noise"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_smash"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "strength"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "dive"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flash"
+        }
+      ]
+    },
+    {
+      "form": 2,
+      "formTextId": {
+        "name": 1641,
+        "description": 591
+      },
+      "height": 2,
+      "weight": 79.5,
+      "type1": "water",
+      "type2": "psychic",
+      "baseHp": 95,
+      "baseAtk": 75,
+      "baseDfe": 80,
+      "baseSpd": 30,
+      "baseAts": 100,
+      "baseDfs": 110,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 0,
+      "evDfs": 2,
+      "evolutions": [],
+      "experienceType": 1,
+      "baseExperience": 172,
+      "baseLoyalty": 50,
+      "catchRate": 70,
+      "femaleRate": 50,
+      "breedGroups": [
+        1,
+        2
+      ],
+      "hatchSteps": 2560,
+      "babyDbSymbol": "slowpoke",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "oblivious",
+        "own_tempo",
+        "regenerator"
+      ],
+      "frontOffsetY": 14,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "0199_02",
+        "frontShiny": "",
+        "back": "0199_02",
+        "backShiny": "",
+        "footprint": "0199",
+        "character": "",
+        "characterShiny": "",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "0199.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "growl",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "water_gun",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
           "move": "curse",
-          "klass": "TechLearnableMove"
+          "level": 1
         },
         {
-          "move": "protect",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "swagger",
+          "level": 1
         },
         {
-          "move": "scary_face",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "sludge_bomb",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "icy_wind",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "endure",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "sleep_talk",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "rain_dance",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "sunny_day",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "psych_up",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "shadow_ball",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "future_sight",
-          "klass": "BreedLearnableMove"
-        },
-        {
-          "move": "future_sight",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "whirlpool",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "facade",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "taunt",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "trick",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "brick_break",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "skill_swap",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "imprison",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "weather_ball",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "muddy_water",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "iron_defense",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "mud_shot",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "calm_mind",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "water_pulse",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "fling",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "toxic_spikes",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "poison_jab",
-          "klass": "TechLearnableMove"
-        },
-        {
+          "klass": "LevelLearnableMove",
           "move": "power_gem",
-          "klass": "TechLearnableMove"
+          "level": 1
         },
         {
-          "move": "drain_punch",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "focus_blast",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "giga_impact",
-          "klass": "TechLearnableMove"
-        },
-        {
+          "klass": "LevelLearnableMove",
           "move": "nasty_plot",
-          "klass": "TechLearnableMove"
+          "level": 1
         },
         {
-          "move": "avalanche",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "yawn",
+          "level": 9
         },
         {
-          "move": "zen_headbutt",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "confusion",
+          "level": 12
         },
         {
-          "move": "trick_room",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "disable",
+          "level": 15
         },
         {
-          "move": "gunk_shot",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "water_pulse",
+          "level": 18
         },
         {
-          "move": "grass_knot",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "headbutt",
+          "level": 21
         },
         {
-          "move": "psyshock",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "amnesia",
+          "level": 27
         },
         {
-          "move": "venoshock",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "surf",
+          "level": 30
         },
         {
-          "move": "sludge_wave",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "slack_off",
+          "level": 33
         },
         {
-          "move": "low_sweep",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "psychic",
+          "level": 36
         },
         {
-          "move": "acid_spray",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "psych_up",
+          "level": 39
         },
         {
-          "move": "foul_play",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "rain_dance",
+          "level": 42
         },
         {
-          "move": "stored_power",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "heal_pulse",
+          "level": 45
         },
         {
-          "move": "hex",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fire_punch"
         },
         {
-          "move": "bulldoze",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_punch"
         },
         {
-          "move": "snarl",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_punch"
         },
         {
-          "move": "psychic_terrain",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "body_slam"
         },
         {
-          "move": "stomping_tantrum",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "take_down"
         },
         {
-          "move": "liquidation",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "flamethrower"
         },
         {
-          "move": "expanding_force",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hydro_pump"
         },
         {
-          "move": "eerie_spell",
-          "klass": "EvolutionLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "surf"
         },
         {
-          "move": "tera_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_beam"
         },
         {
-          "move": "chilly_reception",
-          "klass": "BreedLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "blizzard"
         },
         {
-          "move": "chilling_water",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psybeam"
         },
         {
-          "move": "psychic_noise",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
         },
         {
-          "move": "rock_smash",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_wave"
         },
         {
-          "move": "strength",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "earthquake"
         },
         {
-          "move": "dive",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dig"
         },
         {
-          "move": "flash",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psychic"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "light_screen"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "reflect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "metronome"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fire_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "waterfall"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "swift"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "amnesia"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_slide"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "curse"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "icy_wind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psych_up"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "future_sight"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "future_sight"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "whirlpool"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "focus_punch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "trick"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "brick_break"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "skill_swap"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "imprison"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "weather_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_tomb"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "muddy_water"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "iron_defense"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "mud_shot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "calm_mind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "water_pulse"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fling"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "power_gem"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "drain_punch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "focus_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "nasty_plot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "avalanche"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "zen_headbutt"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "trick_room"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "grass_knot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psyshock"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "foul_play"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "stored_power"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "scald"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "bulldoze"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic_terrain"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "liquidation"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "expanding_force"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "chilly_reception"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "snowscape"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "chilling_water"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic_noise"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_smash"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "strength"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "dive"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flash"
         }
       ]
     }

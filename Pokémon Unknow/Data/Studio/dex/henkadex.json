@@ -141,6 +141,10 @@
       "form": 2
     },
     {
+      "dbSymbol": "smoochum",
+      "form": 2
+    },
+    {
       "dbSymbol": "jynx",
       "form": 2
     },
@@ -250,6 +254,22 @@
     },
     {
       "dbSymbol": "golurk",
+      "form": 1
+    },
+    {
+      "dbSymbol": "slowking",
+      "form": 2
+    },
+    {
+      "dbSymbol": "teddiursa",
+      "form": 2
+    },
+    {
+      "dbSymbol": "phanpy",
+      "form": 1
+    },
+    {
+      "dbSymbol": "donphan",
       "form": 1
     }
   ]

@@ -1,0 +1,35 @@
+================================Erreur de script================================
+Message :
+Hooks was not included to that class!
+
+Type : RuntimeError
+Script : 000_a_root.rb (PSDK)
+Ligne : 240
+Date : 22/01/2026 22:04:42
+Game Version : 256
+Logiciel : PSDK 26.51
+===================================Backtraces===================================
+[22] : 000_a_root.rb (PSDK) | ligne 240 register
+[21] : 000_a_root.rb (PSDK) | ligne 233 register
+[20] : 00000 Plugins/00012 MapZoomPlugin/00001 Map Zoom.rb (user) | ligne 8 <class:Spriteset_Map>
+[19] : 00000 Plugins/00012 MapZoomPlugin/00001 Map Zoom.rb (user) | ligne 1 <top (required)>
+[18] : ScriptLoad.rb (PSDK) | ligne 94 require
+[17] : ScriptLoad.rb (PSDK) | ligne 94 load_scripts
+[16] : ScriptLoad.rb (PSDK) | ligne 91 each
+[15] : ScriptLoad.rb (PSDK) | ligne 91 load_scripts
+[14] : ScriptLoad.rb (PSDK) | ligne 82 load_vscode_scripts
+[13] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
+[12] : ScriptLoad.rb (PSDK) | ligne 83 each
+[11] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
+[10] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
+[9] : ScriptLoad.rb (PSDK) | ligne 83 each
+[8] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
+[7] : ScriptLoad.rb (PSDK) | ligne 42 start
+[6] : tools/GameLoader/50_load_game_uncompiled.rb (PSDK) | ligne 7 <top (required)>
+[5] : ScriptLoad.rb (PSDK) | ligne 198 require
+[4] : ScriptLoad.rb (PSDK) | ligne 198 load_tool
+[3] : tools/GameLoader/Z_load_uncompiled.rb (PSDK) | ligne 17 <top (required)>
+[2] : ScriptLoad.rb (PSDK) | ligne 198 require
+[1] : ScriptLoad.rb (PSDK) | ligne 198 load_tool
+[0] : Game.rb (RMXP) | ligne 11 <main>
+===================================Fin du log===================================
