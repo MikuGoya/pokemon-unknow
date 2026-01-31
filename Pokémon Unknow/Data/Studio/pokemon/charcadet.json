@@ -85,153 +85,385 @@
         "footprint": "0935",
         "character": "0935",
         "characterShiny": "0935s",
-        "cry": "0935.ogg",
-        "hasFemale": false,
         "egg": "egg",
-        "iconEgg": "egg"
+        "iconEgg": "egg",
+        "cry": "0935.ogg",
+        "hasFemale": false
       },
       "moveSet": [
         {
+          "klass": "LevelLearnableMove",
           "move": "leer",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "ember",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
+          "klass": "LevelLearnableMove",
           "move": "astonish",
-          "klass": "LevelLearnableMove",
           "level": 1
         },
         {
-          "move": "clear_smog",
           "klass": "LevelLearnableMove",
+          "move": "clear_smog",
           "level": 8
         },
         {
-          "move": "fire_spin",
           "klass": "LevelLearnableMove",
+          "move": "fire_spin",
           "level": 12
         },
         {
-          "move": "will_o_wisp",
           "klass": "LevelLearnableMove",
+          "move": "will_o_wisp",
           "level": 16
         },
         {
-          "move": "night_shade",
           "klass": "LevelLearnableMove",
+          "move": "night_shade",
           "level": 20
         },
         {
-          "move": "flame_charge",
           "klass": "LevelLearnableMove",
+          "move": "flame_charge",
           "level": 24
         },
         {
-          "move": "incinerate",
           "klass": "LevelLearnableMove",
+          "move": "incinerate",
           "level": 28
         },
         {
-          "move": "lava_plume",
           "klass": "LevelLearnableMove",
+          "move": "lava_plume",
           "level": 32
         },
         {
-          "move": "take_down",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "take_down"
         },
         {
-          "move": "disable",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "disable"
         },
         {
-          "move": "flamethrower",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "flamethrower"
         },
         {
+          "klass": "TechLearnableMove",
+          "move": "fire_spin"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "night_shade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "confuse_ray"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fire_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "spite"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "spite"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "destiny_bond"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "heat_wave"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "will_o_wisp"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "overheat"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flare_blitz"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flame_charge"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
+        }
+      ]
+    },
+    {
+      "form": 1,
+      "formTextId": {
+        "name": 1714,
+        "description": 664
+      },
+      "height": 0.6,
+      "weight": 10.5,
+      "type1": "steel",
+      "type2": "__undef__",
+      "baseHp": 40,
+      "baseAtk": 50,
+      "baseDfe": 40,
+      "baseSpd": 35,
+      "baseAts": 50,
+      "baseDfs": 40,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 1,
+      "evDfs": 0,
+      "evolutions": [
+        {
+          "dbSymbol": "armarouge",
+          "form": 0,
+          "conditions": [
+            {
+              "type": "stone",
+              "value": "auspicious_armor"
+            }
+          ]
+        },
+        {
+          "dbSymbol": "ceruledge",
+          "form": 0,
+          "conditions": [
+            {
+              "type": "stone",
+              "value": "malicious_armor"
+            }
+          ]
+        }
+      ],
+      "experienceType": 2,
+      "baseExperience": 51,
+      "baseLoyalty": 50,
+      "catchRate": 90,
+      "femaleRate": 50,
+      "breedGroups": [
+        8,
+        8
+      ],
+      "hatchSteps": 4480,
+      "babyDbSymbol": "charcadet",
+      "babyForm": 1,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "flash_fire",
+        "flash_fire",
+        "flame_body"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "0935_01",
+        "frontShiny": "",
+        "back": "0935_01",
+        "backShiny": "",
+        "footprint": "0935",
+        "character": "",
+        "characterShiny": "",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "0935.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "leer",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "ember",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "astonish",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "clear_smog",
+          "level": 8
+        },
+        {
+          "klass": "LevelLearnableMove",
           "move": "fire_spin",
-          "klass": "TechLearnableMove"
+          "level": 12
         },
         {
-          "move": "night_shade",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "confuse_ray",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "fire_blast",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "substitute",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "spite",
-          "klass": "BreedLearnableMove"
-        },
-        {
-          "move": "spite",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "protect",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "destiny_bond",
-          "klass": "BreedLearnableMove"
-        },
-        {
-          "move": "endure",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "sleep_talk",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "sunny_day",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "heat_wave",
-          "klass": "TechLearnableMove"
-        },
-        {
+          "klass": "LevelLearnableMove",
           "move": "will_o_wisp",
-          "klass": "TechLearnableMove"
+          "level": 16
         },
         {
-          "move": "facade",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "night_shade",
+          "level": 20
         },
         {
-          "move": "helping_hand",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "overheat",
-          "klass": "TechLearnableMove"
-        },
-        {
-          "move": "flare_blitz",
-          "klass": "TechLearnableMove"
-        },
-        {
+          "klass": "LevelLearnableMove",
           "move": "flame_charge",
-          "klass": "TechLearnableMove"
+          "level": 24
         },
         {
-          "move": "tera_blast",
-          "klass": "TechLearnableMove"
+          "klass": "LevelLearnableMove",
+          "move": "incinerate",
+          "level": 28
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "lava_plume",
+          "level": 32
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "take_down"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "disable"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flamethrower"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fire_spin"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "night_shade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "confuse_ray"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fire_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "spite"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "spite"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "destiny_bond"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "heat_wave"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "will_o_wisp"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "overheat"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flare_blitz"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "flame_charge"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
         }
       ]
     }

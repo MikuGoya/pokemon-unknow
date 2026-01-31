@@ -5,6 +5,10 @@
   "forms": [
     {
       "form": 0,
+      "formTextId": {
+        "name": 756,
+        "description": 0
+      },
       "height": 0.5,
       "weight": 5.5,
       "type1": "water",
@@ -71,231 +75,521 @@
         "footprint": "0580",
         "character": "0580",
         "characterShiny": "0580s",
-        "cry": "0580.ogg",
-        "hasFemale": false,
         "egg": "egg",
-        "iconEgg": "egg"
+        "iconEgg": "egg",
+        "cry": "0580.ogg",
+        "hasFemale": false
       },
       "moveSet": [
         {
-          "move": "water_gun",
           "klass": "LevelLearnableMove",
+          "move": "water_gun",
           "level": 1
         },
         {
-          "move": "defog",
           "klass": "LevelLearnableMove",
+          "move": "defog",
           "level": 6
         },
         {
-          "move": "wing_attack",
           "klass": "LevelLearnableMove",
+          "move": "wing_attack",
           "level": 9
         },
         {
-          "move": "water_pulse",
           "klass": "LevelLearnableMove",
+          "move": "water_pulse",
           "level": 13
         },
         {
-          "move": "aerial_ace",
           "klass": "LevelLearnableMove",
+          "move": "aerial_ace",
           "level": 15
         },
         {
-          "move": "bubble_beam",
           "klass": "LevelLearnableMove",
+          "move": "bubble_beam",
           "level": 19
         },
         {
-          "move": "feather_dance",
           "klass": "LevelLearnableMove",
+          "move": "feather_dance",
           "level": 21
         },
         {
-          "move": "aqua_ring",
           "klass": "LevelLearnableMove",
+          "move": "aqua_ring",
           "level": 24
         },
         {
-          "move": "air_slash",
           "klass": "LevelLearnableMove",
+          "move": "air_slash",
           "level": 27
         },
         {
-          "move": "roost",
           "klass": "LevelLearnableMove",
+          "move": "roost",
           "level": 30
         },
         {
-          "move": "rain_dance",
           "klass": "LevelLearnableMove",
+          "move": "rain_dance",
           "level": 34
         },
         {
-          "move": "tailwind",
           "klass": "LevelLearnableMove",
+          "move": "tailwind",
           "level": 37
         },
         {
-          "move": "brave_bird",
           "klass": "LevelLearnableMove",
+          "move": "brave_bird",
           "level": 41
         },
         {
-          "move": "hurricane",
           "klass": "LevelLearnableMove",
+          "move": "hurricane",
           "level": 46
         },
         {
-          "move": "gust",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "gust"
         },
         {
-          "move": "fly",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fly"
         },
         {
-          "move": "double_edge",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "double_edge"
         },
         {
-          "move": "surf",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "surf"
         },
         {
-          "move": "ice_beam",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_beam"
         },
         {
-          "move": "swift",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "swift"
         },
         {
-          "move": "rest",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rest"
         },
         {
-          "move": "substitute",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "substitute"
         },
         {
-          "move": "protect",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "protect"
         },
         {
-          "move": "icy_wind",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "icy_wind"
         },
         {
-          "move": "endure",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "endure"
         },
         {
-          "move": "steel_wing",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "steel_wing"
         },
         {
-          "move": "sleep_talk",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
         },
         {
-          "move": "rain_dance",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
         },
         {
-          "move": "whirlpool",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "whirlpool"
         },
         {
-          "move": "facade",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "facade"
         },
         {
-          "move": "helping_hand",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "helping_hand"
         },
         {
-          "move": "endeavor",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "endeavor"
         },
         {
-          "move": "endeavor",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "endeavor"
         },
         {
-          "move": "dive",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "dive"
         },
         {
-          "move": "feather_dance",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "feather_dance"
         },
         {
-          "move": "air_cutter",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "air_cutter"
         },
         {
-          "move": "aerial_ace",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "aerial_ace"
         },
         {
-          "move": "water_pulse",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "water_pulse"
         },
         {
-          "move": "brine",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "brine"
         },
         {
-          "move": "tailwind",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "tailwind"
         },
         {
-          "move": "air_slash",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "air_slash"
         },
         {
-          "move": "brave_bird",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "brave_bird"
         },
         {
-          "move": "aqua_jet",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "aqua_jet"
         },
         {
-          "move": "hurricane",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hurricane"
         },
         {
-          "move": "disarming_voice",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "disarming_voice"
         },
         {
-          "move": "liquidation",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "liquidation"
         },
         {
-          "move": "tera_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
         },
         {
-          "move": "trailblaze",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "trailblaze"
         },
         {
-          "move": "chilling_water",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "chilling_water"
         },
         {
-          "move": "dive",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dive"
+        }
+      ]
+    },
+    {
+      "form": 1,
+      "formTextId": {
+        "name": 1694,
+        "description": 644
+      },
+      "height": 0.5,
+      "weight": 5.5,
+      "type1": "water",
+      "type2": "flying",
+      "baseHp": 62,
+      "baseAtk": 44,
+      "baseDfe": 50,
+      "baseSpd": 55,
+      "baseAts": 44,
+      "baseDfs": 50,
+      "evHp": 1,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [
+        {
+          "dbSymbol": "swanna",
+          "form": 0,
+          "conditions": [
+            {
+              "type": "minLevel",
+              "value": 35
+            }
+          ]
         }
       ],
-      "formTextId": {
-        "name": 756,
-        "description": 0
-      }
+      "experienceType": 1,
+      "baseExperience": 61,
+      "baseLoyalty": 50,
+      "catchRate": 190,
+      "femaleRate": 50,
+      "breedGroups": [
+        2,
+        4
+      ],
+      "hatchSteps": 2560,
+      "babyDbSymbol": "ducklett",
+      "babyForm": 1,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "keen_eye",
+        "big_pecks",
+        "hydration"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "0580_01",
+        "frontShiny": "",
+        "back": "0580_01",
+        "backShiny": "",
+        "footprint": "0580",
+        "character": "0580_1",
+        "characterShiny": "0580s_1",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "0580.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "water_gun",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "defog",
+          "level": 6
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "wing_attack",
+          "level": 9
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "water_pulse",
+          "level": 13
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "aerial_ace",
+          "level": 15
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "bubble_beam",
+          "level": 19
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "feather_dance",
+          "level": 21
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "aqua_ring",
+          "level": 24
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "air_slash",
+          "level": 27
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "roost",
+          "level": 30
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "rain_dance",
+          "level": 34
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "tailwind",
+          "level": 37
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "brave_bird",
+          "level": 41
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "hurricane",
+          "level": 46
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "gust"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fly"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "double_edge"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "surf"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "ice_beam"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "swift"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "icy_wind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "steel_wing"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "whirlpool"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "endeavor"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endeavor"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "dive"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "feather_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "air_cutter"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "aerial_ace"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "water_pulse"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "brine"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tailwind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "air_slash"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "brave_bird"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "aqua_jet"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hurricane"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "disarming_voice"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "liquidation"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "trailblaze"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "chilling_water"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "dive"
+        }
+      ]
     }
   ]
 }

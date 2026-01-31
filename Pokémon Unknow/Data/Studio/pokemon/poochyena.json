@@ -5,6 +5,10 @@
   "forms": [
     {
       "form": 0,
+      "formTextId": {
+        "name": 360,
+        "description": 0
+      },
       "height": 0.5,
       "weight": 13.6,
       "type1": "dark",
@@ -71,256 +75,571 @@
         "footprint": "0261",
         "character": "0261",
         "characterShiny": "0261s",
-        "cry": "0261.ogg",
-        "hasFemale": false,
         "egg": "egg",
-        "iconEgg": "egg"
+        "iconEgg": "egg",
+        "cry": "0261.ogg",
+        "hasFemale": false
       },
       "moveSet": [
         {
-          "move": "tackle",
           "klass": "LevelLearnableMove",
+          "move": "tackle",
           "level": 1
         },
         {
-          "move": "howl",
           "klass": "LevelLearnableMove",
+          "move": "howl",
           "level": 4
         },
         {
-          "move": "sand_attack",
           "klass": "LevelLearnableMove",
+          "move": "sand_attack",
           "level": 7
         },
         {
-          "move": "bite",
           "klass": "LevelLearnableMove",
+          "move": "bite",
           "level": 10
         },
         {
-          "move": "leer",
           "klass": "LevelLearnableMove",
+          "move": "leer",
           "level": 13
         },
         {
-          "move": "roar",
           "klass": "LevelLearnableMove",
+          "move": "roar",
           "level": 16
         },
         {
-          "move": "swagger",
           "klass": "LevelLearnableMove",
+          "move": "swagger",
           "level": 19
         },
         {
-          "move": "assurance",
           "klass": "LevelLearnableMove",
+          "move": "assurance",
           "level": 22
         },
         {
-          "move": "scary_face",
           "klass": "LevelLearnableMove",
+          "move": "scary_face",
           "level": 25
         },
         {
-          "move": "taunt",
           "klass": "LevelLearnableMove",
+          "move": "taunt",
           "level": 28
         },
         {
-          "move": "crunch",
           "klass": "LevelLearnableMove",
+          "move": "crunch",
           "level": 31
         },
         {
-          "move": "yawn",
           "klass": "LevelLearnableMove",
+          "move": "yawn",
           "level": 34
         },
         {
-          "move": "take_down",
           "klass": "LevelLearnableMove",
+          "move": "take_down",
           "level": 36
         },
         {
-          "move": "sucker_punch",
           "klass": "LevelLearnableMove",
+          "move": "sucker_punch",
           "level": 40
         },
         {
-          "move": "play_rough",
           "klass": "LevelLearnableMove",
+          "move": "play_rough",
           "level": 44
         },
         {
-          "move": "take_down",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "take_down"
         },
         {
-          "move": "double_edge",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "double_edge"
         },
         {
-          "move": "roar",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "roar"
         },
         {
-          "move": "dig",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dig"
         },
         {
-          "move": "rest",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rest"
         },
         {
-          "move": "super_fang",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "super_fang"
         },
         {
-          "move": "substitute",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "substitute"
         },
         {
-          "move": "thief",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thief"
         },
         {
-          "move": "spite",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "spite"
         },
         {
-          "move": "protect",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "protect"
         },
         {
-          "move": "scary_face",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "scary_face"
         },
         {
-          "move": "mud_slap",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "mud_slap"
         },
         {
-          "move": "endure",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "endure"
         },
         {
-          "move": "charm",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "charm"
         },
         {
-          "move": "sleep_talk",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
         },
         {
-          "move": "rain_dance",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
         },
         {
-          "move": "sunny_day",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
         },
         {
-          "move": "crunch",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "crunch"
         },
         {
-          "move": "shadow_ball",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
         },
         {
-          "move": "uproar",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "uproar"
         },
         {
-          "move": "facade",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "facade"
         },
         {
-          "move": "taunt",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "taunt"
         },
         {
-          "move": "helping_hand",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "helping_hand"
         },
         {
-          "move": "endeavor",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "endeavor"
         },
         {
-          "move": "hyper_voice",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "hyper_voice"
         },
         {
-          "move": "poison_fang",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "poison_fang"
         },
         {
-          "move": "astonish",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "astonish"
         },
         {
-          "move": "covet",
-          "klass": "BreedLearnableMove"
+          "klass": "BreedLearnableMove",
+          "move": "covet"
         },
         {
-          "move": "dark_pulse",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "dark_pulse"
         },
         {
-          "move": "nasty_plot",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "nasty_plot"
         },
         {
-          "move": "thunder_fang",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "thunder_fang"
         },
         {
-          "move": "ice_fang",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "ice_fang"
         },
         {
-          "move": "fire_fang",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "fire_fang"
         },
         {
-          "move": "foul_play",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "foul_play"
         },
         {
-          "move": "snarl",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "snarl"
         },
         {
-          "move": "play_rough",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "play_rough"
         },
         {
-          "move": "psychic_fangs",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "psychic_fangs"
         },
         {
-          "move": "lash_out",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "lash_out"
         },
         {
-          "move": "tera_blast",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
         },
         {
-          "move": "trailblaze",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "trailblaze"
         },
         {
-          "move": "rock_smash",
-          "klass": "TechLearnableMove"
+          "klass": "TechLearnableMove",
+          "move": "rock_smash"
+        }
+      ]
+    },
+    {
+      "form": 1,
+      "formTextId": {
+        "name": 1647,
+        "description": 597
+      },
+      "height": 0.5,
+      "weight": 13.6,
+      "type1": "poison",
+      "type2": "__undef__",
+      "baseHp": 35,
+      "baseAtk": 55,
+      "baseDfe": 35,
+      "baseSpd": 35,
+      "baseAts": 30,
+      "baseDfs": 30,
+      "evHp": 0,
+      "evAtk": 1,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [
+        {
+          "dbSymbol": "mightyena",
+          "form": 1,
+          "conditions": [
+            {
+              "type": "minLevel",
+              "value": 18
+            }
+          ]
         }
       ],
-      "formTextId": {
-        "name": 360,
-        "description": 0
-      }
+      "experienceType": 1,
+      "baseExperience": 56,
+      "baseLoyalty": 50,
+      "catchRate": 255,
+      "femaleRate": 50,
+      "breedGroups": [
+        5,
+        5
+      ],
+      "hatchSteps": 1920,
+      "babyDbSymbol": "poochyena",
+      "babyForm": 1,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "run_away",
+        "quick_feet",
+        "rattled"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "",
+        "iconShiny": "",
+        "front": "0261_01",
+        "frontShiny": "",
+        "back": "0261_01",
+        "backShiny": "",
+        "footprint": "0261",
+        "character": "0261_1",
+        "characterShiny": "0261s_1",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "0261.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "howl",
+          "level": 4
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "sand_attack",
+          "level": 7
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "bite",
+          "level": 10
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "leer",
+          "level": 13
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "roar",
+          "level": 16
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "swagger",
+          "level": 19
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "assurance",
+          "level": 22
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "scary_face",
+          "level": 25
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "taunt",
+          "level": 28
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "crunch",
+          "level": 31
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "yawn",
+          "level": 34
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "take_down",
+          "level": 36
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "sucker_punch",
+          "level": 40
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "play_rough",
+          "level": 44
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "take_down"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "double_edge"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "roar"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "dig"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "super_fang"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "thief"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "spite"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "scary_face"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "mud_slap"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "charm"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "crunch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "uproar"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "taunt"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endeavor"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hyper_voice"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "poison_fang"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "astonish"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "covet"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "dark_pulse"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "nasty_plot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "thunder_fang"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "ice_fang"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fire_fang"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "foul_play"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "snarl"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "play_rough"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic_fangs"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "lash_out"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "tera_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "trailblaze"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_smash"
+        }
+      ]
     }
   ]
 }

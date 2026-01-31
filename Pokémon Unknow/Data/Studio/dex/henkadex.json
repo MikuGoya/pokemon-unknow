@@ -271,6 +271,238 @@
     {
       "dbSymbol": "donphan",
       "form": 1
+    },
+    {
+      "dbSymbol": "poochyena",
+      "form": 1
+    },
+    {
+      "dbSymbol": "mightyena",
+      "form": 1
+    },
+    {
+      "dbSymbol": "celebi",
+      "form": 2
+    },
+    {
+      "dbSymbol": "surskit",
+      "form": 7
+    },
+    {
+      "dbSymbol": "porygon_z",
+      "form": 1
+    },
+    {
+      "dbSymbol": "nosepass",
+      "form": 1
+    },
+    {
+      "dbSymbol": "probopass",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sableye",
+      "form": 4
+    },
+    {
+      "dbSymbol": "plusle",
+      "form": 2
+    },
+    {
+      "dbSymbol": "minun",
+      "form": 2
+    },
+    {
+      "dbSymbol": "budew",
+      "form": 1
+    },
+    {
+      "dbSymbol": "roselia",
+      "form": 1
+    },
+    {
+      "dbSymbol": "roserade",
+      "form": 1
+    },
+    {
+      "dbSymbol": "torkoal",
+      "form": 1
+    },
+    {
+      "dbSymbol": "spinda",
+      "form": 1
+    },
+    {
+      "dbSymbol": "shuppet",
+      "form": 1
+    },
+    {
+      "dbSymbol": "snorunt",
+      "form": 1
+    },
+    {
+      "dbSymbol": "glalie",
+      "form": 1
+    },
+    {
+      "dbSymbol": "froslass",
+      "form": 1
+    },
+    {
+      "dbSymbol": "chimchar",
+      "form": 1
+    },
+    {
+      "dbSymbol": "monferno",
+      "form": 1
+    },
+    {
+      "dbSymbol": "infernape",
+      "form": 1
+    },
+    {
+      "dbSymbol": "aipom",
+      "form": 1
+    },
+    {
+      "dbSymbol": "ambipom",
+      "form": 1
+    },
+    {
+      "dbSymbol": "drifloon",
+      "form": 1
+    },
+    {
+      "dbSymbol": "hippopotas",
+      "form": 1
+    },
+    {
+      "dbSymbol": "hippowdon",
+      "form": 1
+    },
+    {
+      "dbSymbol": "skorupi",
+      "form": 1
+    },
+    {
+      "dbSymbol": "excadrill",
+      "form": 1
+    },
+    {
+      "dbSymbol": "munna",
+      "form": 1
+    },
+    {
+      "dbSymbol": "musharna",
+      "form": 1
+    },
+    {
+      "dbSymbol": "conkeldurr",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sandile",
+      "form": 1
+    },
+    {
+      "dbSymbol": "krokorok",
+      "form": 1
+    },
+    {
+      "dbSymbol": "krookodile",
+      "form": 1
+    },
+    {
+      "dbSymbol": "darumaka",
+      "form": 2
+    },
+    {
+      "dbSymbol": "yamask",
+      "form": 2
+    },
+    {
+      "dbSymbol": "cofagrigus",
+      "form": 1
+    },
+    {
+      "dbSymbol": "zoroark",
+      "form": 2
+    },
+    {
+      "dbSymbol": "ducklett",
+      "form": 1
+    },
+    {
+      "dbSymbol": "tynamo",
+      "form": 1
+    },
+    {
+      "dbSymbol": "eelektrik",
+      "form": 1
+    },
+    {
+      "dbSymbol": "eelektross",
+      "form": 1
+    },
+    {
+      "dbSymbol": "elgyem",
+      "form": 1
+    },
+    {
+      "dbSymbol": "beheeyem",
+      "form": 1
+    },
+    {
+      "dbSymbol": "mienfoo",
+      "form": 1
+    },
+    {
+      "dbSymbol": "deino",
+      "form": 1
+    },
+    {
+      "dbSymbol": "litleo",
+      "form": 1
+    },
+    {
+      "dbSymbol": "decidueye",
+      "form": 2
+    },
+    {
+      "dbSymbol": "pikipek",
+      "form": 1
+    },
+    {
+      "dbSymbol": "comfey",
+      "form": 1
+    },
+    {
+      "dbSymbol": "wimpod",
+      "form": 1
+    },
+    {
+      "dbSymbol": "wooloo",
+      "form": 1
+    },
+    {
+      "dbSymbol": "lechonk",
+      "form": 1
+    },
+    {
+      "dbSymbol": "nacli",
+      "form": 1
+    },
+    {
+      "dbSymbol": "charcadet",
+      "form": 1
+    },
+    {
+      "dbSymbol": "bellibolt",
+      "form": 1
+    },
+    {
+      "dbSymbol": "shroodle",
+      "form": 1
     }
   ]
 }

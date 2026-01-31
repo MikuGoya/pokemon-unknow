@@ -1,23 +1,25 @@
 ================================Erreur de script================================
 Message :
-Hooks was not included to that class!
+undefined method `register' for Battle::Logic::BattleEndHandler:Class
 
-Type : RuntimeError
-Script : 000_a_root.rb (PSDK)
-Ligne : 240
-Date : 22/01/2026 22:04:42
+Type : NoMethodError
+Script : 00000 Plugins/00001 ZTeraMax/2 Dynamax/001 Logic Dynamax.rb (user)
+Ligne : 164
+Date : 26/01/2026 23:43:00
 Game Version : 256
-Logiciel : PSDK 26.51
+Logiciel : PSDK 26.52
 ===================================Backtraces===================================
-[22] : 000_a_root.rb (PSDK) | ligne 240 register
-[21] : 000_a_root.rb (PSDK) | ligne 233 register
-[20] : 00000 Plugins/00012 MapZoomPlugin/00001 Map Zoom.rb (user) | ligne 8 <class:Spriteset_Map>
-[19] : 00000 Plugins/00012 MapZoomPlugin/00001 Map Zoom.rb (user) | ligne 1 <top (required)>
-[18] : ScriptLoad.rb (PSDK) | ligne 94 require
-[17] : ScriptLoad.rb (PSDK) | ligne 94 load_scripts
-[16] : ScriptLoad.rb (PSDK) | ligne 91 each
-[15] : ScriptLoad.rb (PSDK) | ligne 91 load_scripts
-[14] : ScriptLoad.rb (PSDK) | ligne 82 load_vscode_scripts
+[24] : 00000 Plugins/00001 ZTeraMax/2 Dynamax/001 Logic Dynamax.rb (user) | ligne 164 <class:Logic>
+[23] : 00000 Plugins/00001 ZTeraMax/2 Dynamax/001 Logic Dynamax.rb (user) | ligne 2 <module:Battle>
+[22] : 00000 Plugins/00001 ZTeraMax/2 Dynamax/001 Logic Dynamax.rb (user) | ligne 1 <top (required)>
+[21] : ScriptLoad.rb (PSDK) | ligne 94 require
+[20] : ScriptLoad.rb (PSDK) | ligne 94 load_scripts
+[19] : ScriptLoad.rb (PSDK) | ligne 91 each
+[18] : ScriptLoad.rb (PSDK) | ligne 91 load_scripts
+[17] : ScriptLoad.rb (PSDK) | ligne 82 load_vscode_scripts
+[16] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
+[15] : ScriptLoad.rb (PSDK) | ligne 83 each
+[14] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
 [13] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts
 [12] : ScriptLoad.rb (PSDK) | ligne 83 each
 [11] : ScriptLoad.rb (PSDK) | ligne 83 load_vscode_scripts

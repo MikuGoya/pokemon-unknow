@@ -1,0 +1,282 @@
+{
+  "categories": ["ball", "medical", "tm"],
+  "data": {
+    "poke_ball": {
+      "ingredients": {
+        "red_apricorn": 2,
+        "adamant_orb": 1
+      },
+      "result": "poke_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlocked": true
+    },
+
+    "great_ball": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "great_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+    "potion": {
+      "ingredients": {
+        "red_apricorn": 2,
+        "adamant_orb": 1
+      },
+      "result": "potion",
+      "quantity": 1,
+      "category": "medical",
+      "unlocked": true
+    },
+    "repel": {
+      "ingredients": {
+        "adamant_orb": 10
+      },
+      "result": "repel",
+      "quantity": 100,
+      "category": "medical",
+      "unlocked": true
+    },
+
+    "master_ball": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "master_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+    ":protective_pads": {
+      "ingredients": {
+        "red_apricorn": 2,
+        "adamant_orb": 1
+      },
+      "result": "protective_pads",
+      "quantity": 1,
+      "category": "medical",
+      "unlocked": true
+    },
+
+    "beast_ball": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "beast_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "growth_mulch": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "growth_mulch",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "escape_rope": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "escape_rope",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "griseous_orb": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "griseous_orb",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "dawn_stone": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "dawn_stone",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "shiny_stone": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "shiny_stone",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "medicine_pocket": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "medicine_pocket",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "mago_berry": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "mago_berry",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "reply_mail": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "reply_mail",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "pamtre_berry": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "pamtre_berry",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "leftovers": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "leftovers",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "toxic_orb": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "toxic_orb",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "shell_bell": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "shell_bell",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "mind_plate": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "mind_plate",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    },
+
+    "rose_incense": {
+      "ingredients": {
+        "poke_ball": 1,
+        "potion": 3
+      },
+      "result": "rose_incense",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "type": "recipe",
+        "key": "poke_ball"
+      }
+    }
+  }
+}

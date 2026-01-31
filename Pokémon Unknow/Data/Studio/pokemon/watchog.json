@@ -468,7 +468,7 @@
       "resources": {
         "icon": "",
         "iconShiny": "",
-        "front": "",
+        "front": "0505_01",
         "frontShiny": "",
         "back": "",
         "backShiny": "",
@@ -478,7 +478,8 @@
         "egg": "egg",
         "iconEgg": "egg",
         "cry": "0505.ogg",
-        "hasFemale": false
+        "hasFemale": true,
+        "frontF": "0505_01f"
       },
       "moveSet": [
         {

@@ -3,7 +3,7 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "Maps/027 Environement 1.tmx",
+    "activeFile": "Maps/000 Template Custom.tmx",
     "automapping.whileDrawing": true,
     "expandedProjectPaths": [
         "Maps",
@@ -152,11 +152,11 @@
             }
         },
         "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_6_kan___route_7___azuria__11_14_.tmx": {
-            "scale": 0.5,
+            "scale": 0.33,
             "selectedLayer": 1,
             "viewCenter": {
-                "x": 642,
-                "y": 1770
+                "x": 1278.7878787878788,
+                "y": 1919.6969696969697
             }
         },
         "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Tilesets/kan_acad_mieindigo.tsx": {
@@ -381,12 +381,28 @@
         "C:/Users/saint/Downloads/dimension-defender-main (1)/dimension-defender-main/Data/Tiled/Tilesets/types.tsx": {
             "scaleInDock": 1
         },
+        "Maps/000 Blank_Template.tmx": {
+            "scale": 0.8275390625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 512.3625206514042,
+                "y": 512.3625206514043
+            }
+        },
         "Maps/000 Bourg Palette.tmx": {
             "scale": 0.75,
             "selectedLayer": 23,
             "viewCenter": {
                 "x": 2384,
                 "y": 401.33333333333337
+            }
+        },
+        "Maps/000 Template Custom.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 7,
+            "viewCenter": {
+                "x": 645.4545454545456,
+                "y": 775.7575757575758
             }
         },
         "Maps/001 PalletTown.tmx": {
@@ -481,11 +497,11 @@
             }
         },
         "Maps/027 Environement 1.tmx": {
-            "scale": 0.25,
-            "selectedLayer": 21,
+            "scale": 1,
+            "selectedLayer": 19,
             "viewCenter": {
-                "x": 3052,
-                "y": 2196
+                "x": 3151,
+                "y": 2285
             }
         },
         "Maps/K001 PalletTown.tmx": {
@@ -533,11 +549,11 @@
             }
         },
         "Maps/K006 Argenta.tmx": {
-            "scale": 1,
+            "scale": 0.25,
             "selectedLayer": 15,
             "viewCenter": {
                 "x": 1280,
-                "y": 2560.5
+                "y": 2562
             }
         },
         "Maps/K007 Route5.tmx": {
@@ -565,11 +581,11 @@
             }
         },
         "Maps/K010 Azuria.tmx": {
-            "scale": 0.25,
-            "selectedLayer": 1,
+            "scale": 0.5,
+            "selectedLayer": 5,
             "viewCenter": {
-                "x": 1708,
-                "y": 2356
+                "x": 1280,
+                "y": 1921
             }
         },
         "Maps/X-CentrePokemon.tsx": {
@@ -605,10 +621,10 @@
         },
         "Maps/rules_TECH_trees.tmx": {
             "scale": 1,
-            "selectedLayer": 2,
+            "selectedLayer": 1,
             "viewCenter": {
                 "x": 256,
-                "y": 255.5
+                "y": 255
             }
         },
         "Tilesets/Kanto_1.tsx": {
@@ -754,18 +770,15 @@
     "last.externalTilesetPath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Tilesets",
     "last.imagePath": "C:/Users/saint/Documents/GitHub/pokemon-unknow/Pokémon Unknow/Data/Tiled/Assets",
     "openFiles": [
-        "Maps/K008 Mont Selenite.tmx",
-        "Maps/rules_TECH_nature.tmx",
-        "Maps/K002 ViridianCity.tmx",
-        "Maps/K007 Route5.tmx",
-        "Maps/K001 PalletTown.tmx",
-        "Maps/K005 Foretdejade.tmx",
-        "Maps/K006 Argenta.tmx",
+        "Maps/000 Template Custom.tmx",
         "Maps/027 Environement 1.tmx",
         "Maps/rules_TECH_trees.tmx"
     ],
     "project": "Pokemon.tiled-project",
     "recentFiles": [
+        "Maps/rules_TECH_trees.tmx",
+        "Maps/027 Environement 1.tmx",
+        "Maps/000 Template Custom.tmx",
         "Maps/K008 Mont Selenite.tmx",
         "Maps/rules_TECH_nature.tmx",
         "Maps/K002 ViridianCity.tmx",
@@ -773,11 +786,8 @@
         "Maps/K001 PalletTown.tmx",
         "Maps/K005 Foretdejade.tmx",
         "Maps/K006 Argenta.tmx",
-        "Maps/rules_TECH_trees.tmx",
-        "Maps/027 Environement 1.tmx",
-        "Maps/000 Bourg Palette.tmx",
-        "Maps/K009 Route6.tmx",
-        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_5_kan___route_6__10_13_.tmx"
+        "Maps/K010 Azuria.tmx",
+        "C:/Users/saint/Documents/Pokémon UwU/Data/Tiled/Maps/rm_6_kan___route_7___azuria__11_14_.tmx"
     ],
     "tileset.lastUsedFormat": "tsx"
 }
