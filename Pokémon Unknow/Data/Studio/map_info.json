@@ -307,10 +307,7 @@
     "children": [
       35,
       39,
-      40,
-      42,
-      43,
-      44
+      40
     ],
     "hasChildren": true,
     "isExpanded": true,
@@ -498,52 +495,6 @@
       "klass": "MapInfoMap",
       "mapDbSymbol": "map028",
       "parentId": 40
-    }
-  },
-  "42": {
-    "id": 42,
-    "children": [],
-    "hasChildren": false,
-    "isExpanded": false,
-    "data": {
-      "klass": "MapInfoMap",
-      "mapDbSymbol": "map029",
-      "parentId": 24
-    }
-  },
-  "43": {
-    "id": 43,
-    "children": [],
-    "hasChildren": false,
-    "isExpanded": false,
-    "data": {
-      "klass": "MapInfoMap",
-      "mapDbSymbol": "map030",
-      "parentId": 24
-    }
-  },
-  "44": {
-    "id": 44,
-    "children": [
-      45
-    ],
-    "hasChildren": true,
-    "isExpanded": false,
-    "data": {
-      "klass": "MapInfoMap",
-      "mapDbSymbol": "map031",
-      "parentId": 24
-    }
-  },
-  "45": {
-    "id": 45,
-    "children": [],
-    "hasChildren": false,
-    "isExpanded": false,
-    "data": {
-      "klass": "MapInfoMap",
-      "mapDbSymbol": "map032",
-      "parentId": 44
     }
   }
 }
